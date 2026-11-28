@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <title>Daily briefing · Saturday 28 November 2026 · Juan Cañete</title>
+  <meta name="description" content="Daily briefing of Saturday 28 November 2026: 18 items across 5 subjects.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://juacker.github.io/briefings/2026-11-28/">
+  <meta property="og:site_name" content="Juan Cañete">
+  <meta property="og:title" content="Daily briefing · Saturday 28 November 2026">
+  <meta property="og:description" content="Daily briefing of Saturday 28 November 2026: 18 items across 5 subjects.">
+  <meta property="og:image" content="https://juacker.github.io/assets/social-card.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Daily briefing · Saturday 28 November 2026">
+  <meta name="twitter:description" content="Daily briefing of Saturday 28 November 2026: 18 items across 5 subjects.">
+  <meta name="twitter:image" content="https://juacker.github.io/assets/social-card.png">
+  <link rel="icon" type="image/svg+xml" href="../../favicon.svg">
+  <link rel="stylesheet" href="../../assets/site.css?v=5">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="wrap site-header__inner">
+      <a class="site-header__brand" href="../../">Juan Cañete</a>
+      <nav class="site-nav" aria-label="Main">
+        <ul role="list">
+          <li><a href="../../briefings/">Briefings</a></li>
+          <li><a href="../../cv.html">CV</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" class="briefing briefing--edition">
+    <header class="briefing__head">
+      <p class="briefing__eyebrow"><a href="../">All briefings</a> / Daily briefing</p>
+      <h1 class="briefing__title">Saturday 28 November 2026</h1>
+      <p class="briefing__meta">18 items · 5 subjects · Coverage window 27 Nov 2026 11:00:02 UTC to 28 Nov 2026 11:00:02 UTC (23:59:59)</p>
+      <nav class="edition-toc" aria-label="Subjects in this edition">
+        <ul role="list">
+          <li><a href="#observability">Observability <span class="edition-toc__count">8<span class="visually-hidden"> items</span></span></a></li>
+          <li><a href="#ai">AI industry &amp; research <span class="edition-toc__count">7<span class="visually-hidden"> items</span></span></a></li>
+          <li><a href="#agentic-ai">Agentic AI papers <span class="edition-toc__count">0<span class="visually-hidden"> items</span></span></a></li>
+          <li><a href="#spanish-startups">Spanish startups <span class="lang-badge" aria-hidden="true">ES</span><span class="visually-hidden"> (in Spanish)</span> <span class="edition-toc__count">1<span class="visually-hidden"> item</span></span></a></li>
+          <li><a href="#podcasts">Podcasts <span class="edition-toc__count">2<span class="visually-hidden"> items</span></span></a></li>
+        </ul>
+      </nav>
+    </header>
+    <div class="briefing__subjects">
+      <section class="subject" id="observability" aria-labelledby="observability-title">
+        <h2 class="subject__title" id="observability-title">Observability</h2>
+        <p class="subject__meta">8 items</p>
+        <ul class="subject__items" role="list">
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://github.com/open-telemetry/opentelemetry-collector-contrib/pull/53628">Collector Contrib turns on exporter-level batching by default for six exporters</a></h3>
+            <p class="subject__source">open-telemetry/opentelemetry-collector-contrib PR #53628 - merged 27 Nov 2026 12:23 UTC</p>
+            <p class="subject__summary">Six pull requests enable exporter-level batching with the component defaults for the InfluxDB (#53628, 12:23 UTC), Sematext (#53631, 12:23 UTC), Tinybird (#53634, 12:24 UTC), Google Managed Prometheus (#53629, 14:51 UTC), Datadog (#53635, 21:24 UTC) and OpenSearch (#53630, 22:03 UTC) exporters. Each removes the reference to the batch processor from the component README and replaces it with the sending_queue reference where it differs from the default, and each is tracked under issue 53588 of the staged rollout of collector-level batching.</p>
+          </li>
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://github.com/grafana/loki/releases/tag/v4.0.0-rc.6">Loki publishes v4.0.0-rc.6, v4.0.0-rc.5, v3.7.11 and v3.6.23</a></h3>
+            <p class="subject__source">grafana/loki release v4.0.0-rc.6 - published 27 Nov 2026 16:15 UTC</p>
+            <p class="subject__summary">Loki published four tags inside the window: v4.0.0-rc.6 at 16:15 UTC, v4.0.0-rc.5 at 15:02 UTC, v3.7.11 at 15:03 UTC and v3.6.23 at 15:01 UTC. The release candidates fail frontend requests that cannot be encoded instead of leaving the scheduler stream open (#26771), and the patch lines backport that fix together with a compactor file-descriptor leak on partial compaction failure (#26494) and the rejection of query timestamps before 1970 or beyond the int64 nanosecond range (#26760). The rc.5 notes also list the multi_tenant label added to loki_logql_querystats_bytes_processed_total (#26757) and the GLACIER_IR and INTELLIGENT_TIERING storage classes (#26751), the latter carried in the 27 November edition.</p>
+          </li>
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://github.com/grafana/loki/pull/26772">Loki adds a chunk-builder target that consumes one Kafka partition</a></h3>
+            <p class="subject__source">grafana/loki PR #26772 - merged 27 Nov 2026 14:11 UTC</p>
+            <p class="subject__summary">A first chunk-builder target turns a Kafka topic into chunks and a TSDB index in object storage, so replayed data no longer passes through the ingesters and the queriers. Each instance consumes a single partition, taken from -chunk-builder.partition-id or from the ordinal suffix of the hostname, and resumes from the committed offset of its consumer group. The target keeps no write-ahead log, enforces no limits and serves no reads, does not commit offsets yet and is hidden behind -chunk-builder.enabled, and it exposes only records, bytes, decode failures, last offset and consumption lag as metrics.</p>
+          </li>
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://github.com/grafana/loki/pull/26775">Loki fails a query that reads an index run listed only in part</a></h3>
+            <p class="subject__source">grafana/loki PR #26775 - merged 27 Nov 2026 15:47 UTC</p>
+            <p class="subject__summary">A correctness fix in the dataobj index makes Loki decode the run length recorded in the table of contents and fail with errIncompleteRun when a query reads only part of a run&#x27;s postings. A run splits the postings of a logs section across index objects, and a stream matches only if every matcher matches one of its labels, which can sit in different objects, so such a query previously returned wrong results without reporting an error. The check runs before the pruning by posting key, and index objects that record no run length keep working.</p>
+          </li>
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://github.com/grafana/grafana/pull/139098">Grafana fixes the homepage firing-alerts card for users in many teams</a></h3>
+            <p class="subject__source">grafana/grafana PR #139098 - merged 27 Nov 2026 11:39 UTC</p>
+            <p class="subject__summary">A change backported to the 13.3.3 line lets the homepage firing-alerts card load for users who belong to many teams. Each team adds roughly 100 to 350 characters to the Alertmanager request, so a user in a few hundred teams sends a URL over 100 KB, which proxies reject, and over HTTP/2 a rejected request makes Envoy close the connection and take down the other homepage requests in flight. Above 4,096 characters the homepage now fetches firing alerts without the team filter and applies the same matching in the browser.</p>
+          </li>
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://github.com/open-telemetry/opentelemetry-go/pull/9499">OpenTelemetry Go removes the gRPC dependency from the metric and log OTLP HTTP exporters</a></h3>
+            <p class="subject__source">open-telemetry/opentelemetry-go PR #9499 - merged 27 Nov 2026 13:39 UTC</p>
+            <p class="subject__summary">The otlpmetrichttp and otlploghttp modules replace go.opentelemetry.io/proto/otlp with go.opentelemetry.io/proto/slim/otlp v1.11.1, which takes google.golang.org/grpc and the gRPC gateway out of their module graphs and binaries. The slim release carries the descriptor coexistence fix from opentelemetry-proto-go#707, so the exporters can run next to exporters built on the full proto module without a protobuf registration panic. The trace HTTP exporter is unchanged, because its client API exposes types from the full module.</p>
+          </li>
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://github.com/open-telemetry/semantic-conventions/pull/4384">OpenTelemetry marks the RPC semantic conventions SIG inactive</a></h3>
+            <p class="subject__source">open-telemetry/semantic-conventions PR #4384 - merged 27 Nov 2026 15:22 UTC</p>
+            <p class="subject__summary">The RPC semantic conventions special interest group is marked inactive, following the HTTP and Database groups, while the RPC approver team, area labels and project board stay in place. The change follows open-telemetry/community#3863, which moves the group charter on the community repository, so the charter link in the conventions repository returns 404 until that pull request merges. The commit is marked as AI-assisted under the OpenTelemetry GenAI policy.</p>
+          </li>
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://github.com/grafana/grafana-plugin-sdk-go/releases/tag/v0.303.1">Grafana plugin SDK v0.303.1 adds request authentication for plugin v2 and v3</a></h3>
+            <p class="subject__source">grafana/grafana-plugin-sdk-go release v0.303.1 - published 27 Nov 2026 12:40 UTC</p>
+            <p class="subject__summary">The plugin SDK v0.303.1 moves the request authentication that grafana-app-sdk performs for its plugins into a new backend/auth package, so it applies to every plugin served by Manage over both plugin protocols. A call with a token that verifies against the configured JWKS carries the caller&#x27;s AuthInfo, a token that does not verify fails the call, and a call without a token is served without an identity. The release adds ServeOpts.Authentication and ManageOpts.Authentication to the public API and also contains a fix that counts all DNS and unsupported-scheme errors as downstream.</p>
+          </li>
+        </ul>
+      </section>
+      <section class="subject" id="ai" aria-labelledby="ai-title">
+        <h2 class="subject__title" id="ai-title">AI industry &amp; research</h2>
+        <p class="subject__meta">7 items</p>
+        <ul class="subject__items" role="list">
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://the-decoder.com/openai-is-building-athena-data-platform-to-cut-down-on-ai-agent-guesswork/">OpenAI builds a data platform codenamed Athena to give agents business context</a></h3>
+            <p class="subject__source">The Decoder - 27 Nov 2026 16:05 UTC</p>
+            <p class="subject__summary">OpenAI is building a data management platform codenamed Athena that resembles a semantic layer, giving agents consistent definitions of business metrics such as revenue and customer count, The Information reports. The platform is in early development with no announced timeline or pricing, and OpenAI is said to use it to build agents that collect, document and update business rules so that other agents do not start from scratch each time. The report says at least one customer found the data-analysis agent of ChatGPT Work, launched last autumn, not accurate enough.</p>
+          </li>
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://siliconangle.com/2026/11/27/hackers-reportedly-breach-key-us-air-force-cloud-platform/">Hackers breached the Air Force&#x27;s Cloud One platform, Reuters reports</a></h3>
+            <p class="subject__source">SiliconANGLE - 27 Nov 2026 21:32 UTC</p>
+            <p class="subject__summary">Attackers penetrated Cloud One, the platform the US Air Force uses to power dozens of internal applications, and the operation could expose sensitive tactical, personnel and logistics data, Reuters reported on 27 November citing three people familiar with the matter. Cloud One pools cloud resources from Amazon, Microsoft, Oracle and Alphabet since 2017 and runs applications for administrative work, air-defence radar analysis and munitions management. Reuters reported that the Air Force discovered the intrusion during routine upgrades last month and that the platform provider has not yet been able to fully assess the scope.</p>
+          </li>
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://www.cnbc.com/2026/11/27/ai-shopping-agents-retailer-blocks.html">Retailers restrict AI shopping agents as bot traffic worries grow</a></h3>
+            <p class="subject__source">CNBC - 27 Nov 2026 16:43 UTC</p>
+            <p class="subject__summary">Amazon and a growing number of retailers are restricting AI shopping agents, and one study found the agents failed about 43% of test runs, with more than half of those failures buying a product that did not meet the customer&#x27;s requirements. CNBC describes an order placed by Meta&#x27;s Muse agent that AutoZone cancelled after about 17 hours, and an Instinct agent that booked a hotel and signed up for a loyalty programme without the consumer&#x27;s consent. Merchants say they cannot tell a fraudulent bot from an agent acting for a person, since agents mask their origin and often pay with one-time virtual cards, and Skyfire is selling retailers a way to verify that a human consented to the purchase.</p>
+          </li>
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://the-decoder.com/three-studies-from-meta-and-ami-labs-back-yann-lecuns-bet-on-jepa-world-models-over-large-language-models/">Three studies examine Yann LeCun&#x27;s JEPA world models</a></h3>
+            <p class="subject__source">The Decoder - 27 Nov 2026 16:58 UTC</p>
+            <p class="subject__summary">Three studies from Meta and AMI Labs examine the JEPA architecture that Yann LeCun has pursued since leaving Meta in late 2025, covering how the parts of the world-model project fit together and where physics still sets limits. The work targets systems that model cause and effect and plan their actions in advance, for robotics, industry and wearables, rather than language models alone. LeCun left Meta after shaping its AI research for twelve years and co-founded AMI Labs in Paris, which raised more than one billion dollars.</p>
+          </li>
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://the-decoder.com/banned-nvidia-blackwell-chips-turn-up-in-a-shanghai-data-center-linked-to-alice-huang-bloomberg-reports/">Bloomberg links Chinese firms to banned Nvidia Blackwell chips in a Shanghai data centre</a></h3>
+            <p class="subject__source">The Decoder - 27 Nov 2026 18:27 UTC</p>
+            <p class="subject__summary">Regulatory filings reviewed by Bloomberg show two Chinese companies listing Nvidia Blackwell hardware at a Shanghai data centre linked to Alice Huang, the woman at the centre of the Nvidia export-control controversy. According to the filings, Shanghai Shuoyao offered a GB300-NVL72 rack as collateral for a 96 million yuan, about 14 million dollar, loan from Shanghai Innovation Bank, and Shanghai Kezhan listed a GB200 server at the same site in loan documents. The chips are covered by United States export restrictions, and Nvidia and the Commerce Department have said chips found in the hands of Chinese firms were routed through shell companies.</p>
+          </li>
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://the-decoder.com/openai-countersues-apple-over-trade-secret-theft-and-alleged-coercion-of-shared-suppliers/">OpenAI countersues Apple over trade secrets and supplier coercion</a></h3>
+            <p class="subject__source">The Decoder - 27 Nov 2026 19:38 UTC</p>
+            <p class="subject__summary">OpenAI filed a countersuit against Apple in a California court on Friday 27 November, accusing it of trade secret theft and unfair business practices, the Financial Times reported. The complaint says Apple coerced and threatened suppliers that work with both companies and used its market power to stifle competition, and that Apple encourages employees to keep corporate data on personal devices and later uses that practice against staff who leave; a former OpenAI employee allegedly passed on product plans and supplier details after returning to Apple. The countersuit follows Apple&#x27;s case from the summer against several former employees.</p>
+          </li>
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://arstechnica.com/tech-policy/2026/11/intel-faced-a-choice-give-trump-10-or-face-the-consequences/">Internal notes show the administration pressed Intel for a 10% stake</a></h3>
+            <p class="subject__source">Ars Technica - 27 Nov 2026 12:05 UTC</p>
+            <p class="subject__summary">Internal notes from an August 2025 company call, contained in a federal lawsuit, show a Commerce Department lawyer telling Intel&#x27;s chief financial officer not to think of the government&#x27;s demand for a 10% stake as a negotiation. The notes describe a deal the administration expected to announce on a Friday and warn that rejection would have consequences; the board then accepted terms under which the United States took about 10% of Intel for no payment, which President Trump said was worth roughly 11 billion dollars. The same documents set chip surcharges of 15% on H20 sales and 25% on H200 sales that Nvidia is contesting in its own shareholder suit. The article is behind a subscription and only the visible text was read.</p>
+          </li>
+        </ul>
+      </section>
+      <section class="subject" id="agentic-ai" aria-labelledby="agentic-ai-title">
+        <h2 class="subject__title" id="agentic-ai-title">Agentic AI papers</h2>
+        <p class="subject__meta">0 items</p>
+        <p class="subject__empty">No items met the inclusion bar in this window.</p>
+      </section>
+      <section class="subject" id="spanish-startups" aria-labelledby="spanish-startups-title">
+        <h2 class="subject__title" id="spanish-startups-title">Spanish startups</h2>
+        <p class="subject__meta">1 item · In Spanish</p>
+        <ul class="subject__items" role="list" lang="es">
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://www.webcapitalriesgo.com/fermax-controlada-por-ardian-acuerda-la-compra-de-noralsy/">Fermax, controlada por Ardian, acuerda la compra de Noralsy</a></h3>
+            <p class="subject__source">Webcapitalriesgo - 27 nov 2026 14:24 UTC</p>
+            <p class="subject__summary">Fermax, con sede en Valencia y controlada por Ardian, ha acordado la compra de la francesa Noralsy, una empresa de control de accesos con una plantilla de unas 90 personas, según ha informado Webcapitalriesgo. La operación ampliaría la cartera europea de Fermax en el hogar conectado, los intercomunicadores y el control de acceso a edificios. El acuerdo está anunciado y no consta todavía su cierre.</p>
+          </li>
+        </ul>
+      </section>
+      <section class="subject" id="podcasts" aria-labelledby="podcasts-title">
+        <h2 class="subject__title" id="podcasts-title">Podcasts</h2>
+        <p class="subject__meta">2 items</p>
+        <ul class="subject__items" role="list">
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://lspace.beehiiv.com/podcast/s/latent_space_the_ai_engineer_podcast/inside_the_ai_training_data_market_gabe_greenberg_g2i">Inside the AI Training Data Market - Gabe Greenberg, G2i</a></h3>
+            <p class="subject__source">Latent Space - 27 Nov 2026 22:19 UTC</p>
+            <p class="subject__summary">Gabe Greenberg, founder of G2i, describes the market for AI training data from the point of view of the labs that buy it: a frontier lab can pay more for data it gets to keep exclusive, or accept a discount on data another lab can also buy, and small pilot orders turn into larger ones. The conversation was recorded at AI Engineer CODE and published on 27 November; the episode was read from the feed at podcast.latent.space/feed.xml and from its own episode page.</p>
+          </li>
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://www.dwarkesh.com/p/daniel-kokotajlo-ege-erdil">AI researchers debate what we should do next - Daniel Kokotajlo and Ege Erdil</a></h3>
+            <p class="subject__source">Dwarkesh Podcast - 27 Nov 2026 18:01 UTC</p>
+            <p class="subject__summary">Daniel Kokotajlo and Ege Erdil discuss what AI researchers should do next, including the risk that a superintelligence arrives before 2029 and what the field owes the public in the meantime. Their answer, as put to them, is that a pause would not settle the debate: “If we pause now, people still won&#x27;t understand what&#x27;s at stake.” The episode was published on 27 November and was read in full.</p>
+          </li>
+        </ul>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <h2 class="visually-hidden">Contact</h2>
+      <ul role="list">
+        <li><a href="../../">Home</a></li>
+        <li><a href="mailto:juacker@komlog.org">juacker@komlog.org</a></li>
+        <li><a href="https://github.com/juacker">GitHub</a></li>
+        <li><a href="https://linkedin.com/in/juacker">LinkedIn</a></li>
+      </ul>
+    </div>
+  </footer>
+</body>
+</html>

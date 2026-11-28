@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-27T21:05:27Z",
+  "generated_at": "2026-11-28T13:00:45Z",
   "subjects": [
     {
       "slug": "observability",
@@ -28,6 +28,135 @@
     }
   ],
   "editions": [
+    {
+      "date": "2026-11-28",
+      "published_at": "2026-11-28T11:00:02Z",
+      "window": {
+        "start": "2026-11-27T11:00:02Z",
+        "end": "2026-11-28T11:00:02Z",
+        "duration": "23:59:59"
+      },
+      "path": "briefings/2026-11-28/index.html",
+      "total_items": 18,
+      "subjects": [
+        {
+          "slug": "observability",
+          "title": "Observability",
+          "lang": "en",
+          "count": 8,
+          "path": "briefings/2026-11-28/observability.html",
+          "headlines": [
+            {
+              "title": "Collector Contrib turns on exporter-level batching by default for six exporters",
+              "url": "https://github.com/open-telemetry/opentelemetry-collector-contrib/pull/53628"
+            },
+            {
+              "title": "Loki publishes v4.0.0-rc.6, v4.0.0-rc.5, v3.7.11 and v3.6.23",
+              "url": "https://github.com/grafana/loki/releases/tag/v4.0.0-rc.6"
+            },
+            {
+              "title": "Loki adds a chunk-builder target that consumes one Kafka partition",
+              "url": "https://github.com/grafana/loki/pull/26772"
+            },
+            {
+              "title": "Loki fails a query that reads an index run listed only in part",
+              "url": "https://github.com/grafana/loki/pull/26775"
+            },
+            {
+              "title": "Grafana fixes the homepage firing-alerts card for users in many teams",
+              "url": "https://github.com/grafana/grafana/pull/139098"
+            },
+            {
+              "title": "OpenTelemetry Go removes the gRPC dependency from the metric and log OTLP HTTP exporters",
+              "url": "https://github.com/open-telemetry/opentelemetry-go/pull/9499"
+            },
+            {
+              "title": "OpenTelemetry marks the RPC semantic conventions SIG inactive",
+              "url": "https://github.com/open-telemetry/semantic-conventions/pull/4384"
+            },
+            {
+              "title": "Grafana plugin SDK v0.303.1 adds request authentication for plugin v2 and v3",
+              "url": "https://github.com/grafana/grafana-plugin-sdk-go/releases/tag/v0.303.1"
+            }
+          ]
+        },
+        {
+          "slug": "ai",
+          "title": "AI industry & research",
+          "lang": "en",
+          "count": 7,
+          "path": "briefings/2026-11-28/ai.html",
+          "headlines": [
+            {
+              "title": "OpenAI builds a data platform codenamed Athena to give agents business context",
+              "url": "https://the-decoder.com/openai-is-building-athena-data-platform-to-cut-down-on-ai-agent-guesswork/"
+            },
+            {
+              "title": "Hackers breached the Air Force's Cloud One platform, Reuters reports",
+              "url": "https://siliconangle.com/2026/11/27/hackers-reportedly-breach-key-us-air-force-cloud-platform/"
+            },
+            {
+              "title": "Retailers restrict AI shopping agents as bot traffic worries grow",
+              "url": "https://www.cnbc.com/2026/11/27/ai-shopping-agents-retailer-blocks.html"
+            },
+            {
+              "title": "Three studies examine Yann LeCun's JEPA world models",
+              "url": "https://the-decoder.com/three-studies-from-meta-and-ami-labs-back-yann-lecuns-bet-on-jepa-world-models-over-large-language-models/"
+            },
+            {
+              "title": "Bloomberg links Chinese firms to banned Nvidia Blackwell chips in a Shanghai data centre",
+              "url": "https://the-decoder.com/banned-nvidia-blackwell-chips-turn-up-in-a-shanghai-data-center-linked-to-alice-huang-bloomberg-reports/"
+            },
+            {
+              "title": "OpenAI countersues Apple over trade secrets and supplier coercion",
+              "url": "https://the-decoder.com/openai-countersues-apple-over-trade-secret-theft-and-alleged-coercion-of-shared-suppliers/"
+            },
+            {
+              "title": "Internal notes show the administration pressed Intel for a 10% stake",
+              "url": "https://arstechnica.com/tech-policy/2026/11/intel-faced-a-choice-give-trump-10-or-face-the-consequences/"
+            }
+          ]
+        },
+        {
+          "slug": "agentic-ai",
+          "title": "Agentic AI papers",
+          "lang": "en",
+          "count": 0,
+          "path": "briefings/2026-11-28/agentic-ai.html",
+          "headlines": []
+        },
+        {
+          "slug": "spanish-startups",
+          "title": "Spanish startups",
+          "lang": "es",
+          "count": 1,
+          "path": "briefings/2026-11-28/spanish-startups.html",
+          "headlines": [
+            {
+              "title": "Fermax, controlada por Ardian, acuerda la compra de Noralsy",
+              "url": "https://www.webcapitalriesgo.com/fermax-controlada-por-ardian-acuerda-la-compra-de-noralsy/"
+            }
+          ]
+        },
+        {
+          "slug": "podcasts",
+          "title": "Podcasts",
+          "lang": "en",
+          "count": 2,
+          "path": "briefings/2026-11-28/podcasts.html",
+          "headlines": [
+            {
+              "title": "Inside the AI Training Data Market - Gabe Greenberg, G2i",
+              "url": "https://lspace.beehiiv.com/podcast/s/latent_space_the_ai_engineer_podcast/inside_the_ai_training_data_market_gabe_greenberg_g2i"
+            },
+            {
+              "title": "AI researchers debate what we should do next - Daniel Kokotajlo and Ege Erdil",
+              "url": "https://www.dwarkesh.com/p/daniel-kokotajlo-ege-erdil"
+            }
+          ]
+        }
+      ]
+    },
     {
       "date": "2026-11-27",
       "published_at": "2026-11-27T11:00:02Z",

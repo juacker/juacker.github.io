@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <title>Observability · Saturday 28 November 2026 · Juan Cañete</title>
+  <meta name="description" content="Observability — 8 items from the daily briefing of Saturday 28 November 2026.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://juacker.github.io/briefings/2026-11-28/observability.html">
+  <meta property="og:site_name" content="Juan Cañete">
+  <meta property="og:title" content="Observability · Saturday 28 November 2026">
+  <meta property="og:description" content="Observability — 8 items from the daily briefing of Saturday 28 November 2026.">
+  <meta property="og:image" content="https://juacker.github.io/assets/social-card.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Observability · Saturday 28 November 2026">
+  <meta name="twitter:description" content="Observability — 8 items from the daily briefing of Saturday 28 November 2026.">
+  <meta name="twitter:image" content="https://juacker.github.io/assets/social-card.png">
+  <link rel="icon" type="image/svg+xml" href="../../favicon.svg">
+  <link rel="stylesheet" href="../../assets/site.css?v=5">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="wrap site-header__inner">
+      <a class="site-header__brand" href="../../">Juan Cañete</a>
+      <nav class="site-nav" aria-label="Main">
+        <ul role="list">
+          <li><a href="../../briefings/">Briefings</a></li>
+          <li><a href="../../cv.html">CV</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" class="briefing briefing--subject">
+    <header class="briefing__head">
+      <p class="briefing__eyebrow"><a href="index.html#observability">← Full edition</a> · Daily briefing</p>
+      <h1 class="briefing__title">Observability</h1>
+      <p class="briefing__meta">8 items · English · Coverage window 27 Nov 2026 11:00:02 UTC to 28 Nov 2026 11:00:02 UTC (23:59:59)</p>
+    </header>
+    <section class="briefing__subjects" aria-label="Stories">
+      <article class="subject">
+        <h2 class="subject__title">Stories</h2>
+        <ul class="subject__items" role="list">
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://github.com/open-telemetry/opentelemetry-collector-contrib/pull/53628">Collector Contrib turns on exporter-level batching by default for six exporters</a></h3>
+            <p class="subject__source">open-telemetry/opentelemetry-collector-contrib PR #53628 - merged 27 Nov 2026 12:23 UTC</p>
+            <p class="subject__summary">Six pull requests enable exporter-level batching with the component defaults for the InfluxDB (#53628, 12:23 UTC), Sematext (#53631, 12:23 UTC), Tinybird (#53634, 12:24 UTC), Google Managed Prometheus (#53629, 14:51 UTC), Datadog (#53635, 21:24 UTC) and OpenSearch (#53630, 22:03 UTC) exporters. Each removes the reference to the batch processor from the component README and replaces it with the sending_queue reference where it differs from the default, and each is tracked under issue 53588 of the staged rollout of collector-level batching.</p>
+          </li>
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://github.com/grafana/loki/releases/tag/v4.0.0-rc.6">Loki publishes v4.0.0-rc.6, v4.0.0-rc.5, v3.7.11 and v3.6.23</a></h3>
+            <p class="subject__source">grafana/loki release v4.0.0-rc.6 - published 27 Nov 2026 16:15 UTC</p>
+            <p class="subject__summary">Loki published four tags inside the window: v4.0.0-rc.6 at 16:15 UTC, v4.0.0-rc.5 at 15:02 UTC, v3.7.11 at 15:03 UTC and v3.6.23 at 15:01 UTC. The release candidates fail frontend requests that cannot be encoded instead of leaving the scheduler stream open (#26771), and the patch lines backport that fix together with a compactor file-descriptor leak on partial compaction failure (#26494) and the rejection of query timestamps before 1970 or beyond the int64 nanosecond range (#26760). The rc.5 notes also list the multi_tenant label added to loki_logql_querystats_bytes_processed_total (#26757) and the GLACIER_IR and INTELLIGENT_TIERING storage classes (#26751), the latter carried in the 27 November edition.</p>
+          </li>
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://github.com/grafana/loki/pull/26772">Loki adds a chunk-builder target that consumes one Kafka partition</a></h3>
+            <p class="subject__source">grafana/loki PR #26772 - merged 27 Nov 2026 14:11 UTC</p>
+            <p class="subject__summary">A first chunk-builder target turns a Kafka topic into chunks and a TSDB index in object storage, so replayed data no longer passes through the ingesters and the queriers. Each instance consumes a single partition, taken from -chunk-builder.partition-id or from the ordinal suffix of the hostname, and resumes from the committed offset of its consumer group. The target keeps no write-ahead log, enforces no limits and serves no reads, does not commit offsets yet and is hidden behind -chunk-builder.enabled, and it exposes only records, bytes, decode failures, last offset and consumption lag as metrics.</p>
+          </li>
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://github.com/grafana/loki/pull/26775">Loki fails a query that reads an index run listed only in part</a></h3>
+            <p class="subject__source">grafana/loki PR #26775 - merged 27 Nov 2026 15:47 UTC</p>
+            <p class="subject__summary">A correctness fix in the dataobj index makes Loki decode the run length recorded in the table of contents and fail with errIncompleteRun when a query reads only part of a run&#x27;s postings. A run splits the postings of a logs section across index objects, and a stream matches only if every matcher matches one of its labels, which can sit in different objects, so such a query previously returned wrong results without reporting an error. The check runs before the pruning by posting key, and index objects that record no run length keep working.</p>
+          </li>
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://github.com/grafana/grafana/pull/139098">Grafana fixes the homepage firing-alerts card for users in many teams</a></h3>
+            <p class="subject__source">grafana/grafana PR #139098 - merged 27 Nov 2026 11:39 UTC</p>
+            <p class="subject__summary">A change backported to the 13.3.3 line lets the homepage firing-alerts card load for users who belong to many teams. Each team adds roughly 100 to 350 characters to the Alertmanager request, so a user in a few hundred teams sends a URL over 100 KB, which proxies reject, and over HTTP/2 a rejected request makes Envoy close the connection and take down the other homepage requests in flight. Above 4,096 characters the homepage now fetches firing alerts without the team filter and applies the same matching in the browser.</p>
+          </li>
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://github.com/open-telemetry/opentelemetry-go/pull/9499">OpenTelemetry Go removes the gRPC dependency from the metric and log OTLP HTTP exporters</a></h3>
+            <p class="subject__source">open-telemetry/opentelemetry-go PR #9499 - merged 27 Nov 2026 13:39 UTC</p>
+            <p class="subject__summary">The otlpmetrichttp and otlploghttp modules replace go.opentelemetry.io/proto/otlp with go.opentelemetry.io/proto/slim/otlp v1.11.1, which takes google.golang.org/grpc and the gRPC gateway out of their module graphs and binaries. The slim release carries the descriptor coexistence fix from opentelemetry-proto-go#707, so the exporters can run next to exporters built on the full proto module without a protobuf registration panic. The trace HTTP exporter is unchanged, because its client API exposes types from the full module.</p>
+          </li>
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://github.com/open-telemetry/semantic-conventions/pull/4384">OpenTelemetry marks the RPC semantic conventions SIG inactive</a></h3>
+            <p class="subject__source">open-telemetry/semantic-conventions PR #4384 - merged 27 Nov 2026 15:22 UTC</p>
+            <p class="subject__summary">The RPC semantic conventions special interest group is marked inactive, following the HTTP and Database groups, while the RPC approver team, area labels and project board stay in place. The change follows open-telemetry/community#3863, which moves the group charter on the community repository, so the charter link in the conventions repository returns 404 until that pull request merges. The commit is marked as AI-assisted under the OpenTelemetry GenAI policy.</p>
+          </li>
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://github.com/grafana/grafana-plugin-sdk-go/releases/tag/v0.303.1">Grafana plugin SDK v0.303.1 adds request authentication for plugin v2 and v3</a></h3>
+            <p class="subject__source">grafana/grafana-plugin-sdk-go release v0.303.1 - published 27 Nov 2026 12:40 UTC</p>
+            <p class="subject__summary">The plugin SDK v0.303.1 moves the request authentication that grafana-app-sdk performs for its plugins into a new backend/auth package, so it applies to every plugin served by Manage over both plugin protocols. A call with a token that verifies against the configured JWKS carries the caller&#x27;s AuthInfo, a token that does not verify fails the call, and a call without a token is served without an identity. The release adds ServeOpts.Authentication and ManageOpts.Authentication to the public API and also contains a fix that counts all DNS and unsupported-scheme errors as downstream.</p>
+          </li>
+        </ul>
+      </article>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <h2 class="visually-hidden">Contact</h2>
+      <ul role="list">
+        <li><a href="../../">Home</a></li>
+        <li><a href="mailto:juacker@komlog.org">juacker@komlog.org</a></li>
+        <li><a href="https://github.com/juacker">GitHub</a></li>
+        <li><a href="https://linkedin.com/in/juacker">LinkedIn</a></li>
+      </ul>
+    </div>
+  </footer>
+</body>
+</html>
