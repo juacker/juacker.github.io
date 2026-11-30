@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <title>Observability · Sunday 29 November 2026 · Juan Cañete</title>
+  <meta name="description" content="Observability — 6 items from the daily briefing of Sunday 29 November 2026.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://juacker.github.io/briefings/2026-11-29/observability.html">
+  <meta property="og:site_name" content="Juan Cañete">
+  <meta property="og:title" content="Observability · Sunday 29 November 2026">
+  <meta property="og:description" content="Observability — 6 items from the daily briefing of Sunday 29 November 2026.">
+  <meta property="og:image" content="https://juacker.github.io/assets/social-card.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Observability · Sunday 29 November 2026">
+  <meta name="twitter:description" content="Observability — 6 items from the daily briefing of Sunday 29 November 2026.">
+  <meta name="twitter:image" content="https://juacker.github.io/assets/social-card.png">
+  <link rel="icon" type="image/svg+xml" href="../../favicon.svg">
+  <link rel="stylesheet" href="../../assets/site.css?v=5">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="wrap site-header__inner">
+      <a class="site-header__brand" href="../../">Juan Cañete</a>
+      <nav class="site-nav" aria-label="Main">
+        <ul role="list">
+          <li><a href="../../briefings/">Briefings</a></li>
+          <li><a href="../../cv.html">CV</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" class="briefing briefing--subject">
+    <header class="briefing__head">
+      <p class="briefing__eyebrow"><a href="index.html#observability">← Full edition</a> · Daily briefing</p>
+      <h1 class="briefing__title">Observability</h1>
+      <p class="briefing__meta">6 items · English · Coverage window 28 Nov 2026 11:00:02 UTC to 29 Nov 2026 11:00:02 UTC (23:59:59)</p>
+    </header>
+    <section class="briefing__subjects" aria-label="Stories">
+      <article class="subject">
+        <h2 class="subject__title">Stories</h2>
+        <ul class="subject__items" role="list">
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://github.com/openobserve/openobserve/pull/17201">OpenObserve introduces a shared node-memory budget</a></h3>
+            <p class="subject__source">openobserve/openobserve PR #17201 - merged 28 Nov 2026 12:23 UTC</p>
+            <p class="subject__summary">OpenObserve merged a memory-budget registry that allocates one share of the node&#x27;s available memory among memtables, DataFusion pools and enabled caches. It adds ratio settings and hard per-consumer limits; several older megabyte settings are deprecated or removed, so operators will need to review their configuration before a release carries the change.</p>
+          </li>
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://github.com/grafana/loki/pull/21719">Loki adds SCRAM authentication for Kafka clients</a></h3>
+            <p class="subject__source">grafana/loki PR #21719 - merged 28 Nov 2026 16:27 UTC</p>
+            <p class="subject__summary">Loki merged configurable Kafka SASL mechanisms for its shared reader and writer clients and logline index builder. Operators can select SCRAM-SHA-256 or SCRAM-SHA-512 when brokers refuse PLAIN; the default remains PLAIN for existing deployments.</p>
+          </li>
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://github.com/netdata/netdata/pull/25034">Netdata remote Windows WMI collector gains Kerberos authentication</a></h3>
+            <p class="subject__source">netdata/netdata PR #25034 - merged 28 Nov 2026 16:29 UTC</p>
+            <p class="subject__summary">Netdata merged Kerberos authentication for DCOM-based remote WMI collection, allowing domain accounts to monitor hosts that reject NTLM. The change uses DNS hostnames, in-memory service tickets and AES-based exchanges; the WinRM path remains NTLMv2-only.</p>
+          </li>
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://github.com/vectordotdev/vector/pull/27320">Vector VRL can replace distribution-metric samples</a></h3>
+            <p class="subject__source">vectordotdev/vector PR #27320 - merged 29 Nov 2026 04:34 UTC</p>
+            <p class="subject__summary">Vector merged support for writing distribution samples inside its remap language. A program can replace or clear the sample array, with validation of each value and rate; an invalid replacement leaves the original samples in place.</p>
+          </li>
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://github.com/netdata/netdata/pull/25037">Netdata ping collector adds a latency-distribution heatmap</a></h3>
+            <p class="subject__source">netdata/netdata PR #25037 - merged 28 Nov 2026 19:36 UTC</p>
+            <p class="subject__summary">Netdata merged a per-host round-trip-time histogram for its ping collector. The 16 additive buckets can be aggregated across time windows, exposing latency spikes that min/max/average summaries can obscure.</p>
+          </li>
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://github.com/jaegertracing/jaeger/pull/9811">Jaeger rejects Badger settings that could crash startup or hide spans</a></h3>
+            <p class="subject__source">jaegertracing/jaeger PR #9811 - merged 28 Nov 2026 21:21 UTC</p>
+            <p class="subject__summary">Jaeger merged validation for non-positive Badger span TTL and maintenance or metrics intervals. Those values previously passed configuration validation, then could trigger a startup panic or make newly written spans immediately unqueryable.</p>
+          </li>
+        </ul>
+      </article>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <h2 class="visually-hidden">Contact</h2>
+      <ul role="list">
+        <li><a href="../../">Home</a></li>
+        <li><a href="mailto:juacker@komlog.org">juacker@komlog.org</a></li>
+        <li><a href="https://github.com/juacker">GitHub</a></li>
+        <li><a href="https://linkedin.com/in/juacker">LinkedIn</a></li>
+      </ul>
+    </div>
+  </footer>
+</body>
+</html>

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-28T13:00:45Z",
+  "generated_at": "2026-11-29T21:45:02Z",
   "subjects": [
     {
       "slug": "observability",
@@ -28,6 +28,84 @@
     }
   ],
   "editions": [
+    {
+      "date": "2026-11-29",
+      "published_at": "2026-11-29T11:00:02Z",
+      "window": {
+        "start": "2026-11-28T11:00:02Z",
+        "end": "2026-11-29T11:00:02Z",
+        "duration": "23:59:59"
+      },
+      "path": "briefings/2026-11-29/index.html",
+      "total_items": 6,
+      "subjects": [
+        {
+          "slug": "observability",
+          "title": "Observability",
+          "lang": "en",
+          "count": 6,
+          "path": "briefings/2026-11-29/observability.html",
+          "headlines": [
+            {
+              "title": "OpenObserve introduces a shared node-memory budget",
+              "url": "https://github.com/openobserve/openobserve/pull/17201"
+            },
+            {
+              "title": "Loki adds SCRAM authentication for Kafka clients",
+              "url": "https://github.com/grafana/loki/pull/21719"
+            },
+            {
+              "title": "Netdata remote Windows WMI collector gains Kerberos authentication",
+              "url": "https://github.com/netdata/netdata/pull/25034"
+            },
+            {
+              "title": "Vector VRL can replace distribution-metric samples",
+              "url": "https://github.com/vectordotdev/vector/pull/27320"
+            },
+            {
+              "title": "Netdata ping collector adds a latency-distribution heatmap",
+              "url": "https://github.com/netdata/netdata/pull/25037"
+            },
+            {
+              "title": "Jaeger rejects Badger settings that could crash startup or hide spans",
+              "url": "https://github.com/jaegertracing/jaeger/pull/9811"
+            }
+          ]
+        },
+        {
+          "slug": "ai",
+          "title": "AI industry & research",
+          "lang": "en",
+          "count": 0,
+          "path": "briefings/2026-11-29/ai.html",
+          "headlines": []
+        },
+        {
+          "slug": "agentic-ai",
+          "title": "Agentic AI papers",
+          "lang": "en",
+          "count": 0,
+          "path": "briefings/2026-11-29/agentic-ai.html",
+          "headlines": []
+        },
+        {
+          "slug": "spanish-startups",
+          "title": "Spanish startups",
+          "lang": "es",
+          "count": 0,
+          "path": "briefings/2026-11-29/spanish-startups.html",
+          "headlines": []
+        },
+        {
+          "slug": "podcasts",
+          "title": "Podcasts",
+          "lang": "en",
+          "count": 0,
+          "path": "briefings/2026-11-29/podcasts.html",
+          "headlines": []
+        }
+      ]
+    },
     {
       "date": "2026-11-28",
       "published_at": "2026-11-28T11:00:02Z",
