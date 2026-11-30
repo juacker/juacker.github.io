@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T21:45:02Z",
+  "generated_at": "2026-11-30T11:15:29Z",
   "subjects": [
     {
       "slug": "observability",
@@ -28,6 +28,130 @@
     }
   ],
   "editions": [
+    {
+      "date": "2026-11-30",
+      "published_at": "2026-11-30T11:00:03Z",
+      "window": {
+        "start": "2026-11-29T11:00:02Z",
+        "end": "2026-11-30T11:00:03Z",
+        "duration": "24:00:01"
+      },
+      "path": "briefings/2026-11-30/index.html",
+      "total_items": 17,
+      "subjects": [
+        {
+          "slug": "observability",
+          "title": "Observability",
+          "lang": "en",
+          "count": 7,
+          "path": "briefings/2026-11-30/observability.html",
+          "headlines": [
+            {
+              "title": "OpenTelemetry adds a development span Type field to its traces model",
+              "url": "https://github.com/open-telemetry/opentelemetry-specification/pull/5433"
+            },
+            {
+              "title": "OpenTelemetry Collector marks its OTLP receiver stable",
+              "url": "https://github.com/open-telemetry/opentelemetry-collector/pull/16470"
+            },
+            {
+              "title": "OpenObserve corrects HEC overload and write-failure responses",
+              "url": "https://github.com/openobserve/openobserve/pull/17346"
+            },
+            {
+              "title": "OpenObserve adds chart-point links to logs, traces and metrics",
+              "url": "https://github.com/openobserve/openobserve/pull/16428"
+            },
+            {
+              "title": "Prometheus preserves integer precision when converting histograms",
+              "url": "https://github.com/prometheus/prometheus/pull/20330"
+            },
+            {
+              "title": "Prometheus stops histogram conversion after query cancellation",
+              "url": "https://github.com/prometheus/prometheus/pull/20288"
+            },
+            {
+              "title": "Netdata adds WMI plugin to its Linux build and package definitions",
+              "url": "https://github.com/netdata/netdata/pull/25056"
+            }
+          ]
+        },
+        {
+          "slug": "ai",
+          "title": "AI industry & research",
+          "lang": "en",
+          "count": 2,
+          "path": "briefings/2026-11-30/ai.html",
+          "headlines": [
+            {
+              "title": "AWS announces AI-enabled Quick Docs, Sheets and Slides",
+              "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-quick-docs-preview/"
+            },
+            {
+              "title": "AI coding startup Rocket plans to close after funding falls through",
+              "url": "https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/"
+            }
+          ]
+        },
+        {
+          "slug": "agentic-ai",
+          "title": "Agentic AI papers",
+          "lang": "en",
+          "count": 8,
+          "path": "briefings/2026-11-30/agentic-ai.html",
+          "headlines": [
+            {
+              "title": "MultiVerse tests delegated tool use across service and agent harnesses",
+              "url": "https://arxiv.org/abs/2611.37957"
+            },
+            {
+              "title": "SudoBench tests whether agents respect contextual authorization",
+              "url": "https://arxiv.org/abs/2611.35886"
+            },
+            {
+              "title": "CoworkerBench evaluates agents in simulated organizations",
+              "url": "https://arxiv.org/abs/2611.36650"
+            },
+            {
+              "title": "Tool-response probing improves agents’ function calls",
+              "url": "https://arxiv.org/abs/2611.36974"
+            },
+            {
+              "title": "Mobile-memory benchmark separates remembered and current facts",
+              "url": "https://arxiv.org/abs/2611.37136"
+            },
+            {
+              "title": "ProCAP splits agent training credit by compliance, adaptation and progress",
+              "url": "https://arxiv.org/abs/2611.37624"
+            },
+            {
+              "title": "Typed workflows compile repeated agent tasks into cheaper executions",
+              "url": "https://arxiv.org/abs/2611.36322"
+            },
+            {
+              "title": "DeltaScience evaluates agents on scientific deliverables",
+              "url": "https://arxiv.org/abs/2611.35868"
+            }
+          ]
+        },
+        {
+          "slug": "spanish-startups",
+          "title": "Spanish startups",
+          "lang": "es",
+          "count": 0,
+          "path": "briefings/2026-11-30/spanish-startups.html",
+          "headlines": []
+        },
+        {
+          "slug": "podcasts",
+          "title": "Podcasts",
+          "lang": "en",
+          "count": 0,
+          "path": "briefings/2026-11-30/podcasts.html",
+          "headlines": []
+        }
+      ]
+    },
     {
       "date": "2026-11-29",
       "published_at": "2026-11-29T11:00:02Z",

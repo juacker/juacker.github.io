@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <title>Daily briefing · Monday 30 November 2026 · Juan Cañete</title>
+  <meta name="description" content="Daily briefing of Monday 30 November 2026: 17 items across 5 subjects.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://juacker.github.io/briefings/2026-11-30/">
+  <meta property="og:site_name" content="Juan Cañete">
+  <meta property="og:title" content="Daily briefing · Monday 30 November 2026">
+  <meta property="og:description" content="Daily briefing of Monday 30 November 2026: 17 items across 5 subjects.">
+  <meta property="og:image" content="https://juacker.github.io/assets/social-card.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Daily briefing · Monday 30 November 2026">
+  <meta name="twitter:description" content="Daily briefing of Monday 30 November 2026: 17 items across 5 subjects.">
+  <meta name="twitter:image" content="https://juacker.github.io/assets/social-card.png">
+  <link rel="icon" type="image/svg+xml" href="../../favicon.svg">
+  <link rel="stylesheet" href="../../assets/site.css?v=5">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="wrap site-header__inner">
+      <a class="site-header__brand" href="../../">Juan Cañete</a>
+      <nav class="site-nav" aria-label="Main">
+        <ul role="list">
+          <li><a href="../../briefings/">Briefings</a></li>
+          <li><a href="../../cv.html">CV</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" class="briefing briefing--edition">
+    <header class="briefing__head">
+      <p class="briefing__eyebrow"><a href="../">All briefings</a> / Daily briefing</p>
+      <h1 class="briefing__title">Monday 30 November 2026</h1>
+      <p class="briefing__meta">17 items · 5 subjects · Coverage window 29 Nov 2026 11:00:02 UTC to 30 Nov 2026 11:00:03 UTC (24:00:01)</p>
+      <nav class="edition-toc" aria-label="Subjects in this edition">
+        <ul role="list">
+          <li><a href="#observability">Observability <span class="edition-toc__count">7<span class="visually-hidden"> items</span></span></a></li>
+          <li><a href="#ai">AI industry &amp; research <span class="edition-toc__count">2<span class="visually-hidden"> items</span></span></a></li>
+          <li><a href="#agentic-ai">Agentic AI papers <span class="edition-toc__count">8<span class="visually-hidden"> items</span></span></a></li>
+          <li><a href="#spanish-startups">Spanish startups <span class="lang-badge" aria-hidden="true">ES</span><span class="visually-hidden"> (in Spanish)</span> <span class="edition-toc__count">0<span class="visually-hidden"> items</span></span></a></li>
+          <li><a href="#podcasts">Podcasts <span class="edition-toc__count">0<span class="visually-hidden"> items</span></span></a></li>
+        </ul>
+      </nav>
+    </header>
+    <div class="briefing__subjects">
+      <section class="subject" id="observability" aria-labelledby="observability-title">
+        <h2 class="subject__title" id="observability-title">Observability</h2>
+        <p class="subject__meta">7 items</p>
+        <ul class="subject__items" role="list">
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://github.com/open-telemetry/opentelemetry-specification/pull/5433">OpenTelemetry adds a development span Type field to its traces model</a></h3>
+            <p class="subject__source">OpenTelemetry specification PR #5433, merged 29 Nov 2026</p>
+            <p class="subject__summary">The specification added a development-stage Type field to the span data model, following the earlier span-type proposal and a corresponding protocol change. Implementations can use the field to distinguish span roles more precisely as the model develops.</p>
+          </li>
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://github.com/open-telemetry/opentelemetry-collector/pull/16470">OpenTelemetry Collector marks its OTLP receiver stable</a></h3>
+            <p class="subject__source">OpenTelemetry Collector PR #16470, merged 30 Nov 2026</p>
+            <p class="subject__summary">The Collector changed the OTLP receiver module classification from development to stable. The change records its supported status in the project, without introducing a new receiver protocol.</p>
+          </li>
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://github.com/openobserve/openobserve/pull/17346">OpenObserve corrects HEC overload and write-failure responses</a></h3>
+            <p class="subject__source">OpenObserve PR #17346, merged 30 Nov 2026</p>
+            <p class="subject__summary">The HEC ingestion endpoint now returns HTTP 503 for overload and no longer acknowledges a batch when its write fails. Senders can distinguish a retryable refusal from a successful ingestion, reducing the risk of silently dropped logs.</p>
+          </li>
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://github.com/openobserve/openobserve/pull/16428">OpenObserve adds chart-point links to logs, traces and metrics</a></h3>
+            <p class="subject__source">OpenObserve PR #16428, merged 30 Nov 2026</p>
+            <p class="subject__summary">A merged dashboard change adds a context menu on supported chart points that opens logs, traces or metrics scoped to the clicked time and series. It shortens the path from a chart anomaly to the underlying telemetry.</p>
+          </li>
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://github.com/prometheus/prometheus/pull/20330">Prometheus preserves integer precision when converting histograms</a></h3>
+            <p class="subject__source">Prometheus PR #20330, merged 30 Nov 2026</p>
+            <p class="subject__summary">Prometheus now accumulates integer bucket counts before converting native histograms with custom buckets to classic buckets. The previous conversion could lose small increments at large counts, making the +Inf bucket smaller than the total count.</p>
+          </li>
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://github.com/prometheus/prometheus/pull/20288">Prometheus stops histogram conversion after query cancellation</a></h3>
+            <p class="subject__source">Prometheus PR #20288, merged 30 Nov 2026</p>
+            <p class="subject__summary">The query cancellation context now reaches native-to-classic histogram conversion, with checks between samples and output series. A canceled or timed-out query no longer keeps draining the remaining history through this conversion path.</p>
+          </li>
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://github.com/netdata/netdata/pull/25056">Netdata adds WMI plugin to its Linux build and package definitions</a></h3>
+            <p class="subject__source">Netdata PR #25056, merged 29 Nov 2026</p>
+            <p class="subject__summary">Netdata merged a change to build its agentless remote Windows WMI plugin by default on Linux and include it in native, static and Docker artifacts. The PR states that no release tag contains the plugin yet, so availability depends on a subsequent release.</p>
+          </li>
+        </ul>
+      </section>
+      <section class="subject" id="ai" aria-labelledby="ai-title">
+        <h2 class="subject__title" id="ai-title">AI industry &amp; research</h2>
+        <p class="subject__meta">2 items</p>
+        <ul class="subject__items" role="list">
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://aws.amazon.com/about-aws/whats-new/2026/11/aws-quick-docs-preview/">AWS announces AI-enabled Quick Docs, Sheets and Slides</a></h3>
+            <p class="subject__source">AWS announcement, 30 Nov 2026</p>
+            <p class="subject__summary">AWS announced document, spreadsheet and presentation tools in its Quick workspace that let users and agents work on the same files. Quick Docs is scheduled for preview in December; Sheets and Slides are due to follow in January, so the announcement does not represent general availability.</p>
+          </li>
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/">AI coding startup Rocket plans to close after funding falls through</a></h3>
+            <p class="subject__source">TechCrunch, 29 Nov 2026 15:36 UTC</p>
+            <p class="subject__summary">India-based Rocket told users it will shut down its AI coding service on 31 December and asked them to export code and data. Its spokesperson said investors canceled a planned round after the founder became seriously ill, leaving only months of runway; the company disputed separate reports of revenue discrepancies.</p>
+          </li>
+        </ul>
+      </section>
+      <section class="subject" id="agentic-ai" aria-labelledby="agentic-ai-title">
+        <h2 class="subject__title" id="agentic-ai-title">Agentic AI papers</h2>
+        <p class="subject__meta">8 items</p>
+        <ul class="subject__items" role="list">
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://arxiv.org/abs/2611.37957">MultiVerse tests delegated tool use across service and agent harnesses</a></h3>
+            <p class="subject__source">arXiv:2611.37957, announced 30 Nov 2026</p>
+            <p class="subject__summary">MultiVerse simulates 35 services and 809 tools to test cross-service tasks, missing-information requests and behavioral instructions under five harnesses. In the authors’ evaluation, the strongest model-harness combination completed 70% of tasks, and agents often failed to ask users for information required to finish.</p>
+          </li>
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://arxiv.org/abs/2611.35886">SudoBench tests whether agents respect contextual authorization</a></h3>
+            <p class="subject__source">arXiv:2611.35886, announced 30 Nov 2026</p>
+            <p class="subject__summary">SudoBench pairs 135 scenarios that differ by one authorization fact, requiring agents to act in one case and refuse in the other. The authors report low joint success without runtime context and show that source labels and user capability data improve, but do not resolve, the problem.</p>
+          </li>
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://arxiv.org/abs/2611.36650">CoworkerBench evaluates agents in simulated organizations</a></h3>
+            <p class="subject__source">arXiv:2611.36650, announced 30 Nov 2026</p>
+            <p class="subject__summary">CoworkerBench places agents in a simulated workday with colleagues, roles and authority limits across 100 tasks validated by professionals. The best model completed 84% of tasks at least once over three runs, but only 50% in every run, with failures concentrated in organizational judgment.</p>
+          </li>
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://arxiv.org/abs/2611.36974">Tool-response probing improves agents’ function calls</a></h3>
+            <p class="subject__source">arXiv:2611.36974, announced 30 Nov 2026</p>
+            <p class="subject__summary">The paper has an agent probe tools in a sandbox before a task and retrieve short examples of actual responses during execution. On BFCL, the authors report an increase from 41.75% to 49.75% for one model at 1.09 times the plain tool-calling token use.</p>
+          </li>
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://arxiv.org/abs/2611.37136">Mobile-memory benchmark separates remembered and current facts</a></h3>
+            <p class="subject__source">arXiv:2611.37136, announced 30 Nov 2026</p>
+            <p class="subject__summary">R²-MobileMemory tests 513 tasks in evolving mobile environments where stored memories can diverge from live app state. Combining memory with device search improved one model’s success to 56.3%, while simple dense retrieval matched more costly memory backends in the reported comparisons.</p>
+          </li>
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://arxiv.org/abs/2611.37624">ProCAP splits agent training credit by compliance, adaptation and progress</a></h3>
+            <p class="subject__source">arXiv:2611.37624, announced 30 Nov 2026</p>
+            <p class="subject__summary">ProCAP assigns turn-level credit on three separate dimensions, then caps credit for compliance or execution failures before combining it with outcome rewards. The authors report gains over GRPO on three long-horizon agent benchmarks at 4B and 9B model scales.</p>
+          </li>
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://arxiv.org/abs/2611.36322">Typed workflows compile repeated agent tasks into cheaper executions</a></h3>
+            <p class="subject__source">arXiv:2611.36322, announced 30 Nov 2026</p>
+            <p class="subject__summary">The paper compiles successful agent traces into a typed graph of execution, bounded decisions and generation steps. On held-out AppWorld instances, the authors report the compiled workflows completed tasks at 98 times lower cost and 76 times faster per run, after a one-time compilation cost.</p>
+          </li>
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://arxiv.org/abs/2611.35868">DeltaScience evaluates agents on scientific deliverables</a></h3>
+            <p class="subject__source">arXiv:2611.35868, announced 30 Nov 2026</p>
+            <p class="subject__summary">DeltaScience proposes acceptance-tested scientific tasks rather than isolated questions and reports 65 private tasks across seven discipline groups. Its evaluation of 11 model-harness configurations found substantial differences in repeatability and harness effects; the private task set limits independent replication of the reported scores.</p>
+          </li>
+        </ul>
+      </section>
+      <section class="subject" id="spanish-startups" aria-labelledby="spanish-startups-title">
+        <h2 class="subject__title" id="spanish-startups-title">Spanish startups</h2>
+        <p class="subject__meta">0 items · In Spanish</p>
+        <p class="subject__empty" lang="es">No se encontraron noticias que cumplieran los criterios.</p>
+      </section>
+      <section class="subject" id="podcasts" aria-labelledby="podcasts-title">
+        <h2 class="subject__title" id="podcasts-title">Podcasts</h2>
+        <p class="subject__meta">0 items</p>
+        <p class="subject__empty">No episode met the verified human-speaker and publication-window criteria.</p>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <h2 class="visually-hidden">Contact</h2>
+      <ul role="list">
+        <li><a href="../../">Home</a></li>
+        <li><a href="mailto:juacker@komlog.org">juacker@komlog.org</a></li>
+        <li><a href="https://github.com/juacker">GitHub</a></li>
+        <li><a href="https://linkedin.com/in/juacker">LinkedIn</a></li>
+      </ul>
+    </div>
+  </footer>
+</body>
+</html>

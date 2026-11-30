@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <title>Observability · Monday 30 November 2026 · Juan Cañete</title>
+  <meta name="description" content="Observability — 7 items from the daily briefing of Monday 30 November 2026.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://juacker.github.io/briefings/2026-11-30/observability.html">
+  <meta property="og:site_name" content="Juan Cañete">
+  <meta property="og:title" content="Observability · Monday 30 November 2026">
+  <meta property="og:description" content="Observability — 7 items from the daily briefing of Monday 30 November 2026.">
+  <meta property="og:image" content="https://juacker.github.io/assets/social-card.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Observability · Monday 30 November 2026">
+  <meta name="twitter:description" content="Observability — 7 items from the daily briefing of Monday 30 November 2026.">
+  <meta name="twitter:image" content="https://juacker.github.io/assets/social-card.png">
+  <link rel="icon" type="image/svg+xml" href="../../favicon.svg">
+  <link rel="stylesheet" href="../../assets/site.css?v=5">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="wrap site-header__inner">
+      <a class="site-header__brand" href="../../">Juan Cañete</a>
+      <nav class="site-nav" aria-label="Main">
+        <ul role="list">
+          <li><a href="../../briefings/">Briefings</a></li>
+          <li><a href="../../cv.html">CV</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" class="briefing briefing--subject">
+    <header class="briefing__head">
+      <p class="briefing__eyebrow"><a href="index.html#observability">← Full edition</a> · Daily briefing</p>
+      <h1 class="briefing__title">Observability</h1>
+      <p class="briefing__meta">7 items · English · Coverage window 29 Nov 2026 11:00:02 UTC to 30 Nov 2026 11:00:03 UTC (24:00:01)</p>
+    </header>
+    <section class="briefing__subjects" aria-label="Stories">
+      <article class="subject">
+        <h2 class="subject__title">Stories</h2>
+        <ul class="subject__items" role="list">
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://github.com/open-telemetry/opentelemetry-specification/pull/5433">OpenTelemetry adds a development span Type field to its traces model</a></h3>
+            <p class="subject__source">OpenTelemetry specification PR #5433, merged 29 Nov 2026</p>
+            <p class="subject__summary">The specification added a development-stage Type field to the span data model, following the earlier span-type proposal and a corresponding protocol change. Implementations can use the field to distinguish span roles more precisely as the model develops.</p>
+          </li>
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://github.com/open-telemetry/opentelemetry-collector/pull/16470">OpenTelemetry Collector marks its OTLP receiver stable</a></h3>
+            <p class="subject__source">OpenTelemetry Collector PR #16470, merged 30 Nov 2026</p>
+            <p class="subject__summary">The Collector changed the OTLP receiver module classification from development to stable. The change records its supported status in the project, without introducing a new receiver protocol.</p>
+          </li>
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://github.com/openobserve/openobserve/pull/17346">OpenObserve corrects HEC overload and write-failure responses</a></h3>
+            <p class="subject__source">OpenObserve PR #17346, merged 30 Nov 2026</p>
+            <p class="subject__summary">The HEC ingestion endpoint now returns HTTP 503 for overload and no longer acknowledges a batch when its write fails. Senders can distinguish a retryable refusal from a successful ingestion, reducing the risk of silently dropped logs.</p>
+          </li>
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://github.com/openobserve/openobserve/pull/16428">OpenObserve adds chart-point links to logs, traces and metrics</a></h3>
+            <p class="subject__source">OpenObserve PR #16428, merged 30 Nov 2026</p>
+            <p class="subject__summary">A merged dashboard change adds a context menu on supported chart points that opens logs, traces or metrics scoped to the clicked time and series. It shortens the path from a chart anomaly to the underlying telemetry.</p>
+          </li>
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://github.com/prometheus/prometheus/pull/20330">Prometheus preserves integer precision when converting histograms</a></h3>
+            <p class="subject__source">Prometheus PR #20330, merged 30 Nov 2026</p>
+            <p class="subject__summary">Prometheus now accumulates integer bucket counts before converting native histograms with custom buckets to classic buckets. The previous conversion could lose small increments at large counts, making the +Inf bucket smaller than the total count.</p>
+          </li>
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://github.com/prometheus/prometheus/pull/20288">Prometheus stops histogram conversion after query cancellation</a></h3>
+            <p class="subject__source">Prometheus PR #20288, merged 30 Nov 2026</p>
+            <p class="subject__summary">The query cancellation context now reaches native-to-classic histogram conversion, with checks between samples and output series. A canceled or timed-out query no longer keeps draining the remaining history through this conversion path.</p>
+          </li>
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://github.com/netdata/netdata/pull/25056">Netdata adds WMI plugin to its Linux build and package definitions</a></h3>
+            <p class="subject__source">Netdata PR #25056, merged 29 Nov 2026</p>
+            <p class="subject__summary">Netdata merged a change to build its agentless remote Windows WMI plugin by default on Linux and include it in native, static and Docker artifacts. The PR states that no release tag contains the plugin yet, so availability depends on a subsequent release.</p>
+          </li>
+        </ul>
+      </article>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <h2 class="visually-hidden">Contact</h2>
+      <ul role="list">
+        <li><a href="../../">Home</a></li>
+        <li><a href="mailto:juacker@komlog.org">juacker@komlog.org</a></li>
+        <li><a href="https://github.com/juacker">GitHub</a></li>
+        <li><a href="https://linkedin.com/in/juacker">LinkedIn</a></li>
+      </ul>
+    </div>
+  </footer>
+</body>
+</html>
