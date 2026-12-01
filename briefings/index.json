@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T11:15:29Z",
+  "generated_at": "2026-12-01T11:17:24Z",
   "subjects": [
     {
       "slug": "observability",
@@ -28,6 +28,164 @@
     }
   ],
   "editions": [
+    {
+      "date": "2026-12-01",
+      "published_at": "2026-12-01T11:00:01Z",
+      "window": {
+        "start": "2026-11-30T11:00:03Z",
+        "end": "2026-12-01T11:00:01Z",
+        "duration": "23:59:58"
+      },
+      "path": "briefings/2026-12-01/index.html",
+      "total_items": 25,
+      "subjects": [
+        {
+          "slug": "observability",
+          "title": "Observability",
+          "lang": "en",
+          "count": 8,
+          "path": "briefings/2026-12-01/observability.html",
+          "headlines": [
+            {
+              "title": "OpenTelemetry Python patch release redacts sensitive query values",
+              "url": "https://github.com/open-telemetry/opentelemetry-python-contrib/releases/tag/v0.66b3"
+            },
+            {
+              "title": "Mimir 3.2.7 fixes excessive TSDB reloads and Alertmanager fallback",
+              "url": "https://github.com/grafana/mimir/releases/tag/mimir-3.2.7"
+            },
+            {
+              "title": "Prometheus fixes incorrect results from native histogram bucket skipping",
+              "url": "https://github.com/prometheus/prometheus/pull/20099"
+            },
+            {
+              "title": "Prometheus cuts repeated work in wide range vector queries",
+              "url": "https://github.com/prometheus/prometheus/pull/20353"
+            },
+            {
+              "title": "Prometheus adds cursors to experimental search endpoints",
+              "url": "https://github.com/prometheus/prometheus/pull/20555"
+            },
+            {
+              "title": "Vector flushes partial disk-buffered sink batches on shutdown",
+              "url": "https://github.com/vectordotdev/vector/pull/27260"
+            },
+            {
+              "title": "Grafana Alloy keeps Docker log positions across configuration reloads",
+              "url": "https://github.com/grafana/alloy/pull/7796"
+            },
+            {
+              "title": "Blackbox Exporter drains active probes during termination",
+              "url": "https://github.com/prometheus/blackbox_exporter/pull/1741"
+            }
+          ]
+        },
+        {
+          "slug": "ai",
+          "title": "AI industry & research",
+          "lang": "en",
+          "count": 3,
+          "path": "briefings/2026-12-01/ai.html",
+          "headlines": [
+            {
+              "title": "Ai2 releases five small open Olmicro language models",
+              "url": "https://huggingface.co/blog/allenai/olmicro"
+            },
+            {
+              "title": "IBM releases Granite Docling V2 document conversion models",
+              "url": "https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models"
+            },
+            {
+              "title": "Google adds opt-out for use of Search Services History in AI training",
+              "url": "https://blog.google/products-and-platforms/products/search/search-services-history-controls/"
+            }
+          ]
+        },
+        {
+          "slug": "agentic-ai",
+          "title": "Agentic AI papers",
+          "lang": "en",
+          "count": 8,
+          "path": "briefings/2026-12-01/agentic-ai.html",
+          "headlines": [
+            {
+              "title": "TAE-Bench measures tool-use efficiency alongside task success",
+              "url": "https://arxiv.org/abs/2611.38972"
+            },
+            {
+              "title": "SWE-Team-Bench tests coding-agent teams with split information",
+              "url": "https://arxiv.org/abs/2611.38759"
+            },
+            {
+              "title": "LifecycleSkillBench tests reusable agent skills after environmental change",
+              "url": "https://arxiv.org/abs/2611.39662"
+            },
+            {
+              "title": "PhoneBench finds large gap in multi-app phone tasks",
+              "url": "https://arxiv.org/abs/2611.41383"
+            },
+            {
+              "title": "No Reset measures agents across persistent task sequences",
+              "url": "https://arxiv.org/abs/2611.41417"
+            },
+            {
+              "title": "FrontierCowork benchmarks continuing professional work",
+              "url": "https://arxiv.org/abs/2611.41685"
+            },
+            {
+              "title": "OmniMemBench evaluates long-term multimodal agent memory",
+              "url": "https://arxiv.org/abs/2611.41580"
+            },
+            {
+              "title": "AGIBenchmark tests corrections and uncertain operation outcomes",
+              "url": "https://arxiv.org/abs/2611.40700"
+            }
+          ]
+        },
+        {
+          "slug": "spanish-startups",
+          "title": "Spanish startups",
+          "lang": "es",
+          "count": 5,
+          "path": "briefings/2026-12-01/spanish-startups.html",
+          "headlines": [
+            {
+              "title": "Kelo capta 1,2 millones de euros para ampliar su plataforma de IA",
+              "url": "https://elreferente.es/inversiones/kelo-levanta-12-millones-de-euros/"
+            },
+            {
+              "title": "Undara Bio cierra una ronda semilla de 4,15 millones",
+              "url": "https://elreferente.es/inversiones/invivo-partners-lidera-una-ronda-de-financiacion-de-415-millones-de-euros-en-undara-bio/"
+            },
+            {
+              "title": "InspectRail obtiene 1,5 millones para ampliar su tecnología ferroviaria",
+              "url": "https://elreferente.es/inversiones/inspectrail-cierra-una-ronda-de-15-millones-de-euros/"
+            },
+            {
+              "title": "Reversa obtiene 750.000 euros para su tecnología regulatoria",
+              "url": "https://elreferente.es/inversiones/reversa-cierra-750-000-euros-de-financiacion-para-que-la-ia-resuelva-el-trabajo-regulatorio-de-empresas-e-instituciones/"
+            },
+            {
+              "title": "BioTrack selecciona ocho startups para su primera aceleradora gallega",
+              "url": "https://elreferente.es/startups/la-business-factory-biotrack-selecciona-a-ocho-startups/"
+            }
+          ]
+        },
+        {
+          "slug": "podcasts",
+          "title": "Podcasts",
+          "lang": "en",
+          "count": 1,
+          "path": "briefings/2026-12-01/podcasts.html",
+          "headlines": [
+            {
+              "title": "Latent Space: Viren Jain on mapping a fly brain",
+              "url": "https://lspace.beehiiv.com/podcast/s/latent_space_the_ai_engineer_podcast/your_brain_is_not_ram_your_personality_is_in_the_wetware_viren_jain_google_research"
+            }
+          ]
+        }
+      ]
+    },
     {
       "date": "2026-11-30",
       "published_at": "2026-11-30T11:00:03Z",

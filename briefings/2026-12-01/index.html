@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <title>Daily briefing · Tuesday 1 December 2026 · Juan Cañete</title>
+  <meta name="description" content="Daily briefing of Tuesday 1 December 2026: 25 items across 5 subjects.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://juacker.github.io/briefings/2026-12-01/">
+  <meta property="og:site_name" content="Juan Cañete">
+  <meta property="og:title" content="Daily briefing · Tuesday 1 December 2026">
+  <meta property="og:description" content="Daily briefing of Tuesday 1 December 2026: 25 items across 5 subjects.">
+  <meta property="og:image" content="https://juacker.github.io/assets/social-card.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Daily briefing · Tuesday 1 December 2026">
+  <meta name="twitter:description" content="Daily briefing of Tuesday 1 December 2026: 25 items across 5 subjects.">
+  <meta name="twitter:image" content="https://juacker.github.io/assets/social-card.png">
+  <link rel="icon" type="image/svg+xml" href="../../favicon.svg">
+  <link rel="stylesheet" href="../../assets/site.css?v=5">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="wrap site-header__inner">
+      <a class="site-header__brand" href="../../">Juan Cañete</a>
+      <nav class="site-nav" aria-label="Main">
+        <ul role="list">
+          <li><a href="../../briefings/">Briefings</a></li>
+          <li><a href="../../cv.html">CV</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" class="briefing briefing--edition">
+    <header class="briefing__head">
+      <p class="briefing__eyebrow"><a href="../">All briefings</a> / Daily briefing</p>
+      <h1 class="briefing__title">Tuesday 1 December 2026</h1>
+      <p class="briefing__meta">25 items · 5 subjects · Coverage window 30 Nov 2026 11:00:03 UTC to 1 Dec 2026 11:00:01 UTC (23:59:58)</p>
+      <nav class="edition-toc" aria-label="Subjects in this edition">
+        <ul role="list">
+          <li><a href="#observability">Observability <span class="edition-toc__count">8<span class="visually-hidden"> items</span></span></a></li>
+          <li><a href="#ai">AI industry &amp; research <span class="edition-toc__count">3<span class="visually-hidden"> items</span></span></a></li>
+          <li><a href="#agentic-ai">Agentic AI papers <span class="edition-toc__count">8<span class="visually-hidden"> items</span></span></a></li>
+          <li><a href="#spanish-startups">Spanish startups <span class="lang-badge" aria-hidden="true">ES</span><span class="visually-hidden"> (in Spanish)</span> <span class="edition-toc__count">5<span class="visually-hidden"> items</span></span></a></li>
+          <li><a href="#podcasts">Podcasts <span class="edition-toc__count">1<span class="visually-hidden"> item</span></span></a></li>
+        </ul>
+      </nav>
+    </header>
+    <div class="briefing__subjects">
+      <section class="subject" id="observability" aria-labelledby="observability-title">
+        <h2 class="subject__title" id="observability-title">Observability</h2>
+        <p class="subject__meta">8 items</p>
+        <ul class="subject__items" role="list">
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://github.com/open-telemetry/opentelemetry-python-contrib/releases/tag/v0.66b3">OpenTelemetry Python patch release redacts sensitive query values</a></h3>
+            <p class="subject__source">OpenTelemetry Python contrib release v0.66b3, 1 Dec 2026</p>
+            <p class="subject__summary">The Python instrumentation patch release redacts sensitive query parameter values in WSGI, ASGI and AWS Lambda telemetry, including AWS signature and credential parameters. The companion core SDK patch, v1.45.3, was also published in the window.</p>
+          </li>
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://github.com/grafana/mimir/releases/tag/mimir-3.2.7">Mimir 3.2.7 fixes excessive TSDB reloads and Alertmanager fallback</a></h3>
+            <p class="subject__source">Grafana Mimir release 3.2.7, 30 Nov 2026</p>
+            <p class="subject__summary">The patch release stops tenant TSDBs from reloading blocks and mapping head chunks every second instead of every minute, a CPU regression since 3.1.0. It also repairs fallback Alertmanager configuration handling for tenants without their own configuration.</p>
+          </li>
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://github.com/prometheus/prometheus/pull/20099">Prometheus fixes incorrect results from native histogram bucket skipping</a></h3>
+            <p class="subject__source">Prometheus PR #20099, merged 30 Nov 2026</p>
+            <p class="subject__summary">PromQL now skips native histogram bucket decoding only for operations known to use count and sum alone. The prior default could omit buckets needed by an unlisted operation and return an incorrect result without an error.</p>
+          </li>
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://github.com/prometheus/prometheus/pull/20353">Prometheus cuts repeated work in wide range vector queries</a></h3>
+            <p class="subject__source">Prometheus PR #20353, merged 30 Nov 2026</p>
+            <p class="subject__summary">The engine advances overlapping sample windows without shifting full slices at each step and scans only new sample pairs for several range functions. The PR reports large CPU reductions in its benchmarks for wide, multi-step queries.</p>
+          </li>
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://github.com/prometheus/prometheus/pull/20555">Prometheus adds cursors to experimental search endpoints</a></h3>
+            <p class="subject__source">Prometheus PR #20555, merged 1 Dec 2026</p>
+            <p class="subject__summary">The feature-flagged metric-name and label search APIs gained cursor pagination for alphabetically ordered results. Clients can request the next page without repeating the search parameters; score-sorted cursors remain future work.</p>
+          </li>
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://github.com/vectordotdev/vector/pull/27260">Vector flushes partial disk-buffered sink batches on shutdown</a></h3>
+            <p class="subject__source">Vector PR #27260, merged 30 Nov 2026</p>
+            <p class="subject__summary">Vector separates input exhaustion from acknowledgement completion during disk-buffer shutdown. This lets a sink flush a partial final batch and persist its reader checkpoint without waiting for the batch timeout or prematurely reporting success.</p>
+          </li>
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://github.com/grafana/alloy/pull/7796">Grafana Alloy keeps Docker log positions across configuration reloads</a></h3>
+            <p class="subject__source">Grafana Alloy PR #7796, merged 1 Dec 2026</p>
+            <p class="subject__summary">The Docker log source retains stored positions when its configuration reloads and no longer blocks reload or shutdown while stopping tailers. The PR says changing labels across restarts remains a separate issue.</p>
+          </li>
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://github.com/prometheus/blackbox_exporter/pull/1741">Blackbox Exporter drains active probes during termination</a></h3>
+            <p class="subject__source">Prometheus Blackbox Exporter PR #1741, merged 30 Nov 2026</p>
+            <p class="subject__summary">The exporter now shuts down its HTTP server gracefully on SIGTERM, allowing active probes to finish before exit. Previously a rolling restart could cut probes short and produce failed scrape or probe alerts.</p>
+          </li>
+        </ul>
+      </section>
+      <section class="subject" id="ai" aria-labelledby="ai-title">
+        <h2 class="subject__title" id="ai-title">AI industry &amp; research</h2>
+        <p class="subject__meta">3 items</p>
+        <ul class="subject__items" role="list">
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://huggingface.co/blog/allenai/olmicro">Ai2 releases five small open Olmicro language models</a></h3>
+            <p class="subject__source">Ai2 announcement, 30 Nov 2026</p>
+            <p class="subject__summary">Ai2 released five hybrid base models from 275 million to 2.7 billion parameters with 64,000-token context support. It also published training data, code, evaluation results and 1,707 intermediate checkpoints, enabling study of how the models change during training.</p>
+          </li>
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models">IBM releases Granite Docling V2 document conversion models</a></h3>
+            <p class="subject__source">IBM Granite announcement, 30 Nov 2026</p>
+            <p class="subject__summary">IBM released 500 million and 2 billion parameter vision-language models for converting pages into structured documents, including tables and formulas. The models are available under Apache 2.0 with a technical report and benchmark results.</p>
+          </li>
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://blog.google/products-and-platforms/products/search/search-services-history-controls/">Google adds opt-out for use of Search Services History in AI training</a></h3>
+            <p class="subject__source">Google announcement, 30 Nov 2026</p>
+            <p class="subject__summary">Google introduced a setting that lets users retain Search Services History while opting out of using future activity in Search, Maps and Shopping to train generative AI models. The company says the setting will roll out globally over the coming months.</p>
+          </li>
+        </ul>
+      </section>
+      <section class="subject" id="agentic-ai" aria-labelledby="agentic-ai-title">
+        <h2 class="subject__title" id="agentic-ai-title">Agentic AI papers</h2>
+        <p class="subject__meta">8 items</p>
+        <ul class="subject__items" role="list">
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://arxiv.org/abs/2611.38972">TAE-Bench measures tool-use efficiency alongside task success</a></h3>
+            <p class="subject__source">arXiv:2611.38972, announced 1 Dec 2026</p>
+            <p class="subject__summary">The benchmark contains 191 multimodal, long-horizon tasks and scores final correctness together with how agents acquire evidence through tools. A shared harness holds the tool environment constant across systems.</p>
+          </li>
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://arxiv.org/abs/2611.38759">SWE-Team-Bench tests coding-agent teams with split information</a></h3>
+            <p class="subject__source">arXiv:2611.38759, announced 1 Dec 2026</p>
+            <p class="subject__summary">The authors recast 250 SWE-bench scenarios as team tasks in which four or five agents hold different files, tools and approval authority. It measures whether agents resolve coding issues while coordinating those constraints.</p>
+          </li>
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://arxiv.org/abs/2611.39662">LifecycleSkillBench tests reusable agent skills after environmental change</a></h3>
+            <p class="subject__source">arXiv:2611.39662, announced 1 Dec 2026</p>
+            <p class="subject__summary">The benchmark pairs changes in facts, tools or policies with affected tasks and previously working tasks. It measures recovery, retention and error propagation after updates to reusable agent skills.</p>
+          </li>
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://arxiv.org/abs/2611.41383">PhoneBench finds large gap in multi-app phone tasks</a></h3>
+            <p class="subject__source">arXiv:2611.41383, announced 1 Dec 2026</p>
+            <p class="subject__summary">The authors evaluate everyday requests spanning 13 apps in an Android emulator. Their strongest tested model solved 10.5% of the 178-task hard split, despite much higher reported scores on existing single-app GUI benchmarks.</p>
+          </li>
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://arxiv.org/abs/2611.41417">No Reset measures agents across persistent task sequences</a></h3>
+            <p class="subject__source">arXiv:2611.41417, announced 1 Dec 2026</p>
+            <p class="subject__summary">The study turns GAIA2 and SWE-Bench Pro tasks into sequences of up to 40 tasks in one session, leaving tasks and graders unchanged. Performance and behavior vary by model as history, files and memory accumulate.</p>
+          </li>
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://arxiv.org/abs/2611.41685">FrontierCowork benchmarks continuing professional work</a></h3>
+            <p class="subject__source">arXiv:2611.41685, announced 1 Dec 2026</p>
+            <p class="subject__summary">The benchmark contains 120 tasks involving continuation of existing work, changing requirements and cross-resource dependencies. It defines six challenges for measuring agents on professional workflows.</p>
+          </li>
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://arxiv.org/abs/2611.41580">OmniMemBench evaluates long-term multimodal agent memory</a></h3>
+            <p class="subject__source">arXiv:2611.41580, announced 1 Dec 2026</p>
+            <p class="subject__summary">The benchmark combines images, audio and video across multi-session dialogues, with 6,655 questions and eight task types. It separates evidence retrieval from answer generation to identify memory failures more precisely.</p>
+          </li>
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://arxiv.org/abs/2611.40700">AGIBenchmark tests corrections and uncertain operation outcomes</a></h3>
+            <p class="subject__source">arXiv:2611.40700, announced 1 Dec 2026</p>
+            <p class="subject__summary">The benchmark uses 24 synthetic task families to test agents after explicit corrections and, for state-changing tasks, ambiguous operation outcomes. Separate scorers assess whether the final state meets the task goal.</p>
+          </li>
+        </ul>
+      </section>
+      <section class="subject" id="spanish-startups" aria-labelledby="spanish-startups-title">
+        <h2 class="subject__title" id="spanish-startups-title">Spanish startups</h2>
+        <p class="subject__meta">5 items · In Spanish</p>
+        <ul class="subject__items" role="list" lang="es">
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://elreferente.es/inversiones/kelo-levanta-12-millones-de-euros/">Kelo capta 1,2 millones de euros para ampliar su plataforma de IA</a></h3>
+            <p class="subject__source">El Referente, 1 dic 2026</p>
+            <p class="subject__summary">La empresa ha cerrado una ronda liderada por Plus Partners, con Decelera, Vaddin AM y más de 40 inversores particulares. Destinará los fondos al desarrollo de sus agentes de IA y a ampliar su equipo comercial.</p>
+          </li>
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://elreferente.es/inversiones/invivo-partners-lidera-una-ronda-de-financiacion-de-415-millones-de-euros-en-undara-bio/">Undara Bio cierra una ronda semilla de 4,15 millones</a></h3>
+            <p class="subject__source">El Referente, 30 nov 2026</p>
+            <p class="subject__summary">Invivo Partners lidera la financiación de la biotecnológica, con participación del Institut Català de Finances y BStartup. La compañía prevé avanzar su plataforma de inmunoterapia celular para tumores sólidos hacia la fase clínica.</p>
+          </li>
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://elreferente.es/inversiones/inspectrail-cierra-una-ronda-de-15-millones-de-euros/">InspectRail obtiene 1,5 millones para ampliar su tecnología ferroviaria</a></h3>
+            <p class="subject__source">El Referente, 30 nov 2026</p>
+            <p class="subject__summary">La empresa donostiarra ha cerrado una operación que combina capital y deuda para extender la instalación de sensores en trenes ordinarios y abrir mercados internacionales. El tramo de capital cuenta con el apoyo de Gestión de Capital Riesgo del País Vasco–Grupo SPRI.</p>
+          </li>
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://elreferente.es/inversiones/reversa-cierra-750-000-euros-de-financiacion-para-que-la-ia-resuelva-el-trabajo-regulatorio-de-empresas-e-instituciones/">Reversa obtiene 750.000 euros para su tecnología regulatoria</a></h3>
+            <p class="subject__source">El Referente, 30 nov 2026</p>
+            <p class="subject__summary">La financiación incluye una ronda presemilla liderada por Itnig, con participación de los cofundadores de Jobandtalent y otros inversores. La empresa desarrolla agentes que siguen cambios normativos y ayudan a ejecutar tareas regulatorias.</p>
+          </li>
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://elreferente.es/startups/la-business-factory-biotrack-selecciona-a-ocho-startups/">BioTrack selecciona ocho startups para su primera aceleradora gallega</a></h3>
+            <p class="subject__source">El Referente, 30 nov 2026</p>
+            <p class="subject__summary">La Business Factory BioTrack eligió ocho empresas biotecnológicas de 31 candidaturas. Las seleccionadas tendrán itinerarios de hasta doce meses con apoyo técnico, comercial y de preparación para inversores.</p>
+          </li>
+        </ul>
+      </section>
+      <section class="subject" id="podcasts" aria-labelledby="podcasts-title">
+        <h2 class="subject__title" id="podcasts-title">Podcasts</h2>
+        <p class="subject__meta">1 item</p>
+        <ul class="subject__items" role="list">
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://lspace.beehiiv.com/podcast/s/latent_space_the_ai_engineer_podcast/your_brain_is_not_ram_your_personality_is_in_the_wetware_viren_jain_google_research">Latent Space: Viren Jain on mapping a fly brain</a></h3>
+            <p class="subject__source">Latent Space episode, 30 Nov 2026</p>
+            <p class="subject__summary">RJ Honicky talks with Google Research’s Viren Jain about the fly-brain wiring map and what would be needed to turn a connectome into a simulation that predicts behavior. The episode’s feed timestamp and canonical page both fall in the window.</p>
+          </li>
+        </ul>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <h2 class="visually-hidden">Contact</h2>
+      <ul role="list">
+        <li><a href="../../">Home</a></li>
+        <li><a href="mailto:juacker@komlog.org">juacker@komlog.org</a></li>
+        <li><a href="https://github.com/juacker">GitHub</a></li>
+        <li><a href="https://linkedin.com/in/juacker">LinkedIn</a></li>
+      </ul>
+    </div>
+  </footer>
+</body>
+</html>

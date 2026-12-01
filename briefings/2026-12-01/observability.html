@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <title>Observability · Tuesday 1 December 2026 · Juan Cañete</title>
+  <meta name="description" content="Observability — 8 items from the daily briefing of Tuesday 1 December 2026.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://juacker.github.io/briefings/2026-12-01/observability.html">
+  <meta property="og:site_name" content="Juan Cañete">
+  <meta property="og:title" content="Observability · Tuesday 1 December 2026">
+  <meta property="og:description" content="Observability — 8 items from the daily briefing of Tuesday 1 December 2026.">
+  <meta property="og:image" content="https://juacker.github.io/assets/social-card.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Observability · Tuesday 1 December 2026">
+  <meta name="twitter:description" content="Observability — 8 items from the daily briefing of Tuesday 1 December 2026.">
+  <meta name="twitter:image" content="https://juacker.github.io/assets/social-card.png">
+  <link rel="icon" type="image/svg+xml" href="../../favicon.svg">
+  <link rel="stylesheet" href="../../assets/site.css?v=5">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="wrap site-header__inner">
+      <a class="site-header__brand" href="../../">Juan Cañete</a>
+      <nav class="site-nav" aria-label="Main">
+        <ul role="list">
+          <li><a href="../../briefings/">Briefings</a></li>
+          <li><a href="../../cv.html">CV</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" class="briefing briefing--subject">
+    <header class="briefing__head">
+      <p class="briefing__eyebrow"><a href="index.html#observability">← Full edition</a> · Daily briefing</p>
+      <h1 class="briefing__title">Observability</h1>
+      <p class="briefing__meta">8 items · English · Coverage window 30 Nov 2026 11:00:03 UTC to 1 Dec 2026 11:00:01 UTC (23:59:58)</p>
+    </header>
+    <section class="briefing__subjects" aria-label="Stories">
+      <article class="subject">
+        <h2 class="subject__title">Stories</h2>
+        <ul class="subject__items" role="list">
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://github.com/open-telemetry/opentelemetry-python-contrib/releases/tag/v0.66b3">OpenTelemetry Python patch release redacts sensitive query values</a></h3>
+            <p class="subject__source">OpenTelemetry Python contrib release v0.66b3, 1 Dec 2026</p>
+            <p class="subject__summary">The Python instrumentation patch release redacts sensitive query parameter values in WSGI, ASGI and AWS Lambda telemetry, including AWS signature and credential parameters. The companion core SDK patch, v1.45.3, was also published in the window.</p>
+          </li>
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://github.com/grafana/mimir/releases/tag/mimir-3.2.7">Mimir 3.2.7 fixes excessive TSDB reloads and Alertmanager fallback</a></h3>
+            <p class="subject__source">Grafana Mimir release 3.2.7, 30 Nov 2026</p>
+            <p class="subject__summary">The patch release stops tenant TSDBs from reloading blocks and mapping head chunks every second instead of every minute, a CPU regression since 3.1.0. It also repairs fallback Alertmanager configuration handling for tenants without their own configuration.</p>
+          </li>
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://github.com/prometheus/prometheus/pull/20099">Prometheus fixes incorrect results from native histogram bucket skipping</a></h3>
+            <p class="subject__source">Prometheus PR #20099, merged 30 Nov 2026</p>
+            <p class="subject__summary">PromQL now skips native histogram bucket decoding only for operations known to use count and sum alone. The prior default could omit buckets needed by an unlisted operation and return an incorrect result without an error.</p>
+          </li>
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://github.com/prometheus/prometheus/pull/20353">Prometheus cuts repeated work in wide range vector queries</a></h3>
+            <p class="subject__source">Prometheus PR #20353, merged 30 Nov 2026</p>
+            <p class="subject__summary">The engine advances overlapping sample windows without shifting full slices at each step and scans only new sample pairs for several range functions. The PR reports large CPU reductions in its benchmarks for wide, multi-step queries.</p>
+          </li>
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://github.com/prometheus/prometheus/pull/20555">Prometheus adds cursors to experimental search endpoints</a></h3>
+            <p class="subject__source">Prometheus PR #20555, merged 1 Dec 2026</p>
+            <p class="subject__summary">The feature-flagged metric-name and label search APIs gained cursor pagination for alphabetically ordered results. Clients can request the next page without repeating the search parameters; score-sorted cursors remain future work.</p>
+          </li>
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://github.com/vectordotdev/vector/pull/27260">Vector flushes partial disk-buffered sink batches on shutdown</a></h3>
+            <p class="subject__source">Vector PR #27260, merged 30 Nov 2026</p>
+            <p class="subject__summary">Vector separates input exhaustion from acknowledgement completion during disk-buffer shutdown. This lets a sink flush a partial final batch and persist its reader checkpoint without waiting for the batch timeout or prematurely reporting success.</p>
+          </li>
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://github.com/grafana/alloy/pull/7796">Grafana Alloy keeps Docker log positions across configuration reloads</a></h3>
+            <p class="subject__source">Grafana Alloy PR #7796, merged 1 Dec 2026</p>
+            <p class="subject__summary">The Docker log source retains stored positions when its configuration reloads and no longer blocks reload or shutdown while stopping tailers. The PR says changing labels across restarts remains a separate issue.</p>
+          </li>
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://github.com/prometheus/blackbox_exporter/pull/1741">Blackbox Exporter drains active probes during termination</a></h3>
+            <p class="subject__source">Prometheus Blackbox Exporter PR #1741, merged 30 Nov 2026</p>
+            <p class="subject__summary">The exporter now shuts down its HTTP server gracefully on SIGTERM, allowing active probes to finish before exit. Previously a rolling restart could cut probes short and produce failed scrape or probe alerts.</p>
+          </li>
+        </ul>
+      </article>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <h2 class="visually-hidden">Contact</h2>
+      <ul role="list">
+        <li><a href="../../">Home</a></li>
+        <li><a href="mailto:juacker@komlog.org">juacker@komlog.org</a></li>
+        <li><a href="https://github.com/juacker">GitHub</a></li>
+        <li><a href="https://linkedin.com/in/juacker">LinkedIn</a></li>
+      </ul>
+    </div>
+  </footer>
+</body>
+</html>
