@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <title>Daily briefing · Wednesday 2 December 2026 · Juan Cañete</title>
+  <meta name="description" content="Daily briefing of Wednesday 2 December 2026: 22 items across 5 subjects.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://juacker.github.io/briefings/2026-12-02/">
+  <meta property="og:site_name" content="Juan Cañete">
+  <meta property="og:title" content="Daily briefing · Wednesday 2 December 2026">
+  <meta property="og:description" content="Daily briefing of Wednesday 2 December 2026: 22 items across 5 subjects.">
+  <meta property="og:image" content="https://juacker.github.io/assets/social-card.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Daily briefing · Wednesday 2 December 2026">
+  <meta name="twitter:description" content="Daily briefing of Wednesday 2 December 2026: 22 items across 5 subjects.">
+  <meta name="twitter:image" content="https://juacker.github.io/assets/social-card.png">
+  <link rel="icon" type="image/svg+xml" href="../../favicon.svg">
+  <link rel="stylesheet" href="../../assets/site.css?v=5">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="wrap site-header__inner">
+      <a class="site-header__brand" href="../../">Juan Cañete</a>
+      <nav class="site-nav" aria-label="Main">
+        <ul role="list">
+          <li><a href="../../briefings/">Briefings</a></li>
+          <li><a href="../../cv.html">CV</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" class="briefing briefing--edition">
+    <header class="briefing__head">
+      <p class="briefing__eyebrow"><a href="../">All briefings</a> / Daily briefing</p>
+      <h1 class="briefing__title">Wednesday 2 December 2026</h1>
+      <p class="briefing__meta">22 items · 5 subjects · Coverage window 1 Dec 2026 11:00:01 UTC to 2 Dec 2026 11:00:02 UTC (24:00:01)</p>
+      <nav class="edition-toc" aria-label="Subjects in this edition">
+        <ul role="list">
+          <li><a href="#observability">Observability <span class="edition-toc__count">8<span class="visually-hidden"> items</span></span></a></li>
+          <li><a href="#ai">AI industry &amp; research <span class="edition-toc__count">4<span class="visually-hidden"> items</span></span></a></li>
+          <li><a href="#agentic-ai">Agentic AI papers <span class="edition-toc__count">8<span class="visually-hidden"> items</span></span></a></li>
+          <li><a href="#spanish-startups">Spanish startups <span class="lang-badge" aria-hidden="true">ES</span><span class="visually-hidden"> (in Spanish)</span> <span class="edition-toc__count">1<span class="visually-hidden"> item</span></span></a></li>
+          <li><a href="#podcasts">Podcasts <span class="edition-toc__count">1<span class="visually-hidden"> item</span></span></a></li>
+        </ul>
+      </nav>
+    </header>
+    <div class="briefing__subjects">
+      <section class="subject" id="observability" aria-labelledby="observability-title">
+        <h2 class="subject__title" id="observability-title">Observability</h2>
+        <p class="subject__meta">8 items</p>
+        <ul class="subject__items" role="list">
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://github.com/grafana/pyroscope/releases/tag/v2.5.0">Pyroscope 2.5.0 changes compaction and dataset lookup</a></h3>
+            <p class="subject__source">Grafana Pyroscope release v2.5.0, 1 Dec 2026</p>
+            <p class="subject__summary">The release adds tenant-scoped dataset deletion and replay storage while changing dataset lookup and V2 compaction. V2 compaction no longer deduplicates profile rows, and operators must remove the retired experimental symbolizer configuration before upgrading.</p>
+          </li>
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://github.com/grafana/beyla/releases/tag/v3.45.0">Beyla 3.45.0 adds reloadable sampling and Rust task tracking</a></h3>
+            <p class="subject__source">Grafana Beyla release v3.45.0, 1 Dec 2026</p>
+            <p class="subject__summary">Beyla now allows sampling configuration changes without a restart and incorporates Rust controller and Tokio task context tracking from OpenTelemetry eBPF instrumentation. The release also includes query sanitization and bounded HTTP metric URL scheme cardinality.</p>
+          </li>
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://github.com/SigNoz/signoz/releases/tag/v0.153.0">SigNoz 0.153.0 adds rule permissions and audit export</a></h3>
+            <p class="subject__source">SigNoz release v0.153.0, 2 Dec 2026</p>
+            <p class="subject__summary">The release applies fine-grained authorization to alert rules and planned downtime, and adds audit log export coverage. Those changes affect who can view and edit monitoring rules and how audit records can be retrieved.</p>
+          </li>
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://github.com/grafana/grafana/pull/139445">Grafana fixes missing initial results in live datasource streams</a></h3>
+            <p class="subject__source">Grafana PR #139445, merged 2 Dec 2026</p>
+            <p class="subject__summary">Grafana now starts a datasource stream only after the subscription reply is sent. Previously the first publication could be lost during subscription setup, leaving finite searches such as Tempo searches loading indefinitely.</p>
+          </li>
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://github.com/open-telemetry/opentelemetry-collector-contrib/pull/51762">OpenTelemetry fixes quadratic map-key replacement</a></h3>
+            <p class="subject__source">OpenTelemetry Collector contrib PR #51762, merged 2 Dec 2026</p>
+            <p class="subject__summary">The OTTL replace_all_patterns function now rebuilds matched map keys in linear time while retaining key order and collision behavior. The previous insertion path scanned existing keys repeatedly and became quadratic on large maps.</p>
+          </li>
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://github.com/vectordotdev/vector/pull/26727">Vector bounds pending AMQP publish requests</a></h3>
+            <p class="subject__source">Vector PR #26727, merged 1 Dec 2026</p>
+            <p class="subject__summary">The AMQP sink now limits outstanding service requests using its configured channel-pool capacity. This prevents request futures from accumulating while they wait for channels or publisher confirmations; it does not cap all sink memory.</p>
+          </li>
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://github.com/open-telemetry/opentelemetry-go/pull/9481">OpenTelemetry Go reduces contention in exponential histograms</a></h3>
+            <p class="subject__source">OpenTelemetry Go PR #9481, merged 1 Dec 2026</p>
+            <p class="subject__summary">The metrics SDK adds an atomic fast path when concurrent recordings hit the same exponential-histogram data point. The change targets per-data-point mutex contention while retaining a slower path for bucket changes.</p>
+          </li>
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://github.com/grafana/alloy/pull/7841">Grafana Alloy corrects Azure SQL replica attribution</a></h3>
+            <p class="subject__source">Grafana Alloy PR #7841, merged 2 Dec 2026</p>
+            <p class="subject__summary">The SQL Server database collector now considers Azure service tier when identifying Query Store replica roles. Where it cannot identify the role, it skips collection instead of attributing another replica’s executions to the target.</p>
+          </li>
+        </ul>
+      </section>
+      <section class="subject" id="ai" aria-labelledby="ai-title">
+        <h2 class="subject__title" id="ai-title">AI industry &amp; research</h2>
+        <p class="subject__meta">4 items</p>
+        <ul class="subject__items" role="list">
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/">Amazon releases Ergo open-weight model</a></h3>
+            <p class="subject__source">TechCrunch, 1 Dec 2026</p>
+            <p class="subject__summary">Amazon released Ergo, a 1.1 trillion-parameter mixture-of-experts model built for long-running software and agent tasks. The weights can be downloaded or the model used through Bedrock; Amazon says 55 billion parameters are active per token.</p>
+          </li>
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://openai.com/index/openai-aws-reinvent-2026">OpenAI expands AWS access to cyber models and managed agents</a></h3>
+            <p class="subject__source">OpenAI announcement, 1 Dec 2026</p>
+            <p class="subject__summary">OpenAI said GPT-6 Cyber, Sol and Luna are available to eligible AWS customers through Bedrock programs, while managed agents for OpenAI are in public preview. The companies also announced joint engineering support and credits for some essential-services customers.</p>
+          </li>
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/">Google DeepMind releases CellGemma for cell-response prediction</a></h3>
+            <p class="subject__source">Google DeepMind announcement, 1 Dec 2026</p>
+            <p class="subject__summary">CellGemma is an open model trained on more than 564 million cell states to predict responses to drugs and genetic changes. DeepMind says academic collaborators used its predictions to identify candidate drugs that made resistant tumor cells more sensitive to CAR T treatment, with laboratory verification.</p>
+          </li>
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://huggingface.co/blog/allenai/dr-tulu2">Ai2 releases DR Tulu 2 and simulated research-training framework</a></h3>
+            <p class="subject__source">Ai2 announcement, 1 Dec 2026</p>
+            <p class="subject__summary">Ai2 released a 4 billion-parameter deep-research agent and DR-Anything, a framework that builds local search environments for training. It published model weights, training methods and environments; its reported comparison spans ten research benchmarks.</p>
+          </li>
+        </ul>
+      </section>
+      <section class="subject" id="agentic-ai" aria-labelledby="agentic-ai-title">
+        <h2 class="subject__title" id="agentic-ai-title">Agentic AI papers</h2>
+        <p class="subject__meta">8 items</p>
+        <ul class="subject__items" role="list">
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://arxiv.org/abs/2612.01881">EnterpriseSim tests agents under concurrent database changes</a></h3><small class="zotero-label">Added to Zotero</small>
+            <p class="subject__source">arXiv:2612.01881, announced 2 Dec 2026</p>
+            <p class="subject__summary">EnterpriseSim offers 83 PostgreSQL-backed tasks across six departments, including ambiguous timeouts and live background workers. It scores final SQL state and reports that none of seven tested models passed an unguarded concurrent security-patch race.</p>
+          </li>
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://arxiv.org/abs/2612.01175">WITNESS gates tool actions on replica execution evidence</a></h3><small class="zotero-label">Added to Zotero</small>
+            <p class="subject__source">arXiv:2612.01175, announced 2 Dec 2026</p>
+            <p class="subject__summary">WITNESS runs a proposed tool call on an isolated replica and commits only actions allowed under every still-plausible backend behavior. Across ten models and four environments, the authors report no measured harm from the tested properties, while description-based safeguards left failures.</p>
+          </li>
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://arxiv.org/abs/2612.02456">InSite-Bench measures evidence acquisition on real websites</a></h3>
+            <p class="subject__source">arXiv:2612.02456, announced 2 Dec 2026</p>
+            <p class="subject__summary">InSite-Bench contains 802 tasks across 145 websites with a starting URL and source boundary for each task. The study distinguishes finding the right resource from inspecting the specific evidence needed to answer.</p>
+          </li>
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://arxiv.org/abs/2612.00604">Continual Orchestration Bench tests agents after policy changes</a></h3>
+            <p class="subject__source">arXiv:2612.00604, announced 2 Dec 2026</p>
+            <p class="subject__summary">The benchmark measures whether agents learn recurring cross-service workflows and adapt when the governing service policies change. It is built on AutomationBench and tests both repeated requests and changes to organizational rules.</p>
+          </li>
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://arxiv.org/abs/2612.00940">SWAN speculates on tool calls while preserving serial results</a></h3>
+            <p class="subject__source">arXiv:2612.00940, announced 2 Dec 2026</p>
+            <p class="subject__summary">SWAN predicts a broader tool result during reasoning and reuses it when the eventual request is contained within that result. The authors claim serial-equivalent observations and evaluate latency on coding, database and question-answering tasks.</p>
+          </li>
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://arxiv.org/abs/2612.02313">Coding-agent study compares six forms of feedback</a></h3>
+            <p class="subject__source">arXiv:2612.02313, announced 2 Dec 2026</p>
+            <p class="subject__summary">The study compares execution reports, scores, self-reflection, external code review, generated-test failures and expert hints across coding-problem difficulty levels. The effect of feedback varies by difficulty; on medium problems, expert-derived feedback produced the largest reported improvement.</p>
+          </li>
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://arxiv.org/abs/2612.01914">Code Slop study measures maintainability left by coding agents</a></h3>
+            <p class="subject__source">arXiv:2612.01914, announced 2 Dec 2026</p>
+            <p class="subject__summary">Across 2,268 coding-agent runs on 42 SWE-EVO tasks, the authors measure code volume, complexity and maintainability debt alongside functional results. Monitor-triggered cleanup reduced these metrics more than a single final cleanup pass in their tests.</p>
+          </li>
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://arxiv.org/abs/2612.00485">Context Clash examines conflicting coding-agent instructions</a></h3>
+            <p class="subject__source">arXiv:2612.00485, announced 2 Dec 2026</p>
+            <p class="subject__summary">The study reviews instruction-file pairs from 128 repositories and estimates that about one in five eligible repositories contain cross-tool conflicts. Tested lightweight detectors recovered at most one held-out conflict at high-precision thresholds.</p>
+          </li>
+        </ul>
+      </section>
+      <section class="subject" id="spanish-startups" aria-labelledby="spanish-startups-title">
+        <h2 class="subject__title" id="spanish-startups-title">Spanish startups</h2>
+        <p class="subject__meta">1 item · In Spanish</p>
+        <ul class="subject__items" role="list" lang="es">
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://www.webcapitalriesgo.com/cdti-amplia-innvierte-deep-start-470-millones-deep-tech/">El CDTI prevé elevar a 470,7 millones la dotación conjunta de Deep Start</a></h3>
+            <p class="subject__source">Webcapitalriesgo, 2 dic 2026</p>
+            <p class="subject__summary">El CDTI amplía en 100 millones su compromiso con Deep Start, sujeto a la aprobación prevista del consejo de Innvierte. Con la aportación del Fondo Europeo de Inversiones, la dotación conjunta subiría a 470,7 millones para fondos que invierten en empresas deep-tech nacidas de investigación española.</p>
+          </li>
+        </ul>
+      </section>
+      <section class="subject" id="podcasts" aria-labelledby="podcasts-title">
+        <h2 class="subject__title" id="podcasts-title">Podcasts</h2>
+        <p class="subject__meta">1 item</p>
+        <ul class="subject__items" role="list">
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://lspace.beehiiv.com/podcast/s/latent_space_the_ai_engineer_podcast/how_gemini_4_put_google_deepmind_back_at_the_frontier_melvin_johnson_omar_sanseviero">Latent Space: Melvin Johnson and Omar Sanseviero on Gemini 4</a></h3>
+            <p class="subject__source">Latent Space episode, 1 Dec 2026</p>
+            <p class="subject__summary">The Google DeepMind guests discuss how Gemini 4 was trained and evaluated for engineering work, including benchmark design and internal testing. The dated feed and episode page identify a human conversation with a 28-minute audio player.</p>
+          </li>
+        </ul>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <h2 class="visually-hidden">Contact</h2>
+      <ul role="list">
+        <li><a href="../../">Home</a></li>
+        <li><a href="mailto:juacker@komlog.org">juacker@komlog.org</a></li>
+        <li><a href="https://github.com/juacker">GitHub</a></li>
+        <li><a href="https://linkedin.com/in/juacker">LinkedIn</a></li>
+      </ul>
+    </div>
+  </footer>
+</body>
+</html>

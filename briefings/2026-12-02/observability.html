@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <title>Observability · Wednesday 2 December 2026 · Juan Cañete</title>
+  <meta name="description" content="Observability — 8 items from the daily briefing of Wednesday 2 December 2026.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://juacker.github.io/briefings/2026-12-02/observability.html">
+  <meta property="og:site_name" content="Juan Cañete">
+  <meta property="og:title" content="Observability · Wednesday 2 December 2026">
+  <meta property="og:description" content="Observability — 8 items from the daily briefing of Wednesday 2 December 2026.">
+  <meta property="og:image" content="https://juacker.github.io/assets/social-card.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Observability · Wednesday 2 December 2026">
+  <meta name="twitter:description" content="Observability — 8 items from the daily briefing of Wednesday 2 December 2026.">
+  <meta name="twitter:image" content="https://juacker.github.io/assets/social-card.png">
+  <link rel="icon" type="image/svg+xml" href="../../favicon.svg">
+  <link rel="stylesheet" href="../../assets/site.css?v=5">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="wrap site-header__inner">
+      <a class="site-header__brand" href="../../">Juan Cañete</a>
+      <nav class="site-nav" aria-label="Main">
+        <ul role="list">
+          <li><a href="../../briefings/">Briefings</a></li>
+          <li><a href="../../cv.html">CV</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" class="briefing briefing--subject">
+    <header class="briefing__head">
+      <p class="briefing__eyebrow"><a href="index.html#observability">← Full edition</a> · Daily briefing</p>
+      <h1 class="briefing__title">Observability</h1>
+      <p class="briefing__meta">8 items · English · Coverage window 1 Dec 2026 11:00:01 UTC to 2 Dec 2026 11:00:02 UTC (24:00:01)</p>
+    </header>
+    <section class="briefing__subjects" aria-label="Stories">
+      <article class="subject">
+        <h2 class="subject__title">Stories</h2>
+        <ul class="subject__items" role="list">
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://github.com/grafana/pyroscope/releases/tag/v2.5.0">Pyroscope 2.5.0 changes compaction and dataset lookup</a></h3>
+            <p class="subject__source">Grafana Pyroscope release v2.5.0, 1 Dec 2026</p>
+            <p class="subject__summary">The release adds tenant-scoped dataset deletion and replay storage while changing dataset lookup and V2 compaction. V2 compaction no longer deduplicates profile rows, and operators must remove the retired experimental symbolizer configuration before upgrading.</p>
+          </li>
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://github.com/grafana/beyla/releases/tag/v3.45.0">Beyla 3.45.0 adds reloadable sampling and Rust task tracking</a></h3>
+            <p class="subject__source">Grafana Beyla release v3.45.0, 1 Dec 2026</p>
+            <p class="subject__summary">Beyla now allows sampling configuration changes without a restart and incorporates Rust controller and Tokio task context tracking from OpenTelemetry eBPF instrumentation. The release also includes query sanitization and bounded HTTP metric URL scheme cardinality.</p>
+          </li>
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://github.com/SigNoz/signoz/releases/tag/v0.153.0">SigNoz 0.153.0 adds rule permissions and audit export</a></h3>
+            <p class="subject__source">SigNoz release v0.153.0, 2 Dec 2026</p>
+            <p class="subject__summary">The release applies fine-grained authorization to alert rules and planned downtime, and adds audit log export coverage. Those changes affect who can view and edit monitoring rules and how audit records can be retrieved.</p>
+          </li>
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://github.com/grafana/grafana/pull/139445">Grafana fixes missing initial results in live datasource streams</a></h3>
+            <p class="subject__source">Grafana PR #139445, merged 2 Dec 2026</p>
+            <p class="subject__summary">Grafana now starts a datasource stream only after the subscription reply is sent. Previously the first publication could be lost during subscription setup, leaving finite searches such as Tempo searches loading indefinitely.</p>
+          </li>
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://github.com/open-telemetry/opentelemetry-collector-contrib/pull/51762">OpenTelemetry fixes quadratic map-key replacement</a></h3>
+            <p class="subject__source">OpenTelemetry Collector contrib PR #51762, merged 2 Dec 2026</p>
+            <p class="subject__summary">The OTTL replace_all_patterns function now rebuilds matched map keys in linear time while retaining key order and collision behavior. The previous insertion path scanned existing keys repeatedly and became quadratic on large maps.</p>
+          </li>
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://github.com/vectordotdev/vector/pull/26727">Vector bounds pending AMQP publish requests</a></h3>
+            <p class="subject__source">Vector PR #26727, merged 1 Dec 2026</p>
+            <p class="subject__summary">The AMQP sink now limits outstanding service requests using its configured channel-pool capacity. This prevents request futures from accumulating while they wait for channels or publisher confirmations; it does not cap all sink memory.</p>
+          </li>
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://github.com/open-telemetry/opentelemetry-go/pull/9481">OpenTelemetry Go reduces contention in exponential histograms</a></h3>
+            <p class="subject__source">OpenTelemetry Go PR #9481, merged 1 Dec 2026</p>
+            <p class="subject__summary">The metrics SDK adds an atomic fast path when concurrent recordings hit the same exponential-histogram data point. The change targets per-data-point mutex contention while retaining a slower path for bucket changes.</p>
+          </li>
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://github.com/grafana/alloy/pull/7841">Grafana Alloy corrects Azure SQL replica attribution</a></h3>
+            <p class="subject__source">Grafana Alloy PR #7841, merged 2 Dec 2026</p>
+            <p class="subject__summary">The SQL Server database collector now considers Azure service tier when identifying Query Store replica roles. Where it cannot identify the role, it skips collection instead of attributing another replica’s executions to the target.</p>
+          </li>
+        </ul>
+      </article>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <h2 class="visually-hidden">Contact</h2>
+      <ul role="list">
+        <li><a href="../../">Home</a></li>
+        <li><a href="mailto:juacker@komlog.org">juacker@komlog.org</a></li>
+        <li><a href="https://github.com/juacker">GitHub</a></li>
+        <li><a href="https://linkedin.com/in/juacker">LinkedIn</a></li>
+      </ul>
+    </div>
+  </footer>
+</body>
+</html>

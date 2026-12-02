@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T11:17:24Z",
+  "generated_at": "2026-12-02T11:19:22Z",
   "subjects": [
     {
       "slug": "observability",
@@ -28,6 +28,152 @@
     }
   ],
   "editions": [
+    {
+      "date": "2026-12-02",
+      "published_at": "2026-12-02T11:00:02Z",
+      "window": {
+        "start": "2026-12-01T11:00:01Z",
+        "end": "2026-12-02T11:00:02Z",
+        "duration": "24:00:01"
+      },
+      "path": "briefings/2026-12-02/index.html",
+      "total_items": 22,
+      "subjects": [
+        {
+          "slug": "observability",
+          "title": "Observability",
+          "lang": "en",
+          "count": 8,
+          "path": "briefings/2026-12-02/observability.html",
+          "headlines": [
+            {
+              "title": "Pyroscope 2.5.0 changes compaction and dataset lookup",
+              "url": "https://github.com/grafana/pyroscope/releases/tag/v2.5.0"
+            },
+            {
+              "title": "Beyla 3.45.0 adds reloadable sampling and Rust task tracking",
+              "url": "https://github.com/grafana/beyla/releases/tag/v3.45.0"
+            },
+            {
+              "title": "SigNoz 0.153.0 adds rule permissions and audit export",
+              "url": "https://github.com/SigNoz/signoz/releases/tag/v0.153.0"
+            },
+            {
+              "title": "Grafana fixes missing initial results in live datasource streams",
+              "url": "https://github.com/grafana/grafana/pull/139445"
+            },
+            {
+              "title": "OpenTelemetry fixes quadratic map-key replacement",
+              "url": "https://github.com/open-telemetry/opentelemetry-collector-contrib/pull/51762"
+            },
+            {
+              "title": "Vector bounds pending AMQP publish requests",
+              "url": "https://github.com/vectordotdev/vector/pull/26727"
+            },
+            {
+              "title": "OpenTelemetry Go reduces contention in exponential histograms",
+              "url": "https://github.com/open-telemetry/opentelemetry-go/pull/9481"
+            },
+            {
+              "title": "Grafana Alloy corrects Azure SQL replica attribution",
+              "url": "https://github.com/grafana/alloy/pull/7841"
+            }
+          ]
+        },
+        {
+          "slug": "ai",
+          "title": "AI industry & research",
+          "lang": "en",
+          "count": 4,
+          "path": "briefings/2026-12-02/ai.html",
+          "headlines": [
+            {
+              "title": "Amazon releases Ergo open-weight model",
+              "url": "https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/"
+            },
+            {
+              "title": "OpenAI expands AWS access to cyber models and managed agents",
+              "url": "https://openai.com/index/openai-aws-reinvent-2026"
+            },
+            {
+              "title": "Google DeepMind releases CellGemma for cell-response prediction",
+              "url": "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/"
+            },
+            {
+              "title": "Ai2 releases DR Tulu 2 and simulated research-training framework",
+              "url": "https://huggingface.co/blog/allenai/dr-tulu2"
+            }
+          ]
+        },
+        {
+          "slug": "agentic-ai",
+          "title": "Agentic AI papers",
+          "lang": "en",
+          "count": 8,
+          "path": "briefings/2026-12-02/agentic-ai.html",
+          "headlines": [
+            {
+              "title": "EnterpriseSim tests agents under concurrent database changes",
+              "url": "https://arxiv.org/abs/2612.01881"
+            },
+            {
+              "title": "WITNESS gates tool actions on replica execution evidence",
+              "url": "https://arxiv.org/abs/2612.01175"
+            },
+            {
+              "title": "InSite-Bench measures evidence acquisition on real websites",
+              "url": "https://arxiv.org/abs/2612.02456"
+            },
+            {
+              "title": "Continual Orchestration Bench tests agents after policy changes",
+              "url": "https://arxiv.org/abs/2612.00604"
+            },
+            {
+              "title": "SWAN speculates on tool calls while preserving serial results",
+              "url": "https://arxiv.org/abs/2612.00940"
+            },
+            {
+              "title": "Coding-agent study compares six forms of feedback",
+              "url": "https://arxiv.org/abs/2612.02313"
+            },
+            {
+              "title": "Code Slop study measures maintainability left by coding agents",
+              "url": "https://arxiv.org/abs/2612.01914"
+            },
+            {
+              "title": "Context Clash examines conflicting coding-agent instructions",
+              "url": "https://arxiv.org/abs/2612.00485"
+            }
+          ]
+        },
+        {
+          "slug": "spanish-startups",
+          "title": "Spanish startups",
+          "lang": "es",
+          "count": 1,
+          "path": "briefings/2026-12-02/spanish-startups.html",
+          "headlines": [
+            {
+              "title": "El CDTI prevé elevar a 470,7 millones la dotación conjunta de Deep Start",
+              "url": "https://www.webcapitalriesgo.com/cdti-amplia-innvierte-deep-start-470-millones-deep-tech/"
+            }
+          ]
+        },
+        {
+          "slug": "podcasts",
+          "title": "Podcasts",
+          "lang": "en",
+          "count": 1,
+          "path": "briefings/2026-12-02/podcasts.html",
+          "headlines": [
+            {
+              "title": "Latent Space: Melvin Johnson and Omar Sanseviero on Gemini 4",
+              "url": "https://lspace.beehiiv.com/podcast/s/latent_space_the_ai_engineer_podcast/how_gemini_4_put_google_deepmind_back_at_the_frontier_melvin_johnson_omar_sanseviero"
+            }
+          ]
+        }
+      ]
+    },
     {
       "date": "2026-12-01",
       "published_at": "2026-12-01T11:00:01Z",
