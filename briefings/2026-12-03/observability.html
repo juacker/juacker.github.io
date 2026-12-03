@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <title>Observability · Thursday 3 December 2026 · Juan Cañete</title>
+  <meta name="description" content="Observability — 8 items from the daily briefing of Thursday 3 December 2026.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://juacker.github.io/briefings/2026-12-03/observability.html">
+  <meta property="og:site_name" content="Juan Cañete">
+  <meta property="og:title" content="Observability · Thursday 3 December 2026">
+  <meta property="og:description" content="Observability — 8 items from the daily briefing of Thursday 3 December 2026.">
+  <meta property="og:image" content="https://juacker.github.io/assets/social-card.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Observability · Thursday 3 December 2026">
+  <meta name="twitter:description" content="Observability — 8 items from the daily briefing of Thursday 3 December 2026.">
+  <meta name="twitter:image" content="https://juacker.github.io/assets/social-card.png">
+  <link rel="icon" type="image/svg+xml" href="../../favicon.svg">
+  <link rel="stylesheet" href="../../assets/site.css?v=5">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="wrap site-header__inner">
+      <a class="site-header__brand" href="../../">Juan Cañete</a>
+      <nav class="site-nav" aria-label="Main">
+        <ul role="list">
+          <li><a href="../../briefings/">Briefings</a></li>
+          <li><a href="../../cv.html">CV</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" class="briefing briefing--subject">
+    <header class="briefing__head">
+      <p class="briefing__eyebrow"><a href="index.html#observability">← Full edition</a> · Daily briefing</p>
+      <h1 class="briefing__title">Observability</h1>
+      <p class="briefing__meta">8 items · English · Coverage window 2 Dec 2026 11:00:02 UTC to 3 Dec 2026 11:00:04 UTC (24:00:02)</p>
+    </header>
+    <section class="briefing__subjects" aria-label="Stories">
+      <article class="subject">
+        <h2 class="subject__title">Stories</h2>
+        <ul class="subject__items" role="list">
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://github.com/prometheus/prometheus/releases/tag/v3.13.6">Prometheus 3.13.6 fixes data loss and an open redirect</a></h3>
+            <p class="subject__source">Prometheus release v3.13.6, 3 Dec 2026</p>
+            <p class="subject__summary">The maintenance release fixes several ways out-of-order samples could be lost across WAL checkpoints or restarts and closes an open redirect in the /graph compatibility route. It also updates dependencies for published security fixes.</p>
+          </li>
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://github.com/grafana/mcp-grafana/releases/tag/v2.5.0">Grafana MCP server 2.5.0 adds database observability queries</a></h3>
+            <p class="subject__source">Grafana mcp-grafana release v2.5.0, 2 Dec 2026</p>
+            <p class="subject__summary">The release adds opt-in tools for database instances, top queries, wait events and recommendations. It also adds Tempo exception grouping and Azure Monitor metrics queries.</p>
+          </li>
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://github.com/open-telemetry/opentelemetry-collector-contrib/pull/53825">OpenTelemetry Collector bounds decompressed Loki requests</a></h3>
+            <p class="subject__source">OpenTelemetry Collector contrib PR #53825, merged 2 Dec 2026</p>
+            <p class="subject__summary">The Loki receiver now applies max_request_body_size to decompressed Snappy and JSON payloads, and caps allocation based on the Content-Length header. Previously these paths could bypass the limit or allocate heavily before reading the body.</p>
+          </li>
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://github.com/grafana/mimir/pull/17249">Grafana Mimir makes duplicate-timestamp query results deterministic</a></h3>
+            <p class="subject__source">Grafana Mimir PR #17249, merged 3 Dec 2026</p>
+            <p class="subject__summary">The querier now resolves conflicting samples with the same timestamp consistently across store gateways and ingesters. Out-of-order blocks could previously make identical queries return different values depending on response order.</p>
+          </li>
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://github.com/grafana/loki/pull/26873">Loki fixes nondeterministic ingester sync flushes</a></h3>
+            <p class="subject__source">Grafana Loki PR #26873, merged 3 Dec 2026</p>
+            <p class="subject__summary">Loki now preserves live chunk size when loading or writing WAL checkpoints. Replica-specific checkpoint timing previously changed sync-flush decisions, reducing replica convergence and chunk deduplication.</p>
+          </li>
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://github.com/prometheus/prometheus/pull/20658">Prometheus detects file discovery changes during refresh</a></h3>
+            <p class="subject__source">Prometheus PR #20658, merged 2 Dec 2026</p>
+            <p class="subject__summary">Prometheus now installs file watches before reading service-discovery files. A file changed between the old read and watch steps could otherwise be missed until the next refresh interval.</p>
+          </li>
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://github.com/openobserve/openobserve/pull/17392">OpenObserve binds SSO sign-ins to the original identity</a></h3>
+            <p class="subject__source">OpenObserve PR #17392, merged 2 Dec 2026</p>
+            <p class="subject__summary">An SSO identity is now bound to the account that first used that email, preventing a token from signing in as another same-email account. Password-account linking and some new sign-ups require an emailed code when SMTP is configured.</p>
+          </li>
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://github.com/prometheus/prometheus/pull/20599">Prometheus rejects truncated tombstone files without panicking</a></h3>
+            <p class="subject__source">Prometheus PR #20599, merged 3 Dec 2026</p>
+            <p class="subject__summary">The TSDB reader now requires the full tombstone header and checksum before decoding. Certain eight-byte truncated files previously caused a panic while opening a block.</p>
+          </li>
+        </ul>
+      </article>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <h2 class="visually-hidden">Contact</h2>
+      <ul role="list">
+        <li><a href="../../">Home</a></li>
+        <li><a href="mailto:juacker@komlog.org">juacker@komlog.org</a></li>
+        <li><a href="https://github.com/juacker">GitHub</a></li>
+        <li><a href="https://linkedin.com/in/juacker">LinkedIn</a></li>
+      </ul>
+    </div>
+  </footer>
+</body>
+</html>

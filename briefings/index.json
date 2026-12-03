@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T11:19:22Z",
+  "generated_at": "2026-12-03T11:23:17Z",
   "subjects": [
     {
       "slug": "observability",
@@ -28,6 +28,156 @@
     }
   ],
   "editions": [
+    {
+      "date": "2026-12-03",
+      "published_at": "2026-12-03T11:00:04Z",
+      "window": {
+        "start": "2026-12-02T11:00:02Z",
+        "end": "2026-12-03T11:00:04Z",
+        "duration": "24:00:02"
+      },
+      "path": "briefings/2026-12-03/index.html",
+      "total_items": 23,
+      "subjects": [
+        {
+          "slug": "observability",
+          "title": "Observability",
+          "lang": "en",
+          "count": 8,
+          "path": "briefings/2026-12-03/observability.html",
+          "headlines": [
+            {
+              "title": "Prometheus 3.13.6 fixes data loss and an open redirect",
+              "url": "https://github.com/prometheus/prometheus/releases/tag/v3.13.6"
+            },
+            {
+              "title": "Grafana MCP server 2.5.0 adds database observability queries",
+              "url": "https://github.com/grafana/mcp-grafana/releases/tag/v2.5.0"
+            },
+            {
+              "title": "OpenTelemetry Collector bounds decompressed Loki requests",
+              "url": "https://github.com/open-telemetry/opentelemetry-collector-contrib/pull/53825"
+            },
+            {
+              "title": "Grafana Mimir makes duplicate-timestamp query results deterministic",
+              "url": "https://github.com/grafana/mimir/pull/17249"
+            },
+            {
+              "title": "Loki fixes nondeterministic ingester sync flushes",
+              "url": "https://github.com/grafana/loki/pull/26873"
+            },
+            {
+              "title": "Prometheus detects file discovery changes during refresh",
+              "url": "https://github.com/prometheus/prometheus/pull/20658"
+            },
+            {
+              "title": "OpenObserve binds SSO sign-ins to the original identity",
+              "url": "https://github.com/openobserve/openobserve/pull/17392"
+            },
+            {
+              "title": "Prometheus rejects truncated tombstone files without panicking",
+              "url": "https://github.com/prometheus/prometheus/pull/20599"
+            }
+          ]
+        },
+        {
+          "slug": "ai",
+          "title": "AI industry & research",
+          "lang": "en",
+          "count": 5,
+          "path": "briefings/2026-12-03/ai.html",
+          "headlines": [
+            {
+              "title": "Google releases Gemini 4 Live and Live Translate",
+              "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/"
+            },
+            {
+              "title": "AWS brings Claude models into customer data centers",
+              "url": "https://techcrunch.com/2026/12/02/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time/"
+            },
+            {
+              "title": "Discovery Loop closes $1.2 billion seed round",
+              "url": "https://techcrunch.com/2026/12/02/jeff-deans-new-startup-discovery-loop-raises-whopping-1-2b-seed/"
+            },
+            {
+              "title": "Instagram restricts undisclosed realistic AI images in recommendations",
+              "url": "https://techcrunch.com/2026/12/02/instagram-cracks-down-on-undisclosed-realistic-ai-generated-content/"
+            },
+            {
+              "title": "OpenAI expands Dots agent to ChatGPT Plus",
+              "url": "https://techcrunch.com/2026/12/02/openai-rolls-out-dots-agent-to-chatgpt-plus/"
+            }
+          ]
+        },
+        {
+          "slug": "agentic-ai",
+          "title": "Agentic AI papers",
+          "lang": "en",
+          "count": 8,
+          "path": "briefings/2026-12-03/agentic-ai.html",
+          "headlines": [
+            {
+              "title": "MergeReady-Bench: Evaluating and Improving Coding Agents Beyond Test Passing",
+              "url": "https://arxiv.org/abs/2612.02506"
+            },
+            {
+              "title": "Beyond Binary Benchmarks: Telemetry-Grounded Evaluation of On-Device Computer-Using Agents",
+              "url": "https://arxiv.org/abs/2612.02758"
+            },
+            {
+              "title": "$ρ$-bench: Evaluating Goal-Directed Initiative in Role-Based Agents",
+              "url": "https://arxiv.org/abs/2612.03181"
+            },
+            {
+              "title": "LatentCommBench: Benchmarking and Diagnosing Latent Communication in Multi-Agent LLM Systems",
+              "url": "https://arxiv.org/abs/2612.03355"
+            },
+            {
+              "title": "Shell or Screen? Benchmarking Personal Assistant Agents on a Computer in Use",
+              "url": "https://arxiv.org/abs/2612.04217"
+            },
+            {
+              "title": "ReAgent: Closed-Loop Self-Healing for Open-Weight Tool-Calling Agents, from Structural Hallucinations to Decision Errors",
+              "url": "https://arxiv.org/abs/2612.02795"
+            },
+            {
+              "title": "What Survives Preregistered Testing in Multi-Agent Handoffs?",
+              "url": "https://arxiv.org/abs/2612.04274"
+            },
+            {
+              "title": "On Tool Use and Selection Under Ambiguity",
+              "url": "https://arxiv.org/abs/2612.03203"
+            }
+          ]
+        },
+        {
+          "slug": "spanish-startups",
+          "title": "Spanish startups",
+          "lang": "es",
+          "count": 1,
+          "path": "briefings/2026-12-03/spanish-startups.html",
+          "headlines": [
+            {
+              "title": "Indra e Inveready impulsan un fondo de hasta 300 millones para defensa",
+              "url": "https://www.webcapitalriesgo.com/indra-inveready-fondo-capital-riesgo-300-millones-seguridad-defensa/"
+            }
+          ]
+        },
+        {
+          "slug": "podcasts",
+          "title": "Podcasts",
+          "lang": "en",
+          "count": 1,
+          "path": "briefings/2026-12-03/podcasts.html",
+          "headlines": [
+            {
+              "title": "Why LLMs May Get the Scientific Method Before They Get Biology — Sri Kosuri",
+              "url": "https://lspace.beehiiv.com/podcast/s/latent_space_the_ai_engineer_podcast/why_llms_may_get_the_scientific_method_before_they_get_biology_sri_kosuri_octant"
+            }
+          ]
+        }
+      ]
+    },
     {
       "date": "2026-12-02",
       "published_at": "2026-12-02T11:00:02Z",
