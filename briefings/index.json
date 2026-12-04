@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T11:23:17Z",
+  "generated_at": "2026-12-04T11:17:25Z",
   "subjects": [
     {
       "slug": "observability",
@@ -28,6 +28,164 @@
     }
   ],
   "editions": [
+    {
+      "date": "2026-12-04",
+      "published_at": "2026-12-04T11:00:01Z",
+      "window": {
+        "start": "2026-12-03T11:00:04Z",
+        "end": "2026-12-04T11:00:01Z",
+        "duration": "23:59:57"
+      },
+      "path": "briefings/2026-12-04/index.html",
+      "total_items": 25,
+      "subjects": [
+        {
+          "slug": "observability",
+          "title": "Observability",
+          "lang": "en",
+          "count": 8,
+          "path": "briefings/2026-12-04/observability.html",
+          "headlines": [
+            {
+              "title": "OpenTelemetry Go 1.48 stabilizes the stdout log exporter",
+              "url": "https://github.com/open-telemetry/opentelemetry-go/releases/tag/v1.48.0"
+            },
+            {
+              "title": "OpenTelemetry Operator 0.165.0 fixes collector port and OpAMP TLS handling",
+              "url": "https://github.com/open-telemetry/opentelemetry-operator/releases/tag/v0.165.0"
+            },
+            {
+              "title": "Prometheus fixes a crash in info() queries with remote read",
+              "url": "https://github.com/prometheus/prometheus/pull/20695"
+            },
+            {
+              "title": "OpenObserve adds OAuth grants for MCP clients",
+              "url": "https://github.com/openobserve/openobserve/pull/17414"
+            },
+            {
+              "title": "Alertmanager fixes and speeds up parallel dispatch",
+              "url": "https://github.com/prometheus/alertmanager/pull/5754"
+            },
+            {
+              "title": "Grafana stops dashboard datasource panels from corrupting source data",
+              "url": "https://github.com/grafana/grafana/pull/137490"
+            },
+            {
+              "title": "Mimir commits offsets queued before its ingestion loop starts",
+              "url": "https://github.com/grafana/mimir/pull/17615"
+            },
+            {
+              "title": "Pyroscope updates UI build dependencies for security fixes",
+              "url": "https://github.com/grafana/pyroscope/releases/tag/v2.5.1"
+            }
+          ]
+        },
+        {
+          "slug": "ai",
+          "title": "AI industry & research",
+          "lang": "en",
+          "count": 6,
+          "path": "briefings/2026-12-04/ai.html",
+          "headlines": [
+            {
+              "title": "Qwen releases open-weight Qwen4-35B-A3B multimodal model",
+              "url": "https://huggingface.co/blog/qwen4"
+            },
+            {
+              "title": "Ai2 releases Molmo 3 for spatial vision tasks",
+              "url": "https://huggingface.co/blog/allenai/molmo3"
+            },
+            {
+              "title": "Google releases MedGemma 2 for healthcare developers",
+              "url": "https://blog.google/innovation-and-ai/technology/health/medgemma-2/"
+            },
+            {
+              "title": "Salesforce opens a voice model that can call tools",
+              "url": "https://huggingface.co/blog/salesforce-sovereign-intelligence/sov-omni-1-mini"
+            },
+            {
+              "title": "Baseten raises $3 billion for AI inference infrastructure",
+              "url": "https://techcrunch.com/2026/12/03/inference-startup-baseten-raises-3b-at-30b-valuation/"
+            },
+            {
+              "title": "Cognition raises over $3 billion at a $78 billion valuation",
+              "url": "https://techcrunch.com/2026/12/03/cognition-reaches-78b-valuation-just-3-months-after-hitting-48b/"
+            }
+          ]
+        },
+        {
+          "slug": "agentic-ai",
+          "title": "Agentic AI papers",
+          "lang": "en",
+          "count": 8,
+          "path": "briefings/2026-12-04/agentic-ai.html",
+          "headlines": [
+            {
+              "title": "ORGWorld: Benchmarking AI Agents as Collaborative Coworkers in Realistic Company Environments",
+              "url": "https://arxiv.org/abs/2612.04464"
+            },
+            {
+              "title": "Cancellation Is Not Reclamation: Cleanup Ownership and Resource Accounting in Software-Agent Evaluation",
+              "url": "https://arxiv.org/abs/2612.04803"
+            },
+            {
+              "title": "MuddleBench: Benchmarking LLM Agents Across Surface Ambiguity and Information Completeness",
+              "url": "https://arxiv.org/abs/2612.05041"
+            },
+            {
+              "title": "TagOut: Safely Restricting Agent Tools Without Over-Refusal or False Promises",
+              "url": "https://arxiv.org/abs/2612.04470"
+            },
+            {
+              "title": "OverReach: Permitted MCP Tool Calls That Reach Beyond the Grant",
+              "url": "https://arxiv.org/abs/2612.04826"
+            },
+            {
+              "title": "When Small Tool-Using Agents Flag a Corrupted Result Yet Act On It:A Knowledge--Action Gap on Tabular and SQL Tools",
+              "url": "https://arxiv.org/abs/2612.04866"
+            },
+            {
+              "title": "Does Multi-Agent Debate Beat Sampling? Correction, Dependence and Measurement Error",
+              "url": "https://arxiv.org/abs/2612.04570"
+            },
+            {
+              "title": "HarnessTax: How Much Does the Harness Matter for Coding Agents?",
+              "url": "https://arxiv.org/abs/2612.05657"
+            }
+          ]
+        },
+        {
+          "slug": "spanish-startups",
+          "title": "Spanish startups",
+          "lang": "es",
+          "count": 1,
+          "path": "briefings/2026-12-04/spanish-startups.html",
+          "headlines": [
+            {
+              "title": "ESEA Propulsion cierra una ronda de 340.000 euros",
+              "url": "https://elreferente.es/inversiones/esea-propulsion-cierra-una-ronda-de-inversion-de-340-000-euros/"
+            }
+          ]
+        },
+        {
+          "slug": "podcasts",
+          "title": "Podcasts",
+          "lang": "en",
+          "count": 2,
+          "path": "briefings/2026-12-04/podcasts.html",
+          "headlines": [
+            {
+              "title": "My wife made me build this — John Nunemaker",
+              "url": "https://changelog.com/podcast/694"
+            },
+            {
+              "title": "Deep Dive on Grok Bot 1.0 — Lauren Tan and Matt Palmer",
+              "url": "https://lspace.beehiiv.com/podcast/s/latent_space_the_ai_engineer_podcast/deep_dive_on_grok_bot_1_0_lauren_tan_matt_palmer_spacexsi"
+            }
+          ]
+        }
+      ]
+    },
     {
       "date": "2026-12-03",
       "published_at": "2026-12-03T11:00:04Z",

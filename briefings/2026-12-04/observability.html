@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <title>Observability · Friday 4 December 2026 · Juan Cañete</title>
+  <meta name="description" content="Observability — 8 items from the daily briefing of Friday 4 December 2026.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://juacker.github.io/briefings/2026-12-04/observability.html">
+  <meta property="og:site_name" content="Juan Cañete">
+  <meta property="og:title" content="Observability · Friday 4 December 2026">
+  <meta property="og:description" content="Observability — 8 items from the daily briefing of Friday 4 December 2026.">
+  <meta property="og:image" content="https://juacker.github.io/assets/social-card.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Observability · Friday 4 December 2026">
+  <meta name="twitter:description" content="Observability — 8 items from the daily briefing of Friday 4 December 2026.">
+  <meta name="twitter:image" content="https://juacker.github.io/assets/social-card.png">
+  <link rel="icon" type="image/svg+xml" href="../../favicon.svg">
+  <link rel="stylesheet" href="../../assets/site.css?v=5">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="wrap site-header__inner">
+      <a class="site-header__brand" href="../../">Juan Cañete</a>
+      <nav class="site-nav" aria-label="Main">
+        <ul role="list">
+          <li><a href="../../briefings/">Briefings</a></li>
+          <li><a href="../../cv.html">CV</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" class="briefing briefing--subject">
+    <header class="briefing__head">
+      <p class="briefing__eyebrow"><a href="index.html#observability">← Full edition</a> · Daily briefing</p>
+      <h1 class="briefing__title">Observability</h1>
+      <p class="briefing__meta">8 items · English · Coverage window 3 Dec 2026 11:00:04 UTC to 4 Dec 2026 11:00:01 UTC (23:59:57)</p>
+    </header>
+    <section class="briefing__subjects" aria-label="Stories">
+      <article class="subject">
+        <h2 class="subject__title">Stories</h2>
+        <ul class="subject__items" role="list">
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://github.com/open-telemetry/opentelemetry-go/releases/tag/v1.48.0">OpenTelemetry Go 1.48 stabilizes the stdout log exporter</a></h3>
+            <p class="subject__source">OpenTelemetry Go release v1.48.0, 3 Dec 2026</p>
+            <p class="subject__summary">The stdout log exporter reaches its first stable release, bringing the module under the project’s stability guarantees. The SDK also adds an environment setting for maximum metric export batch size and new semantic convention packages.</p>
+          </li>
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://github.com/open-telemetry/opentelemetry-operator/releases/tag/v0.165.0">OpenTelemetry Operator 0.165.0 fixes collector port and OpAMP TLS handling</a></h3>
+            <p class="subject__source">OpenTelemetry Operator release v0.165.0, 3 Dec 2026</p>
+            <p class="subject__summary">The operator fixes a race that could assign incorrect Service port names when collectors were processed concurrently, and preserves TLS settings for the standalone OpAMP Bridge. It also generates valid Kubernetes port names for collector component names containing punctuation or uppercase letters.</p>
+          </li>
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://github.com/prometheus/prometheus/pull/20695">Prometheus fixes a crash in info() queries with remote read</a></h3>
+            <p class="subject__source">Prometheus PR #20695, merged 4 Dec 2026</p>
+            <p class="subject__summary">A query or rule using the experimental info() function could panic and terminate Prometheus when remote read covered the query range. The secondary querier now reports late selection failures as warnings instead of panicking.</p>
+          </li>
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://github.com/openobserve/openobserve/pull/17414">OpenObserve adds OAuth grants for MCP clients</a></h3>
+            <p class="subject__source">OpenObserve PR #17414, merged 4 Dec 2026</p>
+            <p class="subject__summary">MCP clients can now sign in through OAuth rather than a pasted token. Each connection has a visible, revocable grant bounded by the user’s role, with an optional read-only setting and per-call permission checks.</p>
+          </li>
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://github.com/prometheus/alertmanager/pull/5754">Alertmanager fixes and speeds up parallel dispatch</a></h3>
+            <p class="subject__source">Alertmanager PR #5754, merged 3 Dec 2026</p>
+            <p class="subject__summary">The parallel dispatcher change addresses routing and resend behavior while reducing measured dispatch time in the project’s benchmark cases. The benchmark reports improvements across route counts; actual production throughput depends on alert patterns.</p>
+          </li>
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://github.com/grafana/grafana/pull/137490">Grafana stops dashboard datasource panels from corrupting source data</a></h3>
+            <p class="subject__source">Grafana PR #137490, merged 3 Dec 2026</p>
+            <p class="subject__summary">Dashboard datasource panels now copy frame data without sharing writable value buffers with the source panel. Previously a downstream rerender or in-place write could clear or change the source values while its frame length still showed the old row count.</p>
+          </li>
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://github.com/grafana/mimir/pull/17615">Mimir commits offsets queued before its ingestion loop starts</a></h3>
+            <p class="subject__source">Grafana Mimir PR #17615, merged 4 Dec 2026</p>
+            <p class="subject__summary">Mimir fixes a startup race in the partition committer: an offset queued after service startup but before the loop began could be treated as already committed and wait until shutdown. The committer now starts from the no-offset sentinel and includes a regression test for that ordering.</p>
+          </li>
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://github.com/grafana/pyroscope/releases/tag/v2.5.1">Pyroscope updates UI build dependencies for security fixes</a></h3>
+            <p class="subject__source">Grafana Pyroscope releases v2.5.1 and v2.4.5, 3 Dec 2026</p>
+            <p class="subject__summary">The two maintenance releases update tar, cross-spawn and other UI build or lint dependencies to address published vulnerabilities. The release notes say those packages are not included in the Pyroscope binary or container image.</p>
+          </li>
+        </ul>
+      </article>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <h2 class="visually-hidden">Contact</h2>
+      <ul role="list">
+        <li><a href="../../">Home</a></li>
+        <li><a href="mailto:juacker@komlog.org">juacker@komlog.org</a></li>
+        <li><a href="https://github.com/juacker">GitHub</a></li>
+        <li><a href="https://linkedin.com/in/juacker">LinkedIn</a></li>
+      </ul>
+    </div>
+  </footer>
+</body>
+</html>

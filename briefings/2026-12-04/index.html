@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <title>Daily briefing · Friday 4 December 2026 · Juan Cañete</title>
+  <meta name="description" content="Daily briefing of Friday 4 December 2026: 25 items across 5 subjects.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://juacker.github.io/briefings/2026-12-04/">
+  <meta property="og:site_name" content="Juan Cañete">
+  <meta property="og:title" content="Daily briefing · Friday 4 December 2026">
+  <meta property="og:description" content="Daily briefing of Friday 4 December 2026: 25 items across 5 subjects.">
+  <meta property="og:image" content="https://juacker.github.io/assets/social-card.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Daily briefing · Friday 4 December 2026">
+  <meta name="twitter:description" content="Daily briefing of Friday 4 December 2026: 25 items across 5 subjects.">
+  <meta name="twitter:image" content="https://juacker.github.io/assets/social-card.png">
+  <link rel="icon" type="image/svg+xml" href="../../favicon.svg">
+  <link rel="stylesheet" href="../../assets/site.css?v=5">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="wrap site-header__inner">
+      <a class="site-header__brand" href="../../">Juan Cañete</a>
+      <nav class="site-nav" aria-label="Main">
+        <ul role="list">
+          <li><a href="../../briefings/">Briefings</a></li>
+          <li><a href="../../cv.html">CV</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" class="briefing briefing--edition">
+    <header class="briefing__head">
+      <p class="briefing__eyebrow"><a href="../">All briefings</a> / Daily briefing</p>
+      <h1 class="briefing__title">Friday 4 December 2026</h1>
+      <p class="briefing__meta">25 items · 5 subjects · Coverage window 3 Dec 2026 11:00:04 UTC to 4 Dec 2026 11:00:01 UTC (23:59:57)</p>
+      <nav class="edition-toc" aria-label="Subjects in this edition">
+        <ul role="list">
+          <li><a href="#observability">Observability <span class="edition-toc__count">8<span class="visually-hidden"> items</span></span></a></li>
+          <li><a href="#ai">AI industry &amp; research <span class="edition-toc__count">6<span class="visually-hidden"> items</span></span></a></li>
+          <li><a href="#agentic-ai">Agentic AI papers <span class="edition-toc__count">8<span class="visually-hidden"> items</span></span></a></li>
+          <li><a href="#spanish-startups">Spanish startups <span class="lang-badge" aria-hidden="true">ES</span><span class="visually-hidden"> (in Spanish)</span> <span class="edition-toc__count">1<span class="visually-hidden"> item</span></span></a></li>
+          <li><a href="#podcasts">Podcasts <span class="edition-toc__count">2<span class="visually-hidden"> items</span></span></a></li>
+        </ul>
+      </nav>
+    </header>
+    <div class="briefing__subjects">
+      <section class="subject" id="observability" aria-labelledby="observability-title">
+        <h2 class="subject__title" id="observability-title">Observability</h2>
+        <p class="subject__meta">8 items</p>
+        <ul class="subject__items" role="list">
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://github.com/open-telemetry/opentelemetry-go/releases/tag/v1.48.0">OpenTelemetry Go 1.48 stabilizes the stdout log exporter</a></h3>
+            <p class="subject__source">OpenTelemetry Go release v1.48.0, 3 Dec 2026</p>
+            <p class="subject__summary">The stdout log exporter reaches its first stable release, bringing the module under the project’s stability guarantees. The SDK also adds an environment setting for maximum metric export batch size and new semantic convention packages.</p>
+          </li>
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://github.com/open-telemetry/opentelemetry-operator/releases/tag/v0.165.0">OpenTelemetry Operator 0.165.0 fixes collector port and OpAMP TLS handling</a></h3>
+            <p class="subject__source">OpenTelemetry Operator release v0.165.0, 3 Dec 2026</p>
+            <p class="subject__summary">The operator fixes a race that could assign incorrect Service port names when collectors were processed concurrently, and preserves TLS settings for the standalone OpAMP Bridge. It also generates valid Kubernetes port names for collector component names containing punctuation or uppercase letters.</p>
+          </li>
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://github.com/prometheus/prometheus/pull/20695">Prometheus fixes a crash in info() queries with remote read</a></h3>
+            <p class="subject__source">Prometheus PR #20695, merged 4 Dec 2026</p>
+            <p class="subject__summary">A query or rule using the experimental info() function could panic and terminate Prometheus when remote read covered the query range. The secondary querier now reports late selection failures as warnings instead of panicking.</p>
+          </li>
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://github.com/openobserve/openobserve/pull/17414">OpenObserve adds OAuth grants for MCP clients</a></h3>
+            <p class="subject__source">OpenObserve PR #17414, merged 4 Dec 2026</p>
+            <p class="subject__summary">MCP clients can now sign in through OAuth rather than a pasted token. Each connection has a visible, revocable grant bounded by the user’s role, with an optional read-only setting and per-call permission checks.</p>
+          </li>
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://github.com/prometheus/alertmanager/pull/5754">Alertmanager fixes and speeds up parallel dispatch</a></h3>
+            <p class="subject__source">Alertmanager PR #5754, merged 3 Dec 2026</p>
+            <p class="subject__summary">The parallel dispatcher change addresses routing and resend behavior while reducing measured dispatch time in the project’s benchmark cases. The benchmark reports improvements across route counts; actual production throughput depends on alert patterns.</p>
+          </li>
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://github.com/grafana/grafana/pull/137490">Grafana stops dashboard datasource panels from corrupting source data</a></h3>
+            <p class="subject__source">Grafana PR #137490, merged 3 Dec 2026</p>
+            <p class="subject__summary">Dashboard datasource panels now copy frame data without sharing writable value buffers with the source panel. Previously a downstream rerender or in-place write could clear or change the source values while its frame length still showed the old row count.</p>
+          </li>
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://github.com/grafana/mimir/pull/17615">Mimir commits offsets queued before its ingestion loop starts</a></h3>
+            <p class="subject__source">Grafana Mimir PR #17615, merged 4 Dec 2026</p>
+            <p class="subject__summary">Mimir fixes a startup race in the partition committer: an offset queued after service startup but before the loop began could be treated as already committed and wait until shutdown. The committer now starts from the no-offset sentinel and includes a regression test for that ordering.</p>
+          </li>
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://github.com/grafana/pyroscope/releases/tag/v2.5.1">Pyroscope updates UI build dependencies for security fixes</a></h3>
+            <p class="subject__source">Grafana Pyroscope releases v2.5.1 and v2.4.5, 3 Dec 2026</p>
+            <p class="subject__summary">The two maintenance releases update tar, cross-spawn and other UI build or lint dependencies to address published vulnerabilities. The release notes say those packages are not included in the Pyroscope binary or container image.</p>
+          </li>
+        </ul>
+      </section>
+      <section class="subject" id="ai" aria-labelledby="ai-title">
+        <h2 class="subject__title" id="ai-title">AI industry &amp; research</h2>
+        <p class="subject__meta">6 items</p>
+        <ul class="subject__items" role="list">
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://huggingface.co/blog/qwen4">Qwen releases open-weight Qwen4-35B-A3B multimodal model</a></h3>
+            <p class="subject__source">Hugging Face and Qwen, 4 Dec 2026</p>
+            <p class="subject__summary">The Apache-2.0 model accepts text, images and video and has a claimed one-million-token context window. It uses a mixture-of-experts design with about 3.8 billion active parameters per token; launch support includes Transformers, llama.cpp, vLLM and MLX.</p>
+          </li>
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://huggingface.co/blog/allenai/molmo3">Ai2 releases Molmo 3 for spatial vision tasks</a></h3>
+            <p class="subject__source">Ai2, 3 Dec 2026</p>
+            <p class="subject__summary">Molmo 3 combines 3D geometry, pointing, segmentation and multi-view grounding in an open vision-language model. Ai2 released 4B and 8B weights, training data and code, and reports gains on its spatial evaluation tasks.</p>
+          </li>
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://blog.google/innovation-and-ai/technology/health/medgemma-2/">Google releases MedGemma 2 for healthcare developers</a></h3>
+            <p class="subject__source">Google, 3 Dec 2026</p>
+            <p class="subject__summary">Google released MedGemma 2, an open model built on Gemma 4 for healthcare applications. The company says developers can run it on servers or offline devices and adapt it for clinical workflows; the release is a model foundation rather than a validated clinical product.</p>
+          </li>
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://huggingface.co/blog/salesforce-sovereign-intelligence/sov-omni-1-mini">Salesforce opens a voice model that can call tools</a></h3>
+            <p class="subject__source">Salesforce, 3 Dec 2026</p>
+            <p class="subject__summary">SOV-Omni-1-Mini takes spoken input and produces text responses or tool calls, allowing voice requests to trigger software actions. Salesforce released the model weights under Apache 2.0 and an initial harness for voice-agent applications.</p>
+          </li>
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://techcrunch.com/2026/12/03/inference-startup-baseten-raises-3b-at-30b-valuation/">Baseten raises $3 billion for AI inference infrastructure</a></h3>
+            <p class="subject__source">TechCrunch, 3 Dec 2026</p>
+            <p class="subject__summary">Baseten raised $3 billion in a Series G round, with tranches valued up to $30 billion. The company operates infrastructure for serving AI models; the financing expands its capacity and enterprise operations.</p>
+          </li>
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://techcrunch.com/2026/12/03/cognition-reaches-78b-valuation-just-3-months-after-hitting-48b/">Cognition raises over $3 billion at a $78 billion valuation</a></h3>
+            <p class="subject__source">TechCrunch, 3 Dec 2026</p>
+            <p class="subject__summary">The maker of the Devin coding agent raised more than $3 billion at a $78 billion valuation. Cognition reported a higher annualized revenue run rate since its prior round, though that run rate is a company figure rather than audited annual revenue.</p>
+          </li>
+        </ul>
+      </section>
+      <section class="subject" id="agentic-ai" aria-labelledby="agentic-ai-title">
+        <h2 class="subject__title" id="agentic-ai-title">Agentic AI papers</h2>
+        <p class="subject__meta">8 items</p>
+        <ul class="subject__items" role="list">
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://arxiv.org/abs/2612.04464">ORGWorld: Benchmarking AI Agents as Collaborative Coworkers in Realistic Company Environments</a></h3>
+            <p class="subject__source">arXiv 2612.04464, announced 4 Dec 2026</p>
+            <p class="subject__summary">ORGWorld tests agents over 56 simulated nine-hour workdays with nine business systems, a company handbook and 15 simulated colleagues. Tasks combine routine obligations and cross-department projects; grading checks outcomes, prohibited actions and timing rather than final answers alone.</p>
+          </li>
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://arxiv.org/abs/2612.04803">Cancellation Is Not Reclamation: Cleanup Ownership and Resource Accounting in Software-Agent Evaluation</a></h3>
+            <p class="subject__source">arXiv 2612.04803, announced 4 Dec 2026</p>
+            <p class="subject__summary">The authors compare 15 execution components and reproduce a cancellation leak in an OpenSandbox Docker study. All six creates cancelled after backend acceptance but before the resource ID was delivered retained containers beyond 30 seconds; the paper argues for explicit cleanup ownership and resource accounting in agent evaluation.</p>
+          </li>
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://arxiv.org/abs/2612.05041">MuddleBench: Benchmarking LLM Agents Across Surface Ambiguity and Information Completeness</a></h3><small class="zotero-label">Added to Zotero</small>
+            <p class="subject__source">arXiv 2612.05041, announced 4 Dec 2026</p>
+            <p class="subject__summary">MuddleBench separates ambiguous wording from missing information in 5,383 matched requests. Across 14 open-weight models, agents often acted without asking when a required argument was missing, even though decisions to ask were largely insensitive to surface ambiguity.</p>
+          </li>
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://arxiv.org/abs/2612.04470">TagOut: Safely Restricting Agent Tools Without Over-Refusal or False Promises</a></h3>
+            <p class="subject__source">arXiv 2612.04470, announced 4 Dec 2026</p>
+            <p class="subject__summary">TagOut enforces a runtime allowlist for attached tools while telling the agent which capabilities are unavailable. Across three evaluated domains it made no restricted calls and avoided promising unavailable actions, with fewer false refusals than prompt-only tool bans.</p>
+          </li>
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://arxiv.org/abs/2612.04826">OverReach: Permitted MCP Tool Calls That Reach Beyond the Grant</a></h3><small class="zotero-label">Added to Zotero</small>
+            <p class="subject__source">arXiv 2612.04826, announced 4 Dec 2026</p>
+            <p class="subject__summary">OverReach tests what a permitted MCP call actually returns or changes after a backend follows related objects. Blind gateway policies allowed reads of another user’s private issue in the Gitea case despite identical permitted call arguments; the result shows why tool-name and argument checks can miss downstream effects.</p>
+          </li>
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://arxiv.org/abs/2612.04866">When Small Tool-Using Agents Flag a Corrupted Result Yet Act On It:A Knowledge--Action Gap on Tabular and SQL Tools</a></h3>
+            <p class="subject__source">arXiv 2612.04866, announced 4 Dec 2026</p>
+            <p class="subject__summary">A paired test injects fabricated successes, wrong cells and stale values into SQL and table-tool outputs, then compares an agent’s stated trust judgment with its next action. In 11 of 12 model–dataset cells, small agents frequently acted on results they had correctly flagged as corrupted.</p>
+          </li>
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://arxiv.org/abs/2612.04570">Does Multi-Agent Debate Beat Sampling? Correction, Dependence and Measurement Error</a></h3>
+            <p class="subject__source">arXiv 2612.04570, announced 4 Dec 2026</p>
+            <p class="subject__summary">The authors re-run four debate pipelines and compare multi-agent debate with equal-call sampling and private revision. Parser and seed corrections reverse some earlier claims; in their controlled tests debate beats equal-call sampling in only one model–benchmark setting.</p>
+          </li>
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://arxiv.org/abs/2612.05657">HarnessTax: How Much Does the Harness Matter for Coding Agents?</a></h3>
+            <p class="subject__source">arXiv 2612.05657, announced 4 Dec 2026</p>
+            <p class="subject__summary">HarnessTax compares eight models in Claude Code, Codex and Pi across four coding benchmarks. For a fixed model, harness choice changed cost more than measured success; the paper reports Pi on the cost-success frontier in every tested benchmark.</p>
+          </li>
+        </ul>
+      </section>
+      <section class="subject" id="spanish-startups" aria-labelledby="spanish-startups-title">
+        <h2 class="subject__title" id="spanish-startups-title">Spanish startups</h2>
+        <p class="subject__meta">1 item · In Spanish</p>
+        <ul class="subject__items" role="list" lang="es">
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://elreferente.es/inversiones/esea-propulsion-cierra-una-ronda-de-inversion-de-340-000-euros/">ESEA Propulsion cierra una ronda de 340.000 euros</a></h3>
+            <p class="subject__source">El Referente, 4 dic 2026</p>
+            <p class="subject__summary">La startup española, que desarrolla propulsión eléctrica para embarcaciones, ha captado 340.000 euros. La financiación se destinará a terminar un piloto funcional de su sistema PD100 y avanzar hacia la comercialización.</p>
+          </li>
+        </ul>
+      </section>
+      <section class="subject" id="podcasts" aria-labelledby="podcasts-title">
+        <h2 class="subject__title" id="podcasts-title">Podcasts</h2>
+        <p class="subject__meta">2 items</p>
+        <ul class="subject__items" role="list">
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://changelog.com/podcast/694">My wife made me build this — John Nunemaker</a></h3>
+            <p class="subject__source">Changelog Interviews #694, 3 Dec 2026</p>
+            <p class="subject__summary">John Nunemaker joins Adam Stacoviak to discuss building a small application from a phone, using coding agents in daily development and the cost of long automated review loops. The episode was recorded in September and published in this window.</p>
+          </li>
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://lspace.beehiiv.com/podcast/s/latent_space_the_ai_engineer_podcast/deep_dive_on_grok_bot_1_0_lauren_tan_matt_palmer_spacexsi">Deep Dive on Grok Bot 1.0 — Lauren Tan and Matt Palmer</a></h3>
+            <p class="subject__source">Latent Space, 4 Dec 2026</p>
+            <p class="subject__summary">Lauren Tan and Matt Palmer discuss an internal agent connected to team knowledge sources and its use during onboarding. The conversation covers shared context, team workflows and limits of current agent behavior.</p>
+          </li>
+        </ul>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <h2 class="visually-hidden">Contact</h2>
+      <ul role="list">
+        <li><a href="../../">Home</a></li>
+        <li><a href="mailto:juacker@komlog.org">juacker@komlog.org</a></li>
+        <li><a href="https://github.com/juacker">GitHub</a></li>
+        <li><a href="https://linkedin.com/in/juacker">LinkedIn</a></li>
+      </ul>
+    </div>
+  </footer>
+</body>
+</html>
