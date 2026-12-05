@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <title>Observability · Saturday 5 December 2026 · Juan Cañete</title>
+  <meta name="description" content="Observability — 8 items from the daily briefing of Saturday 5 December 2026.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://juacker.github.io/briefings/2026-12-05/observability.html">
+  <meta property="og:site_name" content="Juan Cañete">
+  <meta property="og:title" content="Observability · Saturday 5 December 2026">
+  <meta property="og:description" content="Observability — 8 items from the daily briefing of Saturday 5 December 2026.">
+  <meta property="og:image" content="https://juacker.github.io/assets/social-card.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Observability · Saturday 5 December 2026">
+  <meta name="twitter:description" content="Observability — 8 items from the daily briefing of Saturday 5 December 2026.">
+  <meta name="twitter:image" content="https://juacker.github.io/assets/social-card.png">
+  <link rel="icon" type="image/svg+xml" href="../../favicon.svg">
+  <link rel="stylesheet" href="../../assets/site.css?v=5">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="wrap site-header__inner">
+      <a class="site-header__brand" href="../../">Juan Cañete</a>
+      <nav class="site-nav" aria-label="Main">
+        <ul role="list">
+          <li><a href="../../briefings/">Briefings</a></li>
+          <li><a href="../../cv.html">CV</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" class="briefing briefing--subject">
+    <header class="briefing__head">
+      <p class="briefing__eyebrow"><a href="index.html#observability">← Full edition</a> · Daily briefing</p>
+      <h1 class="briefing__title">Observability</h1>
+      <p class="briefing__meta">8 items · English · Coverage window 4 Dec 2026 11:00:01 UTC to 5 Dec 2026 14:58:33 UTC (27:58:32)</p>
+    </header>
+    <section class="briefing__subjects" aria-label="Stories">
+      <article class="subject">
+        <h2 class="subject__title">Stories</h2>
+        <ul class="subject__items" role="list">
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://github.com/open-telemetry/opentelemetry-python/releases/tag/v1.46.0">OpenTelemetry Python 1.46 adds metric and logging controls</a></h3>
+            <p class="subject__source">OpenTelemetry Python releases 1.46.0 and 1.46.1, 4 Dec 2026</p>
+            <p class="subject__summary">The SDK adds MetricProducer support, experimental advisory attributes for instruments and OTLP JSON exporter configuration. A same-day patch restores positional optional arguments to get_logger; the paired instrumentation release adds database parameter attributes under the newer semantic conventions.</p>
+          </li>
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://github.com/prometheus/prometheus/pull/20687">Prometheus adds experimental label-based sharding for remote write</a></h3>
+            <p class="subject__source">Prometheus PR #20687, merged 4 Dec 2026</p>
+            <p class="subject__summary">An optional queue setting groups remote-write series by selected label values instead of internal series references. Its PR reports 61–70% smaller compressed Remote Write 2.0 payloads in a 200-target benchmark; the default routing is unchanged.</p>
+          </li>
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://github.com/open-telemetry/opentelemetry-collector-contrib/pull/52477">OpenTelemetry Collector fixes exponential histogram reset handling</a></h3>
+            <p class="subject__source">OpenTelemetry Collector Contrib PR #52477, merged 4 Dec 2026</p>
+            <p class="subject__summary">The cumulative-to-delta processor now treats a falling zero_count as a reset. Previously unsigned subtraction could emit a spurious count near 1.8×10¹⁹; the affected point is now dropped and used as a new baseline.</p>
+          </li>
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://github.com/open-telemetry/opentelemetry-collector-contrib/pull/53669">Collector Kafka exporter adds partition-aware batching</a></h3>
+            <p class="subject__source">OpenTelemetry Collector Contrib PR #53669, merged 4 Dec 2026</p>
+            <p class="subject__summary">An opt-in mode batches keyed traces, logs and metrics by resolved Kafka topic and partition rather than creating one record per telemetry key. It retains partition affinity and falls back to the prior behavior while a topic’s partition count is unknown.</p>
+          </li>
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://github.com/grafana/mimir/pull/16956">Mimir corrects matcher propagation in nested binary queries</a></h3>
+            <p class="subject__source">Grafana Mimir PR #16956, merged 4 Dec 2026</p>
+            <p class="subject__summary">The experimental query engine could apply an outer label matcher to an inner on() or ignoring() join side whose label does not affect the result. That could remove valid series and return an empty or incomplete answer; the propagation rules now account for the join semantics.</p>
+          </li>
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://github.com/grafana/loki/pull/26932">Loki prevents one tenant’s rule update from blocking every rules API call</a></h3>
+            <p class="subject__source">Grafana Loki PR #26932, merged 4 Dec 2026</p>
+            <p class="subject__summary">The ruler no longer holds a global tenant-manager lock while waiting for slow rule-group updates. The PR describes a post-restart case in which a single slow update blocked rules API calls across tenants for about 70 minutes.</p>
+          </li>
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://github.com/grafana/tempo/pull/8540">Tempo worker stops retrying jobs forgotten by its scheduler</a></h3>
+            <p class="subject__source">Grafana Tempo PR #8540, merged 4 Dec 2026</p>
+            <p class="subject__summary">When the scheduler returns NotFound for a completed or failed job report, the worker now drops that job and requests new work. Previously the default retry setting could leave it retrying indefinitely, for example after a scheduler restart without its local work path.</p>
+          </li>
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://github.com/vectordotdev/vector/pull/27451">Vector accepts flat HTTP configuration for its OpenTelemetry sink</a></h3>
+            <p class="subject__source">Vector PR #27451, merged 4 Dec 2026</p>
+            <p class="subject__summary">The sink now accepts a flat protocol: http setting as the migration path ahead of gRPC transport support. The nested protocol.type: http form still works with a deprecation warning, and both forms send the same OTLP payload.</p>
+          </li>
+        </ul>
+      </article>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <h2 class="visually-hidden">Contact</h2>
+      <ul role="list">
+        <li><a href="../../">Home</a></li>
+        <li><a href="mailto:juacker@komlog.org">juacker@komlog.org</a></li>
+        <li><a href="https://github.com/juacker">GitHub</a></li>
+        <li><a href="https://linkedin.com/in/juacker">LinkedIn</a></li>
+      </ul>
+    </div>
+  </footer>
+</body>
+</html>

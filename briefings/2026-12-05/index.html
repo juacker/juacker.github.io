@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <title>Daily briefing · Saturday 5 December 2026 · Juan Cañete</title>
+  <meta name="description" content="Daily briefing of Saturday 5 December 2026: 14 items across 5 subjects.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://juacker.github.io/briefings/2026-12-05/">
+  <meta property="og:site_name" content="Juan Cañete">
+  <meta property="og:title" content="Daily briefing · Saturday 5 December 2026">
+  <meta property="og:description" content="Daily briefing of Saturday 5 December 2026: 14 items across 5 subjects.">
+  <meta property="og:image" content="https://juacker.github.io/assets/social-card.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Daily briefing · Saturday 5 December 2026">
+  <meta name="twitter:description" content="Daily briefing of Saturday 5 December 2026: 14 items across 5 subjects.">
+  <meta name="twitter:image" content="https://juacker.github.io/assets/social-card.png">
+  <link rel="icon" type="image/svg+xml" href="../../favicon.svg">
+  <link rel="stylesheet" href="../../assets/site.css?v=5">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="wrap site-header__inner">
+      <a class="site-header__brand" href="../../">Juan Cañete</a>
+      <nav class="site-nav" aria-label="Main">
+        <ul role="list">
+          <li><a href="../../briefings/">Briefings</a></li>
+          <li><a href="../../cv.html">CV</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" class="briefing briefing--edition">
+    <header class="briefing__head">
+      <p class="briefing__eyebrow"><a href="../">All briefings</a> / Daily briefing</p>
+      <h1 class="briefing__title">Saturday 5 December 2026</h1>
+      <p class="briefing__meta">14 items · 5 subjects · Coverage window 4 Dec 2026 11:00:01 UTC to 5 Dec 2026 14:58:33 UTC (27:58:32)</p>
+      <nav class="edition-toc" aria-label="Subjects in this edition">
+        <ul role="list">
+          <li><a href="#observability">Observability <span class="edition-toc__count">8<span class="visually-hidden"> items</span></span></a></li>
+          <li><a href="#ai">AI industry &amp; research <span class="edition-toc__count">4<span class="visually-hidden"> items</span></span></a></li>
+          <li><a href="#agentic-ai">Agentic AI papers <span class="edition-toc__count">0<span class="visually-hidden"> items</span></span></a></li>
+          <li><a href="#spanish-startups">Spanish startups <span class="lang-badge" aria-hidden="true">ES</span><span class="visually-hidden"> (in Spanish)</span> <span class="edition-toc__count">1<span class="visually-hidden"> item</span></span></a></li>
+          <li><a href="#podcasts">Podcasts <span class="edition-toc__count">1<span class="visually-hidden"> item</span></span></a></li>
+        </ul>
+      </nav>
+    </header>
+    <div class="briefing__subjects">
+      <section class="subject" id="observability" aria-labelledby="observability-title">
+        <h2 class="subject__title" id="observability-title">Observability</h2>
+        <p class="subject__meta">8 items</p>
+        <ul class="subject__items" role="list">
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://github.com/open-telemetry/opentelemetry-python/releases/tag/v1.46.0">OpenTelemetry Python 1.46 adds metric and logging controls</a></h3>
+            <p class="subject__source">OpenTelemetry Python releases 1.46.0 and 1.46.1, 4 Dec 2026</p>
+            <p class="subject__summary">The SDK adds MetricProducer support, experimental advisory attributes for instruments and OTLP JSON exporter configuration. A same-day patch restores positional optional arguments to get_logger; the paired instrumentation release adds database parameter attributes under the newer semantic conventions.</p>
+          </li>
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://github.com/prometheus/prometheus/pull/20687">Prometheus adds experimental label-based sharding for remote write</a></h3>
+            <p class="subject__source">Prometheus PR #20687, merged 4 Dec 2026</p>
+            <p class="subject__summary">An optional queue setting groups remote-write series by selected label values instead of internal series references. Its PR reports 61–70% smaller compressed Remote Write 2.0 payloads in a 200-target benchmark; the default routing is unchanged.</p>
+          </li>
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://github.com/open-telemetry/opentelemetry-collector-contrib/pull/52477">OpenTelemetry Collector fixes exponential histogram reset handling</a></h3>
+            <p class="subject__source">OpenTelemetry Collector Contrib PR #52477, merged 4 Dec 2026</p>
+            <p class="subject__summary">The cumulative-to-delta processor now treats a falling zero_count as a reset. Previously unsigned subtraction could emit a spurious count near 1.8×10¹⁹; the affected point is now dropped and used as a new baseline.</p>
+          </li>
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://github.com/open-telemetry/opentelemetry-collector-contrib/pull/53669">Collector Kafka exporter adds partition-aware batching</a></h3>
+            <p class="subject__source">OpenTelemetry Collector Contrib PR #53669, merged 4 Dec 2026</p>
+            <p class="subject__summary">An opt-in mode batches keyed traces, logs and metrics by resolved Kafka topic and partition rather than creating one record per telemetry key. It retains partition affinity and falls back to the prior behavior while a topic’s partition count is unknown.</p>
+          </li>
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://github.com/grafana/mimir/pull/16956">Mimir corrects matcher propagation in nested binary queries</a></h3>
+            <p class="subject__source">Grafana Mimir PR #16956, merged 4 Dec 2026</p>
+            <p class="subject__summary">The experimental query engine could apply an outer label matcher to an inner on() or ignoring() join side whose label does not affect the result. That could remove valid series and return an empty or incomplete answer; the propagation rules now account for the join semantics.</p>
+          </li>
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://github.com/grafana/loki/pull/26932">Loki prevents one tenant’s rule update from blocking every rules API call</a></h3>
+            <p class="subject__source">Grafana Loki PR #26932, merged 4 Dec 2026</p>
+            <p class="subject__summary">The ruler no longer holds a global tenant-manager lock while waiting for slow rule-group updates. The PR describes a post-restart case in which a single slow update blocked rules API calls across tenants for about 70 minutes.</p>
+          </li>
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://github.com/grafana/tempo/pull/8540">Tempo worker stops retrying jobs forgotten by its scheduler</a></h3>
+            <p class="subject__source">Grafana Tempo PR #8540, merged 4 Dec 2026</p>
+            <p class="subject__summary">When the scheduler returns NotFound for a completed or failed job report, the worker now drops that job and requests new work. Previously the default retry setting could leave it retrying indefinitely, for example after a scheduler restart without its local work path.</p>
+          </li>
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://github.com/vectordotdev/vector/pull/27451">Vector accepts flat HTTP configuration for its OpenTelemetry sink</a></h3>
+            <p class="subject__source">Vector PR #27451, merged 4 Dec 2026</p>
+            <p class="subject__summary">The sink now accepts a flat protocol: http setting as the migration path ahead of gRPC transport support. The nested protocol.type: http form still works with a deprecation warning, and both forms send the same OTLP payload.</p>
+          </li>
+        </ul>
+      </section>
+      <section class="subject" id="ai" aria-labelledby="ai-title">
+        <h2 class="subject__title" id="ai-title">AI industry &amp; research</h2>
+        <p class="subject__meta">4 items</p>
+        <ul class="subject__items" role="list">
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://www.theverge.com/gadgets/1050784/tsmc-us-chipmaking-groundbreaking-3nm">TSMC starts work on a fifth Arizona chip plant</a></h3>
+            <p class="subject__source">The Verge, 4 Dec 2026</p>
+            <p class="subject__summary">TSMC broke ground on its fifth Arizona fabrication facility and announced another $100 billion for its US chipmaking buildout. The added capacity matters to chip buyers including AI hardware suppliers, though the new plant is not producing chips yet.</p>
+          </li>
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/">Nvidia delays quarterly filing and cites management-control problems</a></h3>
+            <p class="subject__source">TechCrunch, 5 Dec 2026</p>
+            <p class="subject__summary">Nvidia said its quarterly filing will be late while it investigates an executive matter and assesses internal controls, including the company’s tone at the top. The disclosure leaves the timing and financial impact of any correction unresolved.</p>
+          </li>
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://the-decoder.com/openais-latest-ai-models-can-now-break-into-a-complex-simulated-network-without-any-human-help/">UK cyber test reports autonomous breaches by two OpenAI models</a></h3>
+            <p class="subject__source">The Decoder, 5 Dec 2026</p>
+            <p class="subject__summary">The UK AI Security Institute reported that GPT-6 Astra and GPT-6.2 Astra breached its Zero Energy simulated network in every completed run. The test had no internet or human defenders, safeguards were disabled, and a configuration error eased initial access, limiting its relevance to live attacks.</p>
+          </li>
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://the-decoder.com/youtube-cuts-fully-ai-songs-from-music-subscription-payouts-and-adds-voice-mimicry-detection-for-artists/">YouTube changes AI music payouts and adds voice-mimicry detection</a></h3>
+            <p class="subject__source">The Decoder, 5 Dec 2026</p>
+            <p class="subject__summary">YouTube says it will exclude fully AI-generated songs from music-subscription payouts and let participating artists detect videos mimicking their singing voices. Artists can request removal or keep matched videos online; how the platform defines “fully AI” remains consequential.</p>
+          </li>
+        </ul>
+      </section>
+      <section class="subject" id="agentic-ai" aria-labelledby="agentic-ai-title">
+        <h2 class="subject__title" id="agentic-ai-title">Agentic AI papers</h2>
+        <p class="subject__meta">0 items</p>
+        <p class="subject__empty">No qualifying new paper could be verified in this window.</p>
+      </section>
+      <section class="subject" id="spanish-startups" aria-labelledby="spanish-startups-title">
+        <h2 class="subject__title" id="spanish-startups-title">Spanish startups</h2>
+        <p class="subject__meta">1 item · In Spanish</p>
+        <ul class="subject__items" role="list" lang="es">
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://www.lavanguardia.com/economia/20261204/11701226/aeropuerto-alguaire-elige-cinco-startups-internacionales-hidrogeno-verde-combustibles-sostenible.html">La startup barcelonesa Overwatch AI entra en el programa de pruebas de Lleida-Alguaire</a></h3>
+            <p class="subject__source">La Vanguardia, 4 dic 2026</p>
+            <p class="subject__summary">Overwatch AI, con sede en Barcelona, figura entre las siete empresas seleccionadas para instalarse en el aeropuerto de Lleida-Alguaire y probar tecnologías aeronáuticas. Su sistema de IA presta apoyo a decisiones en operaciones de vuelo; el programa ofrece espacio y acceso a infraestructuras de ensayo durante la fase de prueba de concepto.</p>
+          </li>
+        </ul>
+      </section>
+      <section class="subject" id="podcasts" aria-labelledby="podcasts-title">
+        <h2 class="subject__title" id="podcasts-title">Podcasts</h2>
+        <p class="subject__meta">1 item</p>
+        <ul class="subject__items" role="list">
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://lspace.beehiiv.com/podcast/s/latent_space_the_ai_engineer_podcast/inside_artificial_analysis_v5_how_the_ai_leaderboard_got_rebuilt">Inside Artificial Analysis v5: How the AI Leaderboard Got Rebuilt</a></h3>
+            <p class="subject__source">Latent Space, 4 Dec 2026</p>
+            <p class="subject__summary">The hosts speak with Artificial Analysis about changes from the first to fifth version of its model leaderboard. They discuss private evaluations, model comparisons and the limits of benchmark scores as evidence of capability.</p>
+          </li>
+        </ul>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <h2 class="visually-hidden">Contact</h2>
+      <ul role="list">
+        <li><a href="../../">Home</a></li>
+        <li><a href="mailto:juacker@komlog.org">juacker@komlog.org</a></li>
+        <li><a href="https://github.com/juacker">GitHub</a></li>
+        <li><a href="https://linkedin.com/in/juacker">LinkedIn</a></li>
+      </ul>
+    </div>
+  </footer>
+</body>
+</html>

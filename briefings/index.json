@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T11:17:25Z",
+  "generated_at": "2026-12-05T15:21:07Z",
   "subjects": [
     {
       "slug": "observability",
@@ -28,6 +28,119 @@
     }
   ],
   "editions": [
+    {
+      "date": "2026-12-05",
+      "published_at": "2026-12-05T14:58:33Z",
+      "window": {
+        "start": "2026-12-04T11:00:01Z",
+        "end": "2026-12-05T14:58:33Z",
+        "duration": "27:58:32"
+      },
+      "path": "briefings/2026-12-05/index.html",
+      "total_items": 14,
+      "subjects": [
+        {
+          "slug": "observability",
+          "title": "Observability",
+          "lang": "en",
+          "count": 8,
+          "path": "briefings/2026-12-05/observability.html",
+          "headlines": [
+            {
+              "title": "OpenTelemetry Python 1.46 adds metric and logging controls",
+              "url": "https://github.com/open-telemetry/opentelemetry-python/releases/tag/v1.46.0"
+            },
+            {
+              "title": "Prometheus adds experimental label-based sharding for remote write",
+              "url": "https://github.com/prometheus/prometheus/pull/20687"
+            },
+            {
+              "title": "OpenTelemetry Collector fixes exponential histogram reset handling",
+              "url": "https://github.com/open-telemetry/opentelemetry-collector-contrib/pull/52477"
+            },
+            {
+              "title": "Collector Kafka exporter adds partition-aware batching",
+              "url": "https://github.com/open-telemetry/opentelemetry-collector-contrib/pull/53669"
+            },
+            {
+              "title": "Mimir corrects matcher propagation in nested binary queries",
+              "url": "https://github.com/grafana/mimir/pull/16956"
+            },
+            {
+              "title": "Loki prevents one tenant’s rule update from blocking every rules API call",
+              "url": "https://github.com/grafana/loki/pull/26932"
+            },
+            {
+              "title": "Tempo worker stops retrying jobs forgotten by its scheduler",
+              "url": "https://github.com/grafana/tempo/pull/8540"
+            },
+            {
+              "title": "Vector accepts flat HTTP configuration for its OpenTelemetry sink",
+              "url": "https://github.com/vectordotdev/vector/pull/27451"
+            }
+          ]
+        },
+        {
+          "slug": "ai",
+          "title": "AI industry & research",
+          "lang": "en",
+          "count": 4,
+          "path": "briefings/2026-12-05/ai.html",
+          "headlines": [
+            {
+              "title": "TSMC starts work on a fifth Arizona chip plant",
+              "url": "https://www.theverge.com/gadgets/1050784/tsmc-us-chipmaking-groundbreaking-3nm"
+            },
+            {
+              "title": "Nvidia delays quarterly filing and cites management-control problems",
+              "url": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/"
+            },
+            {
+              "title": "UK cyber test reports autonomous breaches by two OpenAI models",
+              "url": "https://the-decoder.com/openais-latest-ai-models-can-now-break-into-a-complex-simulated-network-without-any-human-help/"
+            },
+            {
+              "title": "YouTube changes AI music payouts and adds voice-mimicry detection",
+              "url": "https://the-decoder.com/youtube-cuts-fully-ai-songs-from-music-subscription-payouts-and-adds-voice-mimicry-detection-for-artists/"
+            }
+          ]
+        },
+        {
+          "slug": "agentic-ai",
+          "title": "Agentic AI papers",
+          "lang": "en",
+          "count": 0,
+          "path": "briefings/2026-12-05/agentic-ai.html",
+          "headlines": []
+        },
+        {
+          "slug": "spanish-startups",
+          "title": "Spanish startups",
+          "lang": "es",
+          "count": 1,
+          "path": "briefings/2026-12-05/spanish-startups.html",
+          "headlines": [
+            {
+              "title": "La startup barcelonesa Overwatch AI entra en el programa de pruebas de Lleida-Alguaire",
+              "url": "https://www.lavanguardia.com/economia/20261204/11701226/aeropuerto-alguaire-elige-cinco-startups-internacionales-hidrogeno-verde-combustibles-sostenible.html"
+            }
+          ]
+        },
+        {
+          "slug": "podcasts",
+          "title": "Podcasts",
+          "lang": "en",
+          "count": 1,
+          "path": "briefings/2026-12-05/podcasts.html",
+          "headlines": [
+            {
+              "title": "Inside Artificial Analysis v5: How the AI Leaderboard Got Rebuilt",
+              "url": "https://lspace.beehiiv.com/podcast/s/latent_space_the_ai_engineer_podcast/inside_artificial_analysis_v5_how_the_ai_leaderboard_got_rebuilt"
+            }
+          ]
+        }
+      ]
+    },
     {
       "date": "2026-12-04",
       "published_at": "2026-12-04T11:00:01Z",
