@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <title>Observability · Sunday 6 December 2026 · Juan Cañete</title>
+  <meta name="description" content="Observability — 7 items from the daily briefing of Sunday 6 December 2026.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://juacker.github.io/briefings/2026-12-06/observability.html">
+  <meta property="og:site_name" content="Juan Cañete">
+  <meta property="og:title" content="Observability · Sunday 6 December 2026">
+  <meta property="og:description" content="Observability — 7 items from the daily briefing of Sunday 6 December 2026.">
+  <meta property="og:image" content="https://juacker.github.io/assets/social-card.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Observability · Sunday 6 December 2026">
+  <meta name="twitter:description" content="Observability — 7 items from the daily briefing of Sunday 6 December 2026.">
+  <meta name="twitter:image" content="https://juacker.github.io/assets/social-card.png">
+  <link rel="icon" type="image/svg+xml" href="../../favicon.svg">
+  <link rel="stylesheet" href="../../assets/site.css?v=5">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="wrap site-header__inner">
+      <a class="site-header__brand" href="../../">Juan Cañete</a>
+      <nav class="site-nav" aria-label="Main">
+        <ul role="list">
+          <li><a href="../../briefings/">Briefings</a></li>
+          <li><a href="../../cv.html">CV</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" class="briefing briefing--subject">
+    <header class="briefing__head">
+      <p class="briefing__eyebrow"><a href="index.html#observability">← Full edition</a> · Daily briefing</p>
+      <h1 class="briefing__title">Observability</h1>
+      <p class="briefing__meta">7 items · English · Coverage window 5 Dec 2026 14:58:33 UTC to 6 Dec 2026 11:50:56 UTC (20:52:23)</p>
+    </header>
+    <section class="briefing__subjects" aria-label="Stories">
+      <article class="subject">
+        <h2 class="subject__title">Stories</h2>
+        <ul class="subject__items" role="list">
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://github.com/prometheus/blackbox_exporter/releases/tag/v0.30.0">Prometheus Blackbox Exporter 0.30 adds TLS key-exchange telemetry</a></h3>
+            <p class="subject__source">Prometheus Blackbox Exporter v0.30.0, 5 Dec 2026</p>
+            <p class="subject__summary">The release adds a metric reporting the TLS key exchange, corrects double decoding of escaped probe URLs and gives active probes up to 30 seconds to finish on shutdown.</p>
+          </li>
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://github.com/prometheus/prometheus/pull/20722">Prometheus adds opt-in OpenMetrics formatting for OTLP labels</a></h3>
+            <p class="subject__source">Prometheus PR #20722, merged 6 Dec 2026</p>
+            <p class="subject__summary">The OTLP receiver gains a flag to format histogram bounds and summary quantiles the same way Prometheus formats scraped OpenMetrics data. Existing Prometheus 3.x series keep their current label values by default.</p>
+          </li>
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://github.com/openobserve/openobserve/pull/17635">OpenObserve merges guided setup for SNMP, gNMI and Redfish</a></h3>
+            <p class="subject__source">OpenObserve PR #17635, merged 5 Dec 2026</p>
+            <p class="subject__summary">The setup cards generate collector instructions for Linux, Docker and Kubernetes, check for incoming metrics and import protocol-specific dashboards. Shipping the integration depends on companion agent installers.</p>
+          </li>
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://github.com/jaegertracing/jaeger/pull/9932">Jaeger fixes the time window for Cassandra duration searches</a></h3>
+            <p class="subject__source">Jaeger PR #9932, merged 5 Dec 2026</p>
+            <p class="subject__summary">The query now filters by trace start time inside the hourly partition. The feature gate defaults on, so duration searches fail on clusters that disallow ALLOW FILTERING until operators disable jaeger.cassandra.duration.timeWindow.</p>
+          </li>
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://github.com/openobserve/openobserve/pull/17587">OpenObserve fixes a startup crash in optimized enterprise builds</a></h3>
+            <p class="subject__source">OpenObserve PR #17587, merged 6 Dec 2026</p>
+            <p class="subject__summary">Large frames generated by the OpenAPI builder could overflow the initialization thread’s stack. The fix splits the builder into smaller parts and reuses a single generated specification.</p>
+          </li>
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://github.com/netdata/netdata/pull/25258">Netdata preserves PostgreSQL metrics when individual queries fail</a></h3>
+            <p class="subject__source">Netdata PR #25258, merged 6 Dec 2026</p>
+            <p class="subject__summary">The collector now backs off individual failed queries while keeping successful metrics flowing. This lets it collect from Aurora PostgreSQL when the WAL position functions are unavailable because logical replication is disabled.</p>
+          </li>
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://github.com/jaegertracing/jaeger/pull/9721">Jaeger corrects 8-byte trace IDs in remote gRPC storage</a></h3>
+            <p class="subject__source">Jaeger PR #9721, merged 5 Dec 2026</p>
+            <p class="subject__summary">Jaeger now places legacy 8-byte trace IDs in the low half of its 16-byte representation. Third-party storage integrations that compensated for the previous placement may see different lookup behavior after upgrading.</p>
+          </li>
+        </ul>
+      </article>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <h2 class="visually-hidden">Contact</h2>
+      <ul role="list">
+        <li><a href="../../">Home</a></li>
+        <li><a href="mailto:juacker@komlog.org">juacker@komlog.org</a></li>
+        <li><a href="https://github.com/juacker">GitHub</a></li>
+        <li><a href="https://linkedin.com/in/juacker">LinkedIn</a></li>
+      </ul>
+    </div>
+  </footer>
+</body>
+</html>

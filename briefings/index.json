@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T15:21:07Z",
+  "generated_at": "2026-12-06T12:07:46Z",
   "subjects": [
     {
       "slug": "observability",
@@ -28,6 +28,98 @@
     }
   ],
   "editions": [
+    {
+      "date": "2026-12-06",
+      "published_at": "2026-12-06T11:50:56Z",
+      "window": {
+        "start": "2026-12-05T14:58:33Z",
+        "end": "2026-12-06T11:50:56Z",
+        "duration": "20:52:23"
+      },
+      "path": "briefings/2026-12-06/index.html",
+      "total_items": 9,
+      "subjects": [
+        {
+          "slug": "observability",
+          "title": "Observability",
+          "lang": "en",
+          "count": 7,
+          "path": "briefings/2026-12-06/observability.html",
+          "headlines": [
+            {
+              "title": "Prometheus Blackbox Exporter 0.30 adds TLS key-exchange telemetry",
+              "url": "https://github.com/prometheus/blackbox_exporter/releases/tag/v0.30.0"
+            },
+            {
+              "title": "Prometheus adds opt-in OpenMetrics formatting for OTLP labels",
+              "url": "https://github.com/prometheus/prometheus/pull/20722"
+            },
+            {
+              "title": "OpenObserve merges guided setup for SNMP, gNMI and Redfish",
+              "url": "https://github.com/openobserve/openobserve/pull/17635"
+            },
+            {
+              "title": "Jaeger fixes the time window for Cassandra duration searches",
+              "url": "https://github.com/jaegertracing/jaeger/pull/9932"
+            },
+            {
+              "title": "OpenObserve fixes a startup crash in optimized enterprise builds",
+              "url": "https://github.com/openobserve/openobserve/pull/17587"
+            },
+            {
+              "title": "Netdata preserves PostgreSQL metrics when individual queries fail",
+              "url": "https://github.com/netdata/netdata/pull/25258"
+            },
+            {
+              "title": "Jaeger corrects 8-byte trace IDs in remote gRPC storage",
+              "url": "https://github.com/jaegertracing/jaeger/pull/9721"
+            }
+          ]
+        },
+        {
+          "slug": "ai",
+          "title": "AI industry & research",
+          "lang": "en",
+          "count": 1,
+          "path": "briefings/2026-12-06/ai.html",
+          "headlines": [
+            {
+              "title": "Anthropic and OpenAI move their post-quantum migration forward to the first half of 2027",
+              "url": "https://www.anthropic.com/news/joint-statement-cryptography"
+            }
+          ]
+        },
+        {
+          "slug": "agentic-ai",
+          "title": "Agentic AI papers",
+          "lang": "en",
+          "count": 0,
+          "path": "briefings/2026-12-06/agentic-ai.html",
+          "headlines": []
+        },
+        {
+          "slug": "spanish-startups",
+          "title": "Spanish startups",
+          "lang": "es",
+          "count": 0,
+          "path": "briefings/2026-12-06/spanish-startups.html",
+          "headlines": []
+        },
+        {
+          "slug": "podcasts",
+          "title": "Podcasts",
+          "lang": "en",
+          "count": 1,
+          "path": "briefings/2026-12-06/podcasts.html",
+          "headlines": [
+            {
+              "title": "Top 100 Papers of 2026 — NeurIPS 2026 Preview with alphaXiv",
+              "url": "https://lspace.beehiiv.com/podcast/s/latent_space_the_ai_engineer_podcast/top_100_papers_of_2026_neurips_2026_preview_with_alphaxiv"
+            }
+          ]
+        }
+      ]
+    },
     {
       "date": "2026-12-05",
       "published_at": "2026-12-05T14:58:33Z",
