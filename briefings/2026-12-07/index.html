@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <title>Daily briefing · Monday 7 December 2026 · Juan Cañete</title>
+  <meta name="description" content="Daily briefing of Monday 7 December 2026: 18 items across 5 subjects.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://juacker.github.io/briefings/2026-12-07/">
+  <meta property="og:site_name" content="Juan Cañete">
+  <meta property="og:title" content="Daily briefing · Monday 7 December 2026">
+  <meta property="og:description" content="Daily briefing of Monday 7 December 2026: 18 items across 5 subjects.">
+  <meta property="og:image" content="https://juacker.github.io/assets/social-card.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Daily briefing · Monday 7 December 2026">
+  <meta name="twitter:description" content="Daily briefing of Monday 7 December 2026: 18 items across 5 subjects.">
+  <meta name="twitter:image" content="https://juacker.github.io/assets/social-card.png">
+  <link rel="icon" type="image/svg+xml" href="../../favicon.svg">
+  <link rel="stylesheet" href="../../assets/site.css?v=5">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="wrap site-header__inner">
+      <a class="site-header__brand" href="../../">Juan Cañete</a>
+      <nav class="site-nav" aria-label="Main">
+        <ul role="list">
+          <li><a href="../../briefings/">Briefings</a></li>
+          <li><a href="../../cv.html">CV</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" class="briefing briefing--edition">
+    <header class="briefing__head">
+      <p class="briefing__eyebrow"><a href="../">All briefings</a> / Daily briefing</p>
+      <h1 class="briefing__title">Monday 7 December 2026</h1>
+      <p class="briefing__meta">18 items · 5 subjects · Coverage window 6 Dec 2026 11:50:56 UTC to 7 Dec 2026 11:00:00 UTC (23:09:04)</p>
+      <nav class="edition-toc" aria-label="Subjects in this edition">
+        <ul role="list">
+          <li><a href="#observability">Observability <span class="edition-toc__count">7<span class="visually-hidden"> items</span></span></a></li>
+          <li><a href="#ai">AI industry &amp; research <span class="edition-toc__count">2<span class="visually-hidden"> items</span></span></a></li>
+          <li><a href="#agentic-ai">Agentic AI papers <span class="edition-toc__count">8<span class="visually-hidden"> items</span></span></a></li>
+          <li><a href="#spanish-startups">Spanish startups <span class="lang-badge" aria-hidden="true">ES</span><span class="visually-hidden"> (in Spanish)</span> <span class="edition-toc__count">1<span class="visually-hidden"> item</span></span></a></li>
+          <li><a href="#podcasts">Podcasts <span class="edition-toc__count">0<span class="visually-hidden"> items</span></span></a></li>
+        </ul>
+      </nav>
+    </header>
+    <div class="briefing__subjects">
+      <section class="subject" id="observability" aria-labelledby="observability-title">
+        <h2 class="subject__title" id="observability-title">Observability</h2>
+        <p class="subject__meta">7 items</p>
+        <ul class="subject__items" role="list">
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://github.com/open-telemetry/opentelemetry-collector-contrib/pull/52684">OpenTelemetry Collector can drop managedFields from Kubernetes events</a></h3>
+            <p class="subject__source">opentelemetry-collector-contrib PR #52684, merged 7 Dec 2026</p>
+            <p class="subject__summary">An opt-in k8sobjects receiver setting strips managedFields before objects enter the informer cache. The PR reports about 44% lower cache memory and 33% smaller OTLP payloads on a local kind cluster.</p>
+          </li>
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://github.com/grafana/pyroscope/pull/6182">Grafana Pyroscope cuts allocations and object-store reads in profile queries</a></h3>
+            <p class="subject__source">pyroscope PR #6182, merged 7 Dec 2026</p>
+            <p class="subject__summary">The query iterator returns Parquet page buffers to the pool promptly and skips unnecessary seeks. In a local test with one 700 MiB block and simulated object-store latency, the change cut allocated bytes by more than 98% and object-store requests by 38–46% across two benchmarks.</p>
+          </li>
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://github.com/grafana/mimir/pull/17170">Grafana Mimir tests worker preferences to reduce scheduler starvation</a></h3>
+            <p class="subject__source">mimir PR #17170, merged 7 Dec 2026</p>
+            <p class="subject__summary">The experimental scheduler assigns each querier worker a preferred component queue. Workers can take other work when that queue is empty, while stable preferences help keep slow ingester or store-gateway requests from dominating the scheduler.</p>
+          </li>
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://github.com/grafana/pyroscope/pull/6160">Grafana Pyroscope normalizes Datadog span IDs in profiles</a></h3>
+            <p class="subject__source">pyroscope PR #6160, merged 7 Dec 2026</p>
+            <p class="subject__summary">Pyroscope converts Datadog’s decimal span IDs into canonical hexadecimal span_id labels on individual profile samples. Keeping those IDs at sample level preserves trace correlation without promoting them to high-cardinality series labels.</p>
+          </li>
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://github.com/prometheus/prometheus/pull/20725">Prometheus fixes rounding of fractional durations in its HTTP API</a></h3>
+            <p class="subject__source">prometheus PR #20725, merged 6 Dec 2026</p>
+            <p class="subject__summary">The API rounds numeric durations to the nearest nanosecond to correct floating-point truncation. Some range-query steps entered in decimal seconds had been evaluated one millisecond shorter than requested.</p>
+          </li>
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://github.com/grafana/mimir/pull/17620">Grafana Mimir adds optional process-memory snapshots to query statistics</a></h3>
+            <p class="subject__source">mimir PR #17620, merged 7 Dec 2026</p>
+            <p class="subject__summary">The query frontend can record Go runtime memory and in-flight request counts at the start and end of request handling. The snapshots cover the whole process and include concurrent work.</p>
+          </li>
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://github.com/open-telemetry/opentelemetry-ebpf-profiler/pull/2192">OpenTelemetry eBPF Profiler reduces work in trace processing</a></h3>
+            <p class="subject__source">opentelemetry-ebpf-profiler PR #2192, merged 7 Dec 2026</p>
+            <p class="subject__summary">The profiler now resets only the metadata it needs on pooled trace events to reduce processor cache misses. A separate change merged the same day optimizes process synchronization.</p>
+          </li>
+        </ul>
+      </section>
+      <section class="subject" id="ai" aria-labelledby="ai-title">
+        <h2 class="subject__title" id="ai-title">AI industry &amp; research</h2>
+        <p class="subject__meta">2 items</p>
+        <ul class="subject__items" role="list">
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://tech.eu/2026/12/07/uk-backs-quantum-computing-with-140-million-in-push-to-reindustrialise-britain/">UK commits £146.8 million to buy AI hardware from three domestic startups</a></h3>
+            <p class="subject__source">Tech.eu, 7 Dec 2026</p>
+            <p class="subject__summary">The government will act as an early customer for Fractile, OLIX and Lumai under an advance market commitment. The contracts support deployment of alternatives to conventional GPU-based AI computing.</p>
+          </li>
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/">Anything will shut down its AI app builder and hosting</a></h3>
+            <p class="subject__source">TechCrunch, 6 Dec 2026</p>
+            <p class="subject__summary">Anything told users its editor will close on 11 December and hosting will end on 4 January 2027. Projects can be exported or migrated until 4 March, when the company says it will delete remaining project data.</p>
+          </li>
+        </ul>
+      </section>
+      <section class="subject" id="agentic-ai" aria-labelledby="agentic-ai-title">
+        <h2 class="subject__title" id="agentic-ai-title">Agentic AI papers</h2>
+        <p class="subject__meta">8 items</p>
+        <ul class="subject__items" role="list">
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://arxiv.org/abs/2612.06911">What Are We Actually Measuring? A Harness Sensitivity Audit (HSA) for Agent Benchmarks</a></h3><small class="zotero-label">Added to Zotero</small>
+            <p class="subject__source">arXiv, announced 7 Dec 2026</p>
+            <p class="subject__summary">The authors change one harness setting at a time and score tool selection, grounding, verification and recovery alongside task success. Across 11 models on the main benchmark, look-alike tools and silent empty results moved scores, with effects varying by model and task.</p>
+          </li>
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://arxiv.org/abs/2612.07307">ReviewBench-M: Evaluating Repository-Level Maintainability Agents from Real Code Reviews</a></h3><small class="zotero-label">Added to Zotero</small>
+            <p class="subject__source">arXiv, announced 7 Dec 2026</p>
+            <p class="subject__summary">The benchmark uses 100 real review tasks across 91 repositories. Existing tests passed on 90.1% of runs, but 51.9% of those patches failed unanimous review by three LLM judges.</p>
+          </li>
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://arxiv.org/abs/2612.06827">Beyond Source Records: Benchmarking Memory Control in LLM Agents</a></h3>
+            <p class="subject__source">arXiv, announced 7 Dec 2026</p>
+            <p class="subject__summary">A 600-scenario benchmark examines whether agents honor deletion, invalidation, supersession and isolation after information has spread to summaries and task outputs. The best trade-off between compliance and task completion differed between the two main models.</p>
+          </li>
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://arxiv.org/abs/2612.07780">When AI Agents Fall Short: Evaluating Computer-Use Agents for Nonvisual Interaction</a></h3>
+            <p class="subject__source">arXiv, announced 7 Dec 2026</p>
+            <p class="subject__summary">A three-week diary study with eight blind screen-reader users produced 1,258 commands across 12 desktop applications. The best of five computer-use agents completed 52.5% of commands, with failures in interface grounding, constraint tracking and task termination.</p>
+          </li>
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://arxiv.org/abs/2612.06323">Why Personalized LLM Agents Fail at Implicit Preference Updates</a></h3>
+            <p class="subject__source">arXiv, announced 7 Dec 2026</p>
+            <p class="subject__summary">Nine models honored explicit preference changes but recognized only 2.2–13.3% of changes implied by life events in a 27,720-item diagnostic. Reframing tasks as an ordinary conversation improved recognition but also led to some improper overrides of explicit preferences.</p>
+          </li>
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://arxiv.org/abs/2612.07445">Repo2Reproduce: An Agentic System Guided by Skills and Tools for Reproducing ML Research on AMD ROCm</a></h3>
+            <p class="subject__source">arXiv, announced 7 Dec 2026</p>
+            <p class="subject__summary">The AMD team gives a coding agent specialized support for recovering experiment settings, running tests and porting CUDA-specific code to ROCm. Across 25 reproduction tasks, it matched the reported results in 84% of cases versus 52% for a general-purpose coding agent.</p>
+          </li>
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://arxiv.org/abs/2612.06559">Nacra: Toward Large-Scale, Open-Source Infrastructure for Agent Evaluation and RL Environments</a></h3>
+            <p class="subject__source">arXiv, announced 7 Dec 2026</p>
+            <p class="subject__summary">Nacra separates test execution and reinforcement-learning rollouts from model serving and training. Its evaluation reports 344 trials per minute on one control-plane process and 5.6-fold lower rollout storage in the reported stress tests.</p>
+          </li>
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://arxiv.org/abs/2612.06375">Nomi-Mem: Hippocampus-Neocortex-Inspired Sparse-Dense Memory Self-Organization for LLM Agents</a></h3>
+            <p class="subject__source">arXiv, announced 7 Dec 2026</p>
+            <p class="subject__summary">Nomi-Mem combines sparse topic associations with dense retrieval over candidate passages. The authors report the best recall at five on three benchmarks and the best average question-answering performance with GPT-4.1-mini among their comparisons.</p>
+          </li>
+        </ul>
+      </section>
+      <section class="subject" id="spanish-startups" aria-labelledby="spanish-startups-title">
+        <h2 class="subject__title" id="spanish-startups-title">Spanish startups</h2>
+        <p class="subject__meta">1 item · In Spanish</p>
+        <ul class="subject__items" role="list" lang="es">
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://elreferente.es/actualidad/noviembre-suma-365me-de-inversion-al-ecosistema-a-un-2026-marcado-por-las-grandes-operaciones/">Las startups españolas captaron 365 millones de euros en noviembre</a></h3>
+            <p class="subject__source">El Referente, 7 dic 2026</p>
+            <p class="subject__summary">El Referente contabilizó 20 operaciones y 365,07 millones de euros en noviembre, frente a los 161,57 millones del mismo mes de 2025. Stark Future, REVEL y Titan OS concentraron 312 millones, el 85,5% del total.</p>
+          </li>
+        </ul>
+      </section>
+      <section class="subject" id="podcasts" aria-labelledby="podcasts-title">
+        <h2 class="subject__title" id="podcasts-title">Podcasts</h2>
+        <p class="subject__meta">0 items</p>
+        <p class="subject__empty">No qualifying episode could be verified in this window.</p>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <h2 class="visually-hidden">Contact</h2>
+      <ul role="list">
+        <li><a href="../../">Home</a></li>
+        <li><a href="mailto:juacker@komlog.org">juacker@komlog.org</a></li>
+        <li><a href="https://github.com/juacker">GitHub</a></li>
+        <li><a href="https://linkedin.com/in/juacker">LinkedIn</a></li>
+      </ul>
+    </div>
+  </footer>
+</body>
+</html>

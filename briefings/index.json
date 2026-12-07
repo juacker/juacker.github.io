@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T12:07:46Z",
+  "generated_at": "2026-12-07T11:13:31Z",
   "subjects": [
     {
       "slug": "observability",
@@ -28,6 +28,135 @@
     }
   ],
   "editions": [
+    {
+      "date": "2026-12-07",
+      "published_at": "2026-12-07T11:00:00Z",
+      "window": {
+        "start": "2026-12-06T11:50:56Z",
+        "end": "2026-12-07T11:00:00Z",
+        "duration": "23:09:04"
+      },
+      "path": "briefings/2026-12-07/index.html",
+      "total_items": 18,
+      "subjects": [
+        {
+          "slug": "observability",
+          "title": "Observability",
+          "lang": "en",
+          "count": 7,
+          "path": "briefings/2026-12-07/observability.html",
+          "headlines": [
+            {
+              "title": "OpenTelemetry Collector can drop managedFields from Kubernetes events",
+              "url": "https://github.com/open-telemetry/opentelemetry-collector-contrib/pull/52684"
+            },
+            {
+              "title": "Grafana Pyroscope cuts allocations and object-store reads in profile queries",
+              "url": "https://github.com/grafana/pyroscope/pull/6182"
+            },
+            {
+              "title": "Grafana Mimir tests worker preferences to reduce scheduler starvation",
+              "url": "https://github.com/grafana/mimir/pull/17170"
+            },
+            {
+              "title": "Grafana Pyroscope normalizes Datadog span IDs in profiles",
+              "url": "https://github.com/grafana/pyroscope/pull/6160"
+            },
+            {
+              "title": "Prometheus fixes rounding of fractional durations in its HTTP API",
+              "url": "https://github.com/prometheus/prometheus/pull/20725"
+            },
+            {
+              "title": "Grafana Mimir adds optional process-memory snapshots to query statistics",
+              "url": "https://github.com/grafana/mimir/pull/17620"
+            },
+            {
+              "title": "OpenTelemetry eBPF Profiler reduces work in trace processing",
+              "url": "https://github.com/open-telemetry/opentelemetry-ebpf-profiler/pull/2192"
+            }
+          ]
+        },
+        {
+          "slug": "ai",
+          "title": "AI industry & research",
+          "lang": "en",
+          "count": 2,
+          "path": "briefings/2026-12-07/ai.html",
+          "headlines": [
+            {
+              "title": "UK commits £146.8 million to buy AI hardware from three domestic startups",
+              "url": "https://tech.eu/2026/12/07/uk-backs-quantum-computing-with-140-million-in-push-to-reindustrialise-britain/"
+            },
+            {
+              "title": "Anything will shut down its AI app builder and hosting",
+              "url": "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/"
+            }
+          ]
+        },
+        {
+          "slug": "agentic-ai",
+          "title": "Agentic AI papers",
+          "lang": "en",
+          "count": 8,
+          "path": "briefings/2026-12-07/agentic-ai.html",
+          "headlines": [
+            {
+              "title": "What Are We Actually Measuring? A Harness Sensitivity Audit (HSA) for Agent Benchmarks",
+              "url": "https://arxiv.org/abs/2612.06911"
+            },
+            {
+              "title": "ReviewBench-M: Evaluating Repository-Level Maintainability Agents from Real Code Reviews",
+              "url": "https://arxiv.org/abs/2612.07307"
+            },
+            {
+              "title": "Beyond Source Records: Benchmarking Memory Control in LLM Agents",
+              "url": "https://arxiv.org/abs/2612.06827"
+            },
+            {
+              "title": "When AI Agents Fall Short: Evaluating Computer-Use Agents for Nonvisual Interaction",
+              "url": "https://arxiv.org/abs/2612.07780"
+            },
+            {
+              "title": "Why Personalized LLM Agents Fail at Implicit Preference Updates",
+              "url": "https://arxiv.org/abs/2612.06323"
+            },
+            {
+              "title": "Repo2Reproduce: An Agentic System Guided by Skills and Tools for Reproducing ML Research on AMD ROCm",
+              "url": "https://arxiv.org/abs/2612.07445"
+            },
+            {
+              "title": "Nacra: Toward Large-Scale, Open-Source Infrastructure for Agent Evaluation and RL Environments",
+              "url": "https://arxiv.org/abs/2612.06559"
+            },
+            {
+              "title": "Nomi-Mem: Hippocampus-Neocortex-Inspired Sparse-Dense Memory Self-Organization for LLM Agents",
+              "url": "https://arxiv.org/abs/2612.06375"
+            }
+          ]
+        },
+        {
+          "slug": "spanish-startups",
+          "title": "Spanish startups",
+          "lang": "es",
+          "count": 1,
+          "path": "briefings/2026-12-07/spanish-startups.html",
+          "headlines": [
+            {
+              "title": "Las startups españolas captaron 365 millones de euros en noviembre",
+              "url": "https://elreferente.es/actualidad/noviembre-suma-365me-de-inversion-al-ecosistema-a-un-2026-marcado-por-las-grandes-operaciones/"
+            }
+          ]
+        },
+        {
+          "slug": "podcasts",
+          "title": "Podcasts",
+          "lang": "en",
+          "count": 0,
+          "path": "briefings/2026-12-07/podcasts.html",
+          "headlines": []
+        }
+      ]
+    },
     {
       "date": "2026-12-06",
       "published_at": "2026-12-06T11:50:56Z",
