@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T11:13:31Z",
+  "generated_at": "2026-12-08T11:32:35Z",
   "subjects": [
     {
       "slug": "observability",
@@ -28,6 +28,163 @@
     }
   ],
   "editions": [
+    {
+      "date": "2026-12-08",
+      "published_at": "2026-12-08T11:16:14Z",
+      "window": {
+        "start": "2026-12-07T11:00:00Z",
+        "end": "2026-12-08T11:16:14Z",
+        "duration": "24:16:14"
+      },
+      "path": "briefings/2026-12-08/index.html",
+      "total_items": 25,
+      "subjects": [
+        {
+          "slug": "observability",
+          "title": "Observability",
+          "lang": "en",
+          "count": 8,
+          "path": "briefings/2026-12-08/observability.html",
+          "headlines": [
+            {
+              "title": "Vector adds OTLP/gRPC export for logs and metrics",
+              "url": "https://github.com/vectordotdev/vector/pull/24972"
+            },
+            {
+              "title": "OpenTelemetry Collector changes the default Kubernetes cluster collection interval to 60 seconds",
+              "url": "https://github.com/open-telemetry/opentelemetry-collector-contrib/pull/52846"
+            },
+            {
+              "title": "OpenTelemetry Collector Contrib adds a core NATS receiver",
+              "url": "https://github.com/open-telemetry/opentelemetry-collector-contrib/pull/52525"
+            },
+            {
+              "title": "Loki removes a bucket listing that could crash-loop logline compactors",
+              "url": "https://github.com/grafana/loki/pull/26981"
+            },
+            {
+              "title": "Tempo closes abandoned trace iterators when block flushes fail",
+              "url": "https://github.com/grafana/tempo/pull/8584"
+            },
+            {
+              "title": "Vector removes legacy source acknowledgements and Boolean shorthand",
+              "url": "https://github.com/vectordotdev/vector/pull/27448"
+            },
+            {
+              "title": "SigNoz adds alerts backed by audit-log queries",
+              "url": "https://github.com/SigNoz/signoz/pull/13859"
+            },
+            {
+              "title": "OpenObserve merges guided VMware vSphere telemetry setup",
+              "url": "https://github.com/openobserve/openobserve/pull/17723"
+            }
+          ]
+        },
+        {
+          "slug": "ai",
+          "title": "AI industry & research",
+          "lang": "en",
+          "count": 7,
+          "path": "briefings/2026-12-08/ai.html",
+          "headlines": [
+            {
+              "title": "OpenAI, Microsoft, Nvidia and Notion form an agent interoperability working group",
+              "url": "https://siliconangle.com/2026/12/07/nvidia-microsoft-openai-and-notion-form-ai-data-interoperability-consortium/"
+            },
+            {
+              "title": "Cohere releases Transcribe 2 and a 450 million parameter Nano model",
+              "url": "https://techcrunch.com/2026/12/07/cohere-updates-its-open-source-transcription-model-launches-a-nano-version/"
+            },
+            {
+              "title": "AMD acquires robotics simulation developer Robotec.ai",
+              "url": "https://siliconangle.com/2026/12/07/amd-buys-robot-testing-startup-robotec-ai-to-push-further-into-physical-ai/"
+            },
+            {
+              "title": "DatologyAI raises $100 million at a $1 billion valuation",
+              "url": "https://siliconangle.com/2026/12/07/datologyai-raises-100m-at-1b-valuation-to-help-enterprises-train-their-own-ai-models/"
+            },
+            {
+              "title": "Warsaw-based AI startup Viktor raises $100 million",
+              "url": "https://sifted.eu/articles/viktor-ai-startup-funding-round/"
+            },
+            {
+              "title": "Inco AI raises $45 million for managed inference optimization",
+              "url": "https://techcrunch.com/2026/12/08/inco-ai-wants-to-speed-up-ai-inference-using-you-guessed-it-ai-agents/"
+            },
+            {
+              "title": "White Circle raises $60 million for AI supervision software",
+              "url": "https://tech.eu/2026/12/08/white-circle-raises-60m-at-a-500m-valuation-to-build-a-control-layer-for-ai/"
+            }
+          ]
+        },
+        {
+          "slug": "agentic-ai",
+          "title": "Agentic AI papers",
+          "lang": "en",
+          "count": 8,
+          "path": "briefings/2026-12-08/agentic-ai.html",
+          "headlines": [
+            {
+              "title": "How Do Developers Refactor Agents? Types, Technical Debt, and Effects in LangGraph Systems",
+              "url": "https://arxiv.org/abs/2612.08565"
+            },
+            {
+              "title": "Specialize by Subtraction: Deployment-Specific Configuration of Coding Agents",
+              "url": "https://arxiv.org/abs/2612.08852"
+            },
+            {
+              "title": "CATS: Evaluating Agentic LLMs Without Rollouts via Capability-Aware Trajectory Scoring",
+              "url": "https://arxiv.org/abs/2612.11019"
+            },
+            {
+              "title": "Retry, Repeat or Quit: What Small Local Agents Do After a Tool Call Fails",
+              "url": "https://arxiv.org/abs/2612.08648"
+            },
+            {
+              "title": "When Knowledge Goes Stale: Evaluating and Repairing Externalized Knowledge in GUI Agents under Environment Drift",
+              "url": "https://arxiv.org/abs/2612.11614"
+            },
+            {
+              "title": "Lab-Games: Evaluating Experimental Discovery in Coding Agents with Exact Mechanism Ground Truth",
+              "url": "https://arxiv.org/abs/2612.09581"
+            },
+            {
+              "title": "OntologyBench: Benchmarking How Agents Construct, Utilize, and Refine Ontologies for Enterprise Data",
+              "url": "https://arxiv.org/abs/2612.10226"
+            },
+            {
+              "title": "Beyond Error Detection: Uncertainty Reveals Repairability at Tool-Selection Boundaries",
+              "url": "https://arxiv.org/abs/2612.11599"
+            }
+          ]
+        },
+        {
+          "slug": "spanish-startups",
+          "title": "Spanish startups",
+          "lang": "es",
+          "count": 0,
+          "path": "briefings/2026-12-08/spanish-startups.html",
+          "headlines": []
+        },
+        {
+          "slug": "podcasts",
+          "title": "Podcasts",
+          "lang": "en",
+          "count": 2,
+          "path": "briefings/2026-12-08/podcasts.html",
+          "headlines": [
+            {
+              "title": "Iroh and Rethinking the Networking Stack",
+              "url": "https://softwareengineeringdaily.com/podcasts/iroh-and-rethinking-the-networking-stack/"
+            },
+            {
+              "title": "Robotics for Personal Cell Therapy with batch size = 1 — Fred Parietti, Multiply Labs",
+              "url": "https://lspace.beehiiv.com/podcast/s/latent_space_the_ai_engineer_podcast/robotics_for_personal_cell_therapy_with_batch_size_1_fred_parietti_multiply_labs"
+            }
+          ]
+        }
+      ]
+    },
     {
       "date": "2026-12-07",
       "published_at": "2026-12-07T11:00:00Z",

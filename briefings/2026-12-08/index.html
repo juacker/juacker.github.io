@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <title>Daily briefing · Tuesday 8 December 2026 · Juan Cañete</title>
+  <meta name="description" content="Daily briefing of Tuesday 8 December 2026: 25 items across 5 subjects.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://juacker.github.io/briefings/2026-12-08/">
+  <meta property="og:site_name" content="Juan Cañete">
+  <meta property="og:title" content="Daily briefing · Tuesday 8 December 2026">
+  <meta property="og:description" content="Daily briefing of Tuesday 8 December 2026: 25 items across 5 subjects.">
+  <meta property="og:image" content="https://juacker.github.io/assets/social-card.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Daily briefing · Tuesday 8 December 2026">
+  <meta name="twitter:description" content="Daily briefing of Tuesday 8 December 2026: 25 items across 5 subjects.">
+  <meta name="twitter:image" content="https://juacker.github.io/assets/social-card.png">
+  <link rel="icon" type="image/svg+xml" href="../../favicon.svg">
+  <link rel="stylesheet" href="../../assets/site.css?v=5">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="wrap site-header__inner">
+      <a class="site-header__brand" href="../../">Juan Cañete</a>
+      <nav class="site-nav" aria-label="Main">
+        <ul role="list">
+          <li><a href="../../briefings/">Briefings</a></li>
+          <li><a href="../../cv.html">CV</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" class="briefing briefing--edition">
+    <header class="briefing__head">
+      <p class="briefing__eyebrow"><a href="../">All briefings</a> / Daily briefing</p>
+      <h1 class="briefing__title">Tuesday 8 December 2026</h1>
+      <p class="briefing__meta">25 items · 5 subjects · Coverage window 7 Dec 2026 11:00:00 UTC to 8 Dec 2026 11:16:14 UTC (24:16:14)</p>
+      <nav class="edition-toc" aria-label="Subjects in this edition">
+        <ul role="list">
+          <li><a href="#observability">Observability <span class="edition-toc__count">8<span class="visually-hidden"> items</span></span></a></li>
+          <li><a href="#ai">AI industry &amp; research <span class="edition-toc__count">7<span class="visually-hidden"> items</span></span></a></li>
+          <li><a href="#agentic-ai">Agentic AI papers <span class="edition-toc__count">8<span class="visually-hidden"> items</span></span></a></li>
+          <li><a href="#spanish-startups">Spanish startups <span class="lang-badge" aria-hidden="true">ES</span><span class="visually-hidden"> (in Spanish)</span> <span class="edition-toc__count">0<span class="visually-hidden"> items</span></span></a></li>
+          <li><a href="#podcasts">Podcasts <span class="edition-toc__count">2<span class="visually-hidden"> items</span></span></a></li>
+        </ul>
+      </nav>
+    </header>
+    <div class="briefing__subjects">
+      <section class="subject" id="observability" aria-labelledby="observability-title">
+        <h2 class="subject__title" id="observability-title">Observability</h2>
+        <p class="subject__meta">8 items</p>
+        <ul class="subject__items" role="list">
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://github.com/vectordotdev/vector/pull/24972">Vector adds OTLP/gRPC export for logs and metrics</a></h3>
+            <p class="subject__source">vector PR #24972, merged 7 Dec 2026</p>
+            <p class="subject__summary">The OpenTelemetry sink now supports gRPC with TLS, compression, batching and retries. Traces still use OTLP/HTTP, and existing nested HTTP configurations load with a deprecation warning.</p>
+          </li>
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://github.com/open-telemetry/opentelemetry-collector-contrib/pull/52846">OpenTelemetry Collector changes the default Kubernetes cluster collection interval to 60 seconds</a></h3>
+            <p class="subject__source">opentelemetry-collector-contrib PR #52846, merged 7 Dec 2026</p>
+            <p class="subject__summary">The k8s_cluster receiver’s default interval rises from 10 to 60 seconds. Configurations that rely on the previous collection frequency can set the interval explicitly.</p>
+          </li>
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://github.com/open-telemetry/opentelemetry-collector-contrib/pull/52525">OpenTelemetry Collector Contrib adds a core NATS receiver</a></h3>
+            <p class="subject__source">opentelemetry-collector-contrib PR #52525, merged 7 Dec 2026</p>
+            <p class="subject__summary">The receiver subscribes to the NATS subject for each enabled telemetry signal. It can use an optional queue group and is designed to work with the existing NATS exporter.</p>
+          </li>
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://github.com/grafana/loki/pull/26981">Loki removes a bucket listing that could crash-loop logline compactors</a></h3>
+            <p class="subject__source">loki PR #26981, merged 7 Dec 2026</p>
+            <p class="subject__summary">Each replica used to list its object-store bucket during initialization, which could trigger rate limits during concurrent restarts. The index store no longer lists the bucket at initialization, and the index builder keeps a separate startup check.</p>
+          </li>
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://github.com/grafana/tempo/pull/8584">Tempo closes abandoned trace iterators when block flushes fail</a></h3>
+            <p class="subject__source">tempo PR #8584, merged 7 Dec 2026</p>
+            <p class="subject__summary">The block builder now closes its live-traces iterator on every return path from a flush. The project linked sustained HTTP 429 responses to rising memory use when failed flushes left iterators open.</p>
+          </li>
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://github.com/vectordotdev/vector/pull/27448">Vector removes legacy source acknowledgements and Boolean shorthand</a></h3>
+            <p class="subject__source">vector PR #27448, merged 7 Dec 2026</p>
+            <p class="subject__summary">The change planned for Vector 0.64 requires end-to-end acknowledgements to be configured on sinks or globally. Several other options now require configuration objects with an enabled field.</p>
+          </li>
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://github.com/SigNoz/signoz/pull/13859">SigNoz adds alerts backed by audit-log queries</a></h3>
+            <p class="subject__source">signoz PR #13859, merged 8 Dec 2026</p>
+            <p class="subject__summary">The audit-log explorer can open an alert form prefilled with the current query. Users can also switch the alert form between regular and audit logs, with field suggestions drawn from the selected source.</p>
+          </li>
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://github.com/openobserve/openobserve/pull/17723">OpenObserve merges guided VMware vSphere telemetry setup</a></h3>
+            <p class="subject__source">openobserve PR #17723, merged 8 Dec 2026</p>
+            <p class="subject__summary">The setup card provides Linux, Docker and Kubernetes instructions for vCenter collection and includes a separate ESXi syslog step. It also checks for incoming data after setup.</p>
+          </li>
+        </ul>
+      </section>
+      <section class="subject" id="ai" aria-labelledby="ai-title">
+        <h2 class="subject__title" id="ai-title">AI industry &amp; research</h2>
+        <p class="subject__meta">7 items</p>
+        <ul class="subject__items" role="list">
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://siliconangle.com/2026/12/07/nvidia-microsoft-openai-and-notion-form-ai-data-interoperability-consortium/">OpenAI, Microsoft, Nvidia and Notion form an agent interoperability working group</a></h3>
+            <p class="subject__source">SiliconANGLE, 8 Dec 2026 UTC</p>
+            <p class="subject__summary">The Interoperable Context working group plans common formats for carrying instructions, files, skills and plugins between AI products. The announcement establishes the working group and states its aims.</p>
+          </li>
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://techcrunch.com/2026/12/07/cohere-updates-its-open-source-transcription-model-launches-a-nano-version/">Cohere releases Transcribe 2 and a 450 million parameter Nano model</a></h3>
+            <p class="subject__source">TechCrunch, 7 Dec 2026</p>
+            <p class="subject__summary">The 2 billion parameter Transcribe 2 model adds word-level timestamps and automatic language detection. Cohere also released a 450 million parameter open-weight Nano variant designed to run on consumer devices.</p>
+          </li>
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://siliconangle.com/2026/12/07/amd-buys-robot-testing-startup-robotec-ai-to-push-further-into-physical-ai/">AMD acquires robotics simulation developer Robotec.ai</a></h3>
+            <p class="subject__source">SiliconANGLE, 8 Dec 2026 UTC</p>
+            <p class="subject__summary">Robotec.ai makes software that tests robots in simulated environments and can connect physical controllers to the simulation. AMD said it plans to use the tools to help developers compare how robotics workloads run on different processors.</p>
+          </li>
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://siliconangle.com/2026/12/07/datologyai-raises-100m-at-1b-valuation-to-help-enterprises-train-their-own-ai-models/">DatologyAI raises $100 million at a $1 billion valuation</a></h3>
+            <p class="subject__source">SiliconANGLE, 7 Dec 2026</p>
+            <p class="subject__summary">Bain Capital Ventures and NEA co-led the Series B. DatologyAI develops data-curation software that runs in enterprise environments and prepares datasets for training customer-owned models.</p>
+          </li>
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://sifted.eu/articles/viktor-ai-startup-funding-round/">Warsaw-based AI startup Viktor raises $100 million</a></h3>
+            <p class="subject__source">Sifted, 7 Dec 2026</p>
+            <p class="subject__summary">DST Global led the Series B at a $2 billion valuation. Viktor develops an agent that can carry out work across enterprise applications.</p>
+          </li>
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://techcrunch.com/2026/12/08/inco-ai-wants-to-speed-up-ai-inference-using-you-guessed-it-ai-agents/">Inco AI raises $45 million for managed inference optimization</a></h3>
+            <p class="subject__source">TechCrunch, 8 Dec 2026</p>
+            <p class="subject__summary">B Capital, E14 and Tectonic led the seed round. Inco runs customers’ AI workloads on its own infrastructure and tunes inference for each workload.</p>
+          </li>
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://tech.eu/2026/12/08/white-circle-raises-60m-at-a-500m-valuation-to-build-a-control-layer-for-ai/">White Circle raises $60 million for AI supervision software</a></h3>
+            <p class="subject__source">Tech.eu, 8 Dec 2026</p>
+            <p class="subject__summary">The round values White Circle at $500 million. It plans to buy dedicated computing capacity and expand its research and engineering teams for software that evaluates model behavior and enforces organizational policies.</p>
+          </li>
+        </ul>
+      </section>
+      <section class="subject" id="agentic-ai" aria-labelledby="agentic-ai-title">
+        <h2 class="subject__title" id="agentic-ai-title">Agentic AI papers</h2>
+        <p class="subject__meta">8 items</p>
+        <ul class="subject__items" role="list">
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://arxiv.org/abs/2612.08565">How Do Developers Refactor Agents? Types, Technical Debt, and Effects in LangGraph Systems</a></h3><small class="zotero-label">Added to Zotero</small>
+            <p class="subject__source">arXiv, announced 8 Dec 2026</p>
+            <p class="subject__summary">The authors validated 237 refactoring changes and identified 18 types specific to agent orchestration. Controlled tests on subsets of LangGraph projects found lower median latency and cost, with results sensitive to the workload and model.</p>
+          </li>
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://arxiv.org/abs/2612.08852">Specialize by Subtraction: Deployment-Specific Configuration of Coding Agents</a></h3><small class="zotero-label">Added to Zotero</small>
+            <p class="subject__source">arXiv, announced 8 Dec 2026</p>
+            <p class="subject__summary">The authors trim coding-agent tools for a deployment while preserving the definitions of retained tools. Recorded charges fell by about 23–24% in two evaluations with similar completion rates, while a third result had a wide cost interval.</p>
+          </li>
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://arxiv.org/abs/2612.11019">CATS: Evaluating Agentic LLMs Without Rollouts via Capability-Aware Trajectory Scoring</a></h3>
+            <p class="subject__source">arXiv, announced 8 Dec 2026</p>
+            <p class="subject__summary">CATS estimates agent capabilities from how models rank the next tokens in verified reference trajectories. It recovered the rollout ranking of seven instruction-tuned models in the reported tests while using over 30 times less evaluation compute.</p>
+          </li>
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://arxiv.org/abs/2612.08648">Retry, Repeat or Quit: What Small Local Agents Do After a Tool Call Fails</a></h3>
+            <p class="subject__source">arXiv, announced 8 Dec 2026</p>
+            <p class="subject__summary">The study injects four types of tool failure into tasks for 15 small open-weight models. Inappropriate repetition varied widely, and replacing specific error text with a generic message lowered success by 9.6 percentage points.</p>
+          </li>
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://arxiv.org/abs/2612.11614">When Knowledge Goes Stale: Evaluating and Repairing Externalized Knowledge in GUI Agents under Environment Drift</a></h3>
+            <p class="subject__source">arXiv, announced 8 Dec 2026</p>
+            <p class="subject__summary">WebArena-Drift changes interfaces and workflows while keeping tasks feasible. About a quarter of stored memories were judged stale, and selectively revisiting their source tasks improved post-change task success over unrepaired memory.</p>
+          </li>
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://arxiv.org/abs/2612.09581">Lab-Games: Evaluating Experimental Discovery in Coding Agents with Exact Mechanism Ground Truth</a></h3>
+            <p class="subject__source">arXiv, announced 8 Dec 2026</p>
+            <p class="subject__summary">Lab-Games gives coding agents six CPU-only environments with hidden rules and a fixed experiment budget. The evaluator scores both task performance and how well an agent’s predictor recovers the underlying mechanism.</p>
+          </li>
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://arxiv.org/abs/2612.10226">OntologyBench: Benchmarking How Agents Construct, Utilize, and Refine Ontologies for Enterprise Data</a></h3>
+            <p class="subject__source">arXiv, announced 8 Dec 2026</p>
+            <p class="subject__summary">The benchmark tests whether agents can build, use and repair semantic descriptions of 109 enterprise data units. Human-verified descriptions improved analytical task scores by 8.2–13.2 points, while automatically generated descriptions showed no significant gain.</p>
+          </li>
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://arxiv.org/abs/2612.11599">Beyond Error Detection: Uncertainty Reveals Repairability at Tool-Selection Boundaries</a></h3>
+            <p class="subject__source">arXiv, announced 8 Dec 2026</p>
+            <p class="subject__summary">The study separates cases where a stronger model repairs a tool-selection error from cases where it overturns a correct choice. Across three benchmarks, the authors examine how uncertainty estimates relate to both outcomes.</p>
+          </li>
+        </ul>
+      </section>
+      <section class="subject" id="spanish-startups" aria-labelledby="spanish-startups-title">
+        <h2 class="subject__title" id="spanish-startups-title">Spanish startups</h2>
+        <p class="subject__meta">0 items · In Spanish</p>
+        <p class="subject__empty" lang="es">No se verificó ninguna noticia que cumpliera los criterios en esta ventana.</p>
+      </section>
+      <section class="subject" id="podcasts" aria-labelledby="podcasts-title">
+        <h2 class="subject__title" id="podcasts-title">Podcasts</h2>
+        <p class="subject__meta">2 items</p>
+        <ul class="subject__items" role="list">
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://softwareengineeringdaily.com/podcasts/iroh-and-rethinking-the-networking-stack/">Iroh and Rethinking the Networking Stack</a></h3>
+            <p class="subject__source">Software Engineering Daily, 8 Dec 2026</p>
+            <p class="subject__summary">Kevin Ball talks with Number Zero co-founder Brendan O’Brien about Iroh, a Rust networking library built on QUIC. The discussion covers public keys as peer addresses and what the library handles for applications connecting those peers.</p>
+          </li>
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://lspace.beehiiv.com/podcast/s/latent_space_the_ai_engineer_podcast/robotics_for_personal_cell_therapy_with_batch_size_1_fred_parietti_multiply_labs">Robotics for Personal Cell Therapy with batch size = 1 — Fred Parietti, Multiply Labs</a></h3>
+            <p class="subject__source">Latent Space, 7 Dec 2026</p>
+            <p class="subject__summary">Multiply Labs co-founder Fred Parietti discusses the economics of manufacturing a cell therapy for one patient at a time. The episode examines how robotics changes the labor and scheduling of small-batch production.</p>
+          </li>
+        </ul>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <h2 class="visually-hidden">Contact</h2>
+      <ul role="list">
+        <li><a href="../../">Home</a></li>
+        <li><a href="mailto:juacker@komlog.org">juacker@komlog.org</a></li>
+        <li><a href="https://github.com/juacker">GitHub</a></li>
+        <li><a href="https://linkedin.com/in/juacker">LinkedIn</a></li>
+      </ul>
+    </div>
+  </footer>
+</body>
+</html>
