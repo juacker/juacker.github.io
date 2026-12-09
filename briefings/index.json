@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T11:32:35Z",
+  "generated_at": "2026-12-09T11:18:32Z",
   "subjects": [
     {
       "slug": "observability",
@@ -28,6 +28,164 @@
     }
   ],
   "editions": [
+    {
+      "date": "2026-12-09",
+      "published_at": "2026-12-09T11:00:00Z",
+      "window": {
+        "start": "2026-12-08T11:16:14Z",
+        "end": "2026-12-09T11:00:00Z",
+        "duration": "23:43:46"
+      },
+      "path": "briefings/2026-12-09/index.html",
+      "total_items": 25,
+      "subjects": [
+        {
+          "slug": "observability",
+          "title": "Observability",
+          "lang": "en",
+          "count": 8,
+          "path": "briefings/2026-12-09/observability.html",
+          "headlines": [
+            {
+              "title": "Grafana 13.4 previews NATS for high-availability deployments",
+              "url": "https://grafana.com/whats-new/2026-12-08-reduce-database-polling-with-nats/"
+            },
+            {
+              "title": "OpenTelemetry publishes signed Linux packages on its own domain",
+              "url": "https://opentelemetry.io/blog/2026/packages-opentelemetry-io/"
+            },
+            {
+              "title": "Datadog Agent 7.86.1 changes Windows process logging and GPU tags",
+              "url": "https://github.com/DataDog/datadog-agent/releases/tag/7.86.1"
+            },
+            {
+              "title": "Loki fixes incomplete results in multi-tenant queries",
+              "url": "https://github.com/grafana/loki/pull/26787"
+            },
+            {
+              "title": "Loki reduces memory allocation during shard planning",
+              "url": "https://github.com/grafana/loki/pull/26578"
+            },
+            {
+              "title": "Tempo adds named profiles for tenant runtime overrides",
+              "url": "https://github.com/grafana/tempo/pull/8183"
+            },
+            {
+              "title": "Prometheus Operator rejects invalid Alertmanager regex matchers earlier",
+              "url": "https://github.com/prometheus-operator/prometheus-operator/pull/9071"
+            },
+            {
+              "title": "Mimir adds cursor pagination to its search APIs",
+              "url": "https://github.com/grafana/mimir/pull/17627"
+            }
+          ]
+        },
+        {
+          "slug": "ai",
+          "title": "AI industry & research",
+          "lang": "en",
+          "count": 7,
+          "path": "briefings/2026-12-09/ai.html",
+          "headlines": [
+            {
+              "title": "Samsung agrees to buy data-center cooling supplier Modexus for $14.5 billion",
+              "url": "https://www.cnbc.com/2026/12/09/samsung-modexus-data-center-ai-cooling-.html"
+            },
+            {
+              "title": "Google rolls out Nano Banana 3 image generation in Search",
+              "url": "https://blog.google/products-and-platforms/products/search/nano-banana-3-search/"
+            },
+            {
+              "title": "US unseals new indictment in Nvidia server diversion case",
+              "url": "https://techcrunch.com/2026/12/08/us-charges-three-men-with-diverting-nvidia-gpus-to-sell-to-megaspeed/"
+            },
+            {
+              "title": "Anthropic restricts Claude research aimed at breaking widely used cryptography",
+              "url": "https://techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption/"
+            },
+            {
+              "title": "Mecka raises $126 million for robotics training data",
+              "url": "https://techcrunch.com/2026/12/08/robotics-startup-mecka-raises-126m-at-1-4b-valuation-just-2-months-after-last-round/"
+            },
+            {
+              "title": "Red Hat AI 3.6 previews isolated execution for agent frameworks",
+              "url": "https://siliconangle.com/2026/12/08/red-hat-expands-ai-platform-to-govern-autonomous-agents-and-distributed-inference/"
+            },
+            {
+              "title": "Canva launches Cora across its design tools",
+              "url": "https://techcrunch.com/2026/12/08/canva-launches-cora-a-new-ai-assistant-after-layoffs-and-slowing-growth/"
+            }
+          ]
+        },
+        {
+          "slug": "agentic-ai",
+          "title": "Agentic AI papers",
+          "lang": "en",
+          "count": 8,
+          "path": "briefings/2026-12-09/agentic-ai.html",
+          "headlines": [
+            {
+              "title": "Coding Agents (Don't) Adhere to Process Requirements",
+              "url": "https://arxiv.org/abs/2612.12229"
+            },
+            {
+              "title": "What Makes an Agent Skill Effective?",
+              "url": "https://arxiv.org/abs/2612.12725"
+            },
+            {
+              "title": "A Large-Scale Characterization of Human-Driven Agentic Workloads",
+              "url": "https://arxiv.org/abs/2612.11778"
+            },
+            {
+              "title": "IMPACT: Measuring Conditional Workflow Responses to Single-Span Model Substitution in Stateful LLM Agents",
+              "url": "https://arxiv.org/abs/2612.11747"
+            },
+            {
+              "title": "Recoverable Context Compression for Long-Horizon LLM Agents",
+              "url": "https://arxiv.org/abs/2612.12493"
+            },
+            {
+              "title": "Cekura Bench: Benchmarking Realtime Voice Agents Under Cue-Anchored Perturbations",
+              "url": "https://arxiv.org/abs/2612.12131"
+            },
+            {
+              "title": "When to Look Again: Learning Observation Boundaries for Efficient Computer-Use Agents",
+              "url": "https://arxiv.org/abs/2612.12163"
+            },
+            {
+              "title": "Where the Tokens Go: Decision Models and Harness Optimizations in a Production Coding Agent",
+              "url": "https://arxiv.org/abs/2612.11850"
+            }
+          ]
+        },
+        {
+          "slug": "spanish-startups",
+          "title": "Spanish startups",
+          "lang": "es",
+          "count": 1,
+          "path": "briefings/2026-12-09/spanish-startups.html",
+          "headlines": [
+            {
+              "title": "La madrileña Burger Index capta 3,6 millones de euros para ampliar su plataforma de datos alimentarios",
+              "url": "https://www.eu-startups.com/2026/12/spains-burger-index-secures-e3-6-million-to-unify-the-worlds-online-food-and-grocery-data/"
+            }
+          ]
+        },
+        {
+          "slug": "podcasts",
+          "title": "Podcasts",
+          "lang": "en",
+          "count": 1,
+          "path": "briefings/2026-12-09/podcasts.html",
+          "headlines": [
+            {
+              "title": "The State of Agentic Commerce — Jan Čurn, CEO of Apify",
+              "url": "https://lspace.beehiiv.com/podcast/s/latent_space_the_ai_engineer_podcast/the_state_of_agentic_commerce_jan_curn_ceo_of_apify"
+            }
+          ]
+        }
+      ]
+    },
     {
       "date": "2026-12-08",
       "published_at": "2026-12-08T11:16:14Z",

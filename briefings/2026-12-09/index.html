@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <title>Daily briefing · Wednesday 9 December 2026 · Juan Cañete</title>
+  <meta name="description" content="Daily briefing of Wednesday 9 December 2026: 25 items across 5 subjects.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://juacker.github.io/briefings/2026-12-09/">
+  <meta property="og:site_name" content="Juan Cañete">
+  <meta property="og:title" content="Daily briefing · Wednesday 9 December 2026">
+  <meta property="og:description" content="Daily briefing of Wednesday 9 December 2026: 25 items across 5 subjects.">
+  <meta property="og:image" content="https://juacker.github.io/assets/social-card.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Daily briefing · Wednesday 9 December 2026">
+  <meta name="twitter:description" content="Daily briefing of Wednesday 9 December 2026: 25 items across 5 subjects.">
+  <meta name="twitter:image" content="https://juacker.github.io/assets/social-card.png">
+  <link rel="icon" type="image/svg+xml" href="../../favicon.svg">
+  <link rel="stylesheet" href="../../assets/site.css?v=5">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="wrap site-header__inner">
+      <a class="site-header__brand" href="../../">Juan Cañete</a>
+      <nav class="site-nav" aria-label="Main">
+        <ul role="list">
+          <li><a href="../../briefings/">Briefings</a></li>
+          <li><a href="../../cv.html">CV</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" class="briefing briefing--edition">
+    <header class="briefing__head">
+      <p class="briefing__eyebrow"><a href="../">All briefings</a> / Daily briefing</p>
+      <h1 class="briefing__title">Wednesday 9 December 2026</h1>
+      <p class="briefing__meta">25 items · 5 subjects · Coverage window 8 Dec 2026 11:16:14 UTC to 9 Dec 2026 11:00:00 UTC (23:43:46)</p>
+      <nav class="edition-toc" aria-label="Subjects in this edition">
+        <ul role="list">
+          <li><a href="#observability">Observability <span class="edition-toc__count">8<span class="visually-hidden"> items</span></span></a></li>
+          <li><a href="#ai">AI industry &amp; research <span class="edition-toc__count">7<span class="visually-hidden"> items</span></span></a></li>
+          <li><a href="#agentic-ai">Agentic AI papers <span class="edition-toc__count">8<span class="visually-hidden"> items</span></span></a></li>
+          <li><a href="#spanish-startups">Spanish startups <span class="lang-badge" aria-hidden="true">ES</span><span class="visually-hidden"> (in Spanish)</span> <span class="edition-toc__count">1<span class="visually-hidden"> item</span></span></a></li>
+          <li><a href="#podcasts">Podcasts <span class="edition-toc__count">1<span class="visually-hidden"> item</span></span></a></li>
+        </ul>
+      </nav>
+    </header>
+    <div class="briefing__subjects">
+      <section class="subject" id="observability" aria-labelledby="observability-title">
+        <h2 class="subject__title" id="observability-title">Observability</h2>
+        <p class="subject__meta">8 items</p>
+        <ul class="subject__items" role="list">
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://grafana.com/whats-new/2026-12-08-reduce-database-polling-with-nats/">Grafana 13.4 previews NATS for high-availability deployments</a></h3>
+            <p class="subject__source">Grafana Labs, 8 Dec 2026</p>
+            <p class="subject__summary">Grafana instances can notify peers of dashboard and folder updates through embedded or external NATS, reducing database polling for those resources. The feature is in public preview and Grafana documents a staged rollout for existing clusters.</p>
+          </li>
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://opentelemetry.io/blog/2026/packages-opentelemetry-io/">OpenTelemetry publishes signed Linux packages on its own domain</a></h3>
+            <p class="subject__source">OpenTelemetry, 8 Dec 2026</p>
+            <p class="subject__summary">Debian, Ubuntu and RPM repositories now serve signed packages through packages.opentelemetry.io. Open Build Service holds the signing key, and the project verifies signed artifacts before mirroring them. Previously published versions remain installable.</p>
+          </li>
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://github.com/DataDog/datadog-agent/releases/tag/7.86.1">Datadog Agent 7.86.1 changes Windows process logging and GPU tags</a></h3>
+            <p class="subject__source">Datadog Agent 7.86.1, 9 Dec 2026</p>
+            <p class="subject__summary">The Windows Process Agent and system-probe stop logging full command lines when parsing fails, reducing the chance of exposing credentials in logs. The release also renames the GPU-sharing tag value kai_fraction to kai-fraction.</p>
+          </li>
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://github.com/grafana/loki/pull/26787">Loki fixes incomplete results in multi-tenant queries</a></h3>
+            <p class="subject__source">Grafana Loki PR #26787, merged 8 Dec 2026</p>
+            <p class="subject__summary">A query reused one request across tenants, allowing one tenant’s lookback or storage interval to narrow later searches. The querier now copies the request and isolates time ranges used by the ingester and store.</p>
+          </li>
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://github.com/grafana/loki/pull/26578">Loki reduces memory allocation during shard planning</a></h3>
+            <p class="subject__source">Grafana Loki PR #26578, merged 8 Dec 2026</p>
+            <p class="subject__summary">The index gateway streams and merges ordered chunk references when the index supports it. In a shadow replay of one 48-hour request, median Go allocation fell from 3,087 MiB to 47.5 MiB while responses matched.</p>
+          </li>
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://github.com/grafana/tempo/pull/8183">Tempo adds named profiles for tenant runtime overrides</a></h3>
+            <p class="subject__source">Grafana Tempo PR #8183, merged 9 Dec 2026</p>
+            <p class="subject__summary">Operators can assign several tenants to a shared override profile. The profile format requires an explicit reference and invalid references cause reload to retain the previous configuration.</p>
+          </li>
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://github.com/prometheus-operator/prometheus-operator/pull/9071">Prometheus Operator rejects invalid Alertmanager regex matchers earlier</a></h3>
+            <p class="subject__source">Prometheus Operator PR #9071, merged 8 Dec 2026</p>
+            <p class="subject__summary">The operator now validates route and inhibition matchers before generating the shared configuration. Previously, a single malformed matcher could make Alertmanager reject the whole configuration and prevent unrelated updates from taking effect.</p>
+          </li>
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://github.com/grafana/mimir/pull/17627">Mimir adds cursor pagination to its search APIs</a></h3>
+            <p class="subject__source">Grafana Mimir PR #17627, merged 9 Dec 2026</p>
+            <p class="subject__summary">Clients can continue alphabetically ordered searches for label names, label values and metric names using a cursor. A companion change adds experimental substring search over metric names and HELP text.</p>
+          </li>
+        </ul>
+      </section>
+      <section class="subject" id="ai" aria-labelledby="ai-title">
+        <h2 class="subject__title" id="ai-title">AI industry &amp; research</h2>
+        <p class="subject__meta">7 items</p>
+        <ul class="subject__items" role="list">
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://www.cnbc.com/2026/12/09/samsung-modexus-data-center-ai-cooling-.html">Samsung agrees to buy data-center cooling supplier Modexus for $14.5 billion</a></h3>
+            <p class="subject__source">CNBC, 9 Dec 2026</p>
+            <p class="subject__summary">The definitive agreement would give Samsung ownership of the U.S. thermal-management and HVAC supplier. The acquisition expands Samsung’s data-center cooling business and remains subject to closing conditions.</p>
+          </li>
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://blog.google/products-and-platforms/products/search/nano-banana-3-search/">Google rolls out Nano Banana 3 image generation in Search</a></h3>
+            <p class="subject__source">Google, 8 Dec 2026</p>
+            <p class="subject__summary">The model supports transparent backgrounds and is rolling out globally in Search. Google says it improves instruction following and consistency across multi-step image edits.</p>
+          </li>
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://techcrunch.com/2026/12/08/us-charges-three-men-with-diverting-nvidia-gpus-to-sell-to-megaspeed/">US unseals new indictment in Nvidia server diversion case</a></h3>
+            <p class="subject__source">TechCrunch, 8 Dec 2026</p>
+            <p class="subject__summary">The superseding indictment adds a defendant to the case involving three men. Prosecutors allege that roughly $2.5 billion worth of server equipment was purchased for resale to Megaspeed in violation of U.S. export controls.</p>
+          </li>
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption/">Anthropic restricts Claude research aimed at breaking widely used cryptography</a></h3>
+            <p class="subject__source">TechCrunch, 8 Dec 2026</p>
+            <p class="subject__summary">Anthropic said safeguards are in effect in Mythos 5.2, Opus 5.5 and Fable 5.2, including for participants in its verified security research program. The company said the restrictions may also affect some legitimate research that overlaps with cryptography.</p>
+          </li>
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://techcrunch.com/2026/12/08/robotics-startup-mecka-raises-126m-at-1-4b-valuation-just-2-months-after-last-round/">Mecka raises $126 million for robotics training data</a></h3>
+            <p class="subject__source">TechCrunch, 8 Dec 2026</p>
+            <p class="subject__summary">Lightspeed led the Series C at a $1.4 billion valuation. Mecka supplies robotics developers with first-person recordings of people performing physical tasks.</p>
+          </li>
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://siliconangle.com/2026/12/08/red-hat-expands-ai-platform-to-govern-autonomous-agents-and-distributed-inference/">Red Hat AI 3.6 previews isolated execution for agent frameworks</a></h3>
+            <p class="subject__source">SiliconANGLE, 8 Dec 2026</p>
+            <p class="subject__summary">The OpenShell preview runs existing agent frameworks in isolated environments. Administrators can manage execution policies and delegated identities, including in disconnected environments.</p>
+          </li>
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://techcrunch.com/2026/12/08/canva-launches-cora-a-new-ai-assistant-after-layoffs-and-slowing-growth/">Canva launches Cora across its design tools</a></h3>
+            <p class="subject__source">TechCrunch, 8 Dec 2026</p>
+            <p class="subject__summary">The assistant coordinates Canva’s tools to create editable designs, websites, presentations and spreadsheets. It runs on Canva’s own image, editing and design models.</p>
+          </li>
+        </ul>
+      </section>
+      <section class="subject" id="agentic-ai" aria-labelledby="agentic-ai-title">
+        <h2 class="subject__title" id="agentic-ai-title">Agentic AI papers</h2>
+        <p class="subject__meta">8 items</p>
+        <ul class="subject__items" role="list">
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://arxiv.org/abs/2612.12229">Coding Agents (Don&#x27;t) Adhere to Process Requirements</a></h3><small class="zotero-label">Added to Zotero</small>
+            <p class="subject__source">arXiv, announced 9 Dec 2026</p>
+            <p class="subject__summary">The authors extracted 771 process requirements from 51 instruction sources and tested four models on 100 SWE-bench Pro tasks. The models followed 38.4–52.5% of evaluated requirements, and functional correctness did not establish process adherence.</p>
+          </li>
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://arxiv.org/abs/2612.12725">What Makes an Agent Skill Effective?</a></h3><small class="zotero-label">Added to Zotero</small>
+            <p class="subject__source">arXiv, announced 9 Dec 2026</p>
+            <p class="subject__summary">The authors compare full, partial and absent task-specific skills across 1,728 coding runs. Skills helped on the selected GitHub issues, where they often pointed to the relevant file or disclosed the fix, but had no measurable effect on the purpose-built repositories.</p>
+          </li>
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://arxiv.org/abs/2612.11778">A Large-Scale Characterization of Human-Driven Agentic Workloads</a></h3>
+            <p class="subject__source">arXiv, announced 9 Dec 2026</p>
+            <p class="subject__summary">The study analyzes 12,000 production sessions across 13 coding-agent harnesses. Tool execution dominated active session latency, and a 15-minute KV-cache retention window covered most practical reuse in this workload.</p>
+          </li>
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://arxiv.org/abs/2612.11747">IMPACT: Measuring Conditional Workflow Responses to Single-Span Model Substitution in Stateful LLM Agents</a></h3>
+            <p class="subject__source">arXiv, announced 9 Dec 2026</p>
+            <p class="subject__summary">IMPACT measures the downstream effects of substituting one model call inside a stateful agent workflow. Across 88,080 continuations, agreement at the replaced step and final task quality often diverged.</p>
+          </li>
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://arxiv.org/abs/2612.12493">Recoverable Context Compression for Long-Horizon LLM Agents</a></h3>
+            <p class="subject__source">arXiv, announced 9 Dec 2026</p>
+            <p class="subject__summary">Context Bookmarking compresses the active history while preserving pointers to the original observations. It outperformed the strongest irrecoverable baseline on four long-horizon agent benchmarks, with larger gains where observations could not be reproduced.</p>
+          </li>
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://arxiv.org/abs/2612.12131">Cekura Bench: Benchmarking Realtime Voice Agents Under Cue-Anchored Perturbations</a></h3>
+            <p class="subject__source">arXiv, announced 9 Dec 2026</p>
+            <p class="subject__summary">The benchmark tests 82 simulated voice-agent scenarios with interruptions, silence and noise tied to cues in live conversations. Three configurations passed 80–92% of scheduling scenarios on every attempt but 4–9% of the more constrained intake scenarios.</p>
+          </li>
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://arxiv.org/abs/2612.12163">When to Look Again: Learning Observation Boundaries for Efficient Computer-Use Agents</a></h3>
+            <p class="subject__source">arXiv, announced 9 Dec 2026</p>
+            <p class="subject__summary">LookAgain-CUA learns when it can perform several GUI actions before taking another screenshot. On OSWorld it raised strict task success from 48.2% to 55.0% while making 31% fewer model calls.</p>
+          </li>
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://arxiv.org/abs/2612.11850">Where the Tokens Go: Decision Models and Harness Optimizations in a Production Coding Agent</a></h3>
+            <p class="subject__source">arXiv, announced 9 Dec 2026</p>
+            <p class="subject__summary">The case study measures how prompt caching, output compression and model routing affect a production coding agent. With the model, effort and tasks held fixed, the tested optimizations reduced 12-turn session cost by 51% on Opus and 28% on Sonnet.</p>
+          </li>
+        </ul>
+      </section>
+      <section class="subject" id="spanish-startups" aria-labelledby="spanish-startups-title">
+        <h2 class="subject__title" id="spanish-startups-title">Spanish startups</h2>
+        <p class="subject__meta">1 item · In Spanish</p>
+        <ul class="subject__items" role="list" lang="es">
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://www.eu-startups.com/2026/12/spains-burger-index-secures-e3-6-million-to-unify-the-worlds-online-food-and-grocery-data/">La madrileña Burger Index capta 3,6 millones de euros para ampliar su plataforma de datos alimentarios</a></h3>
+            <p class="subject__source">EU-Startups, 9 dic 2026</p>
+            <p class="subject__summary">Vision Ventures lideró la ronda semilla, con participación de Sparking Capital y Optiscape. Burger Index reúne datos actuales e históricos de precios, surtido y disponibilidad en comercios y plataformas de reparto.</p>
+          </li>
+        </ul>
+      </section>
+      <section class="subject" id="podcasts" aria-labelledby="podcasts-title">
+        <h2 class="subject__title" id="podcasts-title">Podcasts</h2>
+        <p class="subject__meta">1 item</p>
+        <ul class="subject__items" role="list">
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://lspace.beehiiv.com/podcast/s/latent_space_the_ai_engineer_podcast/the_state_of_agentic_commerce_jan_curn_ceo_of_apify">The State of Agentic Commerce — Jan Čurn, CEO of Apify</a></h3>
+            <p class="subject__source">Latent Space, 8 Dec 2026</p>
+            <p class="subject__summary">Apify co-founder Jan Čurn discusses how agents discover and pay for tools on the company’s marketplace. The interview covers metered calls, billing and how agent payments compare with existing API access.</p>
+          </li>
+        </ul>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <h2 class="visually-hidden">Contact</h2>
+      <ul role="list">
+        <li><a href="../../">Home</a></li>
+        <li><a href="mailto:juacker@komlog.org">juacker@komlog.org</a></li>
+        <li><a href="https://github.com/juacker">GitHub</a></li>
+        <li><a href="https://linkedin.com/in/juacker">LinkedIn</a></li>
+      </ul>
+    </div>
+  </footer>
+</body>
+</html>

@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <title>Observability · Wednesday 9 December 2026 · Juan Cañete</title>
+  <meta name="description" content="Observability — 8 items from the daily briefing of Wednesday 9 December 2026.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://juacker.github.io/briefings/2026-12-09/observability.html">
+  <meta property="og:site_name" content="Juan Cañete">
+  <meta property="og:title" content="Observability · Wednesday 9 December 2026">
+  <meta property="og:description" content="Observability — 8 items from the daily briefing of Wednesday 9 December 2026.">
+  <meta property="og:image" content="https://juacker.github.io/assets/social-card.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Observability · Wednesday 9 December 2026">
+  <meta name="twitter:description" content="Observability — 8 items from the daily briefing of Wednesday 9 December 2026.">
+  <meta name="twitter:image" content="https://juacker.github.io/assets/social-card.png">
+  <link rel="icon" type="image/svg+xml" href="../../favicon.svg">
+  <link rel="stylesheet" href="../../assets/site.css?v=5">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="wrap site-header__inner">
+      <a class="site-header__brand" href="../../">Juan Cañete</a>
+      <nav class="site-nav" aria-label="Main">
+        <ul role="list">
+          <li><a href="../../briefings/">Briefings</a></li>
+          <li><a href="../../cv.html">CV</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" class="briefing briefing--subject">
+    <header class="briefing__head">
+      <p class="briefing__eyebrow"><a href="index.html#observability">← Full edition</a> · Daily briefing</p>
+      <h1 class="briefing__title">Observability</h1>
+      <p class="briefing__meta">8 items · English · Coverage window 8 Dec 2026 11:16:14 UTC to 9 Dec 2026 11:00:00 UTC (23:43:46)</p>
+    </header>
+    <section class="briefing__subjects" aria-label="Stories">
+      <article class="subject">
+        <h2 class="subject__title">Stories</h2>
+        <ul class="subject__items" role="list">
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://grafana.com/whats-new/2026-12-08-reduce-database-polling-with-nats/">Grafana 13.4 previews NATS for high-availability deployments</a></h3>
+            <p class="subject__source">Grafana Labs, 8 Dec 2026</p>
+            <p class="subject__summary">Grafana instances can notify peers of dashboard and folder updates through embedded or external NATS, reducing database polling for those resources. The feature is in public preview and Grafana documents a staged rollout for existing clusters.</p>
+          </li>
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://opentelemetry.io/blog/2026/packages-opentelemetry-io/">OpenTelemetry publishes signed Linux packages on its own domain</a></h3>
+            <p class="subject__source">OpenTelemetry, 8 Dec 2026</p>
+            <p class="subject__summary">Debian, Ubuntu and RPM repositories now serve signed packages through packages.opentelemetry.io. Open Build Service holds the signing key, and the project verifies signed artifacts before mirroring them. Previously published versions remain installable.</p>
+          </li>
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://github.com/DataDog/datadog-agent/releases/tag/7.86.1">Datadog Agent 7.86.1 changes Windows process logging and GPU tags</a></h3>
+            <p class="subject__source">Datadog Agent 7.86.1, 9 Dec 2026</p>
+            <p class="subject__summary">The Windows Process Agent and system-probe stop logging full command lines when parsing fails, reducing the chance of exposing credentials in logs. The release also renames the GPU-sharing tag value kai_fraction to kai-fraction.</p>
+          </li>
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://github.com/grafana/loki/pull/26787">Loki fixes incomplete results in multi-tenant queries</a></h3>
+            <p class="subject__source">Grafana Loki PR #26787, merged 8 Dec 2026</p>
+            <p class="subject__summary">A query reused one request across tenants, allowing one tenant’s lookback or storage interval to narrow later searches. The querier now copies the request and isolates time ranges used by the ingester and store.</p>
+          </li>
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://github.com/grafana/loki/pull/26578">Loki reduces memory allocation during shard planning</a></h3>
+            <p class="subject__source">Grafana Loki PR #26578, merged 8 Dec 2026</p>
+            <p class="subject__summary">The index gateway streams and merges ordered chunk references when the index supports it. In a shadow replay of one 48-hour request, median Go allocation fell from 3,087 MiB to 47.5 MiB while responses matched.</p>
+          </li>
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://github.com/grafana/tempo/pull/8183">Tempo adds named profiles for tenant runtime overrides</a></h3>
+            <p class="subject__source">Grafana Tempo PR #8183, merged 9 Dec 2026</p>
+            <p class="subject__summary">Operators can assign several tenants to a shared override profile. The profile format requires an explicit reference and invalid references cause reload to retain the previous configuration.</p>
+          </li>
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://github.com/prometheus-operator/prometheus-operator/pull/9071">Prometheus Operator rejects invalid Alertmanager regex matchers earlier</a></h3>
+            <p class="subject__source">Prometheus Operator PR #9071, merged 8 Dec 2026</p>
+            <p class="subject__summary">The operator now validates route and inhibition matchers before generating the shared configuration. Previously, a single malformed matcher could make Alertmanager reject the whole configuration and prevent unrelated updates from taking effect.</p>
+          </li>
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://github.com/grafana/mimir/pull/17627">Mimir adds cursor pagination to its search APIs</a></h3>
+            <p class="subject__source">Grafana Mimir PR #17627, merged 9 Dec 2026</p>
+            <p class="subject__summary">Clients can continue alphabetically ordered searches for label names, label values and metric names using a cursor. A companion change adds experimental substring search over metric names and HELP text.</p>
+          </li>
+        </ul>
+      </article>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <h2 class="visually-hidden">Contact</h2>
+      <ul role="list">
+        <li><a href="../../">Home</a></li>
+        <li><a href="mailto:juacker@komlog.org">juacker@komlog.org</a></li>
+        <li><a href="https://github.com/juacker">GitHub</a></li>
+        <li><a href="https://linkedin.com/in/juacker">LinkedIn</a></li>
+      </ul>
+    </div>
+  </footer>
+</body>
+</html>
