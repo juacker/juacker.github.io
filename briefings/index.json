@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T11:18:32Z",
+  "generated_at": "2026-12-10T11:46:41Z",
   "subjects": [
     {
       "slug": "observability",
@@ -28,6 +28,172 @@
     }
   ],
   "editions": [
+    {
+      "date": "2026-12-10",
+      "published_at": "2026-12-10T11:00:01Z",
+      "window": {
+        "start": "2026-12-09T11:00:00Z",
+        "end": "2026-12-10T11:00:01Z",
+        "duration": "24:00:01"
+      },
+      "path": "briefings/2026-12-10/index.html",
+      "total_items": 27,
+      "subjects": [
+        {
+          "slug": "observability",
+          "title": "Observability",
+          "lang": "en",
+          "count": 8,
+          "path": "briefings/2026-12-10/observability.html",
+          "headlines": [
+            {
+              "title": "OpenTelemetry Collector 0.167 deprecates its batch processor",
+              "url": "https://github.com/open-telemetry/opentelemetry-collector/releases/tag/v0.167.0"
+            },
+            {
+              "title": "SigNoz 0.154 starts migrating log bodies to native JSON",
+              "url": "https://github.com/SigNoz/signoz/releases/tag/v0.154.0"
+            },
+            {
+              "title": "Grafana Tempo patches overrides reloads and storage metadata handling",
+              "url": "https://github.com/grafana/tempo/releases/tag/v3.0.6"
+            },
+            {
+              "title": "Grafana Alloy 1.22.1 fixes Promtail defaults and Postgres error logging",
+              "url": "https://github.com/grafana/alloy/releases/tag/v1.22.1"
+            },
+            {
+              "title": "Grafana Cloud previews human review for agent telemetry",
+              "url": "https://grafana.com/blog/human-review-in-agent-observability-new-functionality-for-when-a-judge-isn-t-enough/"
+            },
+            {
+              "title": "Prometheus fixes skipped samples in remote reads that change type",
+              "url": "https://github.com/prometheus/prometheus/pull/20729"
+            },
+            {
+              "title": "Vector decodes JSON directly into VRL values",
+              "url": "https://github.com/vectordotdev/vector/pull/27475"
+            },
+            {
+              "title": "Prometheus Operator validates remote-write settings before rollout",
+              "url": "https://github.com/prometheus-operator/prometheus-operator/pull/9025"
+            }
+          ]
+        },
+        {
+          "slug": "ai",
+          "title": "AI industry & research",
+          "lang": "en",
+          "count": 8,
+          "path": "briefings/2026-12-10/ai.html",
+          "headlines": [
+            {
+              "title": "Nvidia files its delayed quarterly report",
+              "url": "https://techcrunch.com/2026/12/09/nvidia-just-issued-a-slew-of-new-warnings-about-problems-with-its-business/"
+            },
+            {
+              "title": "Broadcom reports $22.3 billion in quarterly AI chip sales",
+              "url": "https://www.cnbc.com/2026/12/09/broadcom-avgo-q4-2026-earnings-report.html"
+            },
+            {
+              "title": "Nscale begins pausing work on Anthropic’s West Virginia data center",
+              "url": "https://sifted.eu/articles/nscale-pauses-anthropic-data-centre-build-drops-1-65bn-acquisition/"
+            },
+            {
+              "title": "Black Forest Labs acquires Mimic Robotics",
+              "url": "https://tech.eu/2026/12/10/black-forest-labs-buys-mimic-robotics-in-a-nine-figure-deal/"
+            },
+            {
+              "title": "Exa raises $500 million for its AI search platform",
+              "url": "https://techcrunch.com/2026/12/09/ai-search-startup-exa-raises-500m-at-7b-valuation-a-3x-bump-in-7-months/"
+            },
+            {
+              "title": "OpenAI begins rolling out new interventions for violence risk in ChatGPT",
+              "url": "https://openai.com/index/violence-interventions-in-chatgpt"
+            },
+            {
+              "title": "Google introduces Gemini Minis for Workspace",
+              "url": "https://techcrunch.com/2026/12/09/google-launches-gemini-minis-cute-assistants-like-dots-and-muse-meant-to-help-you-with-work/"
+            },
+            {
+              "title": "Magic shifts from coding model development to AI safety research",
+              "url": "https://siliconangle.com/2026/12/09/startup-magic-pivots-from-frontier-model-development-to-ai-safety-research-after-laying-off-a-third-of-its-staff/"
+            }
+          ]
+        },
+        {
+          "slug": "agentic-ai",
+          "title": "Agentic AI papers",
+          "lang": "en",
+          "count": 8,
+          "path": "briefings/2026-12-10/agentic-ai.html",
+          "headlines": [
+            {
+              "title": "TMerge: Serializable Execution for Concurrent AI Agents at Parallel Speed",
+              "url": "https://arxiv.org/abs/2612.14219"
+            },
+            {
+              "title": "CATCH: Counterfactual Assessment of Trajectory Context Handling for Long-Horizon Agents",
+              "url": "https://arxiv.org/abs/2612.15367"
+            },
+            {
+              "title": "SeaMem: Structured Evidence Access for Long-Term Agent Memory",
+              "url": "https://arxiv.org/abs/2612.13756"
+            },
+            {
+              "title": "DuplexWorld-Omni: Live benchmarking of full-duplex audio-visual agents on everyday tasks",
+              "url": "https://arxiv.org/abs/2612.14354"
+            },
+            {
+              "title": "Which Rules Govern Which Actions: Specification Modeling of Agent Skills",
+              "url": "https://arxiv.org/abs/2612.14628"
+            },
+            {
+              "title": "Who Said That? Identity and Intent in Coding-Agent Handoffs",
+              "url": "https://arxiv.org/abs/2612.13980"
+            },
+            {
+              "title": "CARTA: Coordinating Session Admission, Context Compaction, and Cache Eviction for Memory-Constrained LLM Agent Serving",
+              "url": "https://arxiv.org/abs/2612.14381"
+            },
+            {
+              "title": "Beyond Hallucinated References: A Benchmark of RAG and Agentic Approaches for Claim Verification",
+              "url": "https://arxiv.org/abs/2612.14537"
+            }
+          ]
+        },
+        {
+          "slug": "spanish-startups",
+          "title": "Spanish startups",
+          "lang": "es",
+          "count": 1,
+          "path": "briefings/2026-12-10/spanish-startups.html",
+          "headlines": [
+            {
+              "title": "Factorial presenta un laboratorio de IA en Barcelona con el equipo de Agyn",
+              "url": "https://www.europapress.es/comunicados/internacional-00907/noticia-comunicado-factorial-adquiere-kenjo-agyn-impulsar-ia-industria-alemana-lanza-factorial-ai-lab-20261210090018.html"
+            }
+          ]
+        },
+        {
+          "slug": "podcasts",
+          "title": "Podcasts",
+          "lang": "en",
+          "count": 2,
+          "path": "briefings/2026-12-10/podcasts.html",
+          "headlines": [
+            {
+              "title": "Building Safer AI Agents: Zero Trust & Risk Management",
+              "url": "https://practicalai.show/384"
+            },
+            {
+              "title": "SED News: NVIDIA’s CEO Reversal, Anthropic’s IPO, and Git at Agent Scale",
+              "url": "https://softwareengineeringdaily.com/podcasts/sed-news-nvidias-ceo-reversal-anthropics-ipo-and-git-at-agent-scale/"
+            }
+          ]
+        }
+      ]
+    },
     {
       "date": "2026-12-09",
       "published_at": "2026-12-09T11:00:00Z",

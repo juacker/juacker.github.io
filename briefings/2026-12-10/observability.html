@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <title>Observability · Thursday 10 December 2026 · Juan Cañete</title>
+  <meta name="description" content="Observability — 8 items from the daily briefing of Thursday 10 December 2026.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://juacker.github.io/briefings/2026-12-10/observability.html">
+  <meta property="og:site_name" content="Juan Cañete">
+  <meta property="og:title" content="Observability · Thursday 10 December 2026">
+  <meta property="og:description" content="Observability — 8 items from the daily briefing of Thursday 10 December 2026.">
+  <meta property="og:image" content="https://juacker.github.io/assets/social-card.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Observability · Thursday 10 December 2026">
+  <meta name="twitter:description" content="Observability — 8 items from the daily briefing of Thursday 10 December 2026.">
+  <meta name="twitter:image" content="https://juacker.github.io/assets/social-card.png">
+  <link rel="icon" type="image/svg+xml" href="../../favicon.svg">
+  <link rel="stylesheet" href="../../assets/site.css?v=5">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="wrap site-header__inner">
+      <a class="site-header__brand" href="../../">Juan Cañete</a>
+      <nav class="site-nav" aria-label="Main">
+        <ul role="list">
+          <li><a href="../../briefings/">Briefings</a></li>
+          <li><a href="../../cv.html">CV</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" class="briefing briefing--subject">
+    <header class="briefing__head">
+      <p class="briefing__eyebrow"><a href="index.html#observability">← Full edition</a> · Daily briefing</p>
+      <h1 class="briefing__title">Observability</h1>
+      <p class="briefing__meta">8 items · English · Coverage window 9 Dec 2026 11:00:00 UTC to 10 Dec 2026 11:00:01 UTC (24:00:01)</p>
+    </header>
+    <section class="briefing__subjects" aria-label="Stories">
+      <article class="subject">
+        <h2 class="subject__title">Stories</h2>
+        <ul class="subject__items" role="list">
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://github.com/open-telemetry/opentelemetry-collector/releases/tag/v0.167.0">OpenTelemetry Collector 0.167 deprecates its batch processor</a></h3>
+            <p class="subject__source">OpenTelemetry Collector and Contrib 0.167.0, 9–10 Dec 2026</p>
+            <p class="subject__summary">Existing pipelines keep working and log a migration warning. The core release also stops migrating legacy persistent queue metadata, while the paired Contrib release enables exporter-level batching by default for several exporters.</p>
+          </li>
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://github.com/SigNoz/signoz/releases/tag/v0.154.0">SigNoz 0.154 starts migrating log bodies to native JSON</a></h3>
+            <p class="subject__source">SigNoz 0.154.0, 10 Dec 2026</p>
+            <p class="subject__summary">The release writes logs to both storage formats during migration. The project says dual ingestion uses more collector CPU and memory, ClickHouse CPU and log disk space.</p>
+          </li>
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://github.com/grafana/tempo/releases/tag/v3.0.6">Grafana Tempo patches overrides reloads and storage metadata handling</a></h3>
+            <p class="subject__source">Grafana Tempo 3.0.6 and 2.10.11, 10 Dec 2026</p>
+            <p class="subject__summary">Both patch lines fix a race when status endpoints are read during an overrides reload and prevent a panic on invalid block metadata. The releases also update several dependencies for security fixes.</p>
+          </li>
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://github.com/grafana/alloy/releases/tag/v1.22.1">Grafana Alloy 1.22.1 fixes Promtail defaults and Postgres error logging</a></h3>
+            <p class="subject__source">Grafana Alloy 1.22.1, published 10 Dec 2026 UTC</p>
+            <p class="subject__summary">The converter now uses Promtail defaults for unset fields in several stages, and Postgres connection string parsing errors omit the connection string. The patch also addresses duplicate collection while a cluster forms.</p>
+          </li>
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://grafana.com/blog/human-review-in-agent-observability-new-functionality-for-when-a-judge-isn-t-enough/">Grafana Cloud previews human review for agent telemetry</a></h3>
+            <p class="subject__source">Grafana Labs, 9 Dec 2026</p>
+            <p class="subject__summary">The public preview lets domain experts review agent behavior from within Agent Observability. Human review can supplement automated judges and rule-based checks where an answer requires subject expertise.</p>
+          </li>
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://github.com/prometheus/prometheus/pull/20729">Prometheus fixes skipped samples in remote reads that change type</a></h3>
+            <p class="subject__source">Prometheus PR #20729, merged 9 Dec 2026</p>
+            <p class="subject__summary">A sampled remote-read response could skip the first sample after a series switched between floats and native histograms. The fix adjusts the iterator so unrelated sample cursors are left alone during a seek that does not move.</p>
+          </li>
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://github.com/vectordotdev/vector/pull/27475">Vector decodes JSON directly into VRL values</a></h3>
+            <p class="subject__source">Vector PR #27475, merged 9 Dec 2026</p>
+            <p class="subject__summary">The deserializer skips an intermediate JSON tree and keeps the existing value conversions. Microbenchmarks on Apple hardware reported 37–45% shorter decoding times for the tested documents.</p>
+          </li>
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://github.com/prometheus-operator/prometheus-operator/pull/9025">Prometheus Operator validates remote-write settings before rollout</a></h3>
+            <p class="subject__source">Prometheus Operator PR #9025, merged 9 Dec 2026</p>
+            <p class="subject__summary">The operator now rejects inconsistent queue and metadata settings when generating a Prometheus configuration. Previously some invalid values could cause Prometheus to reject the whole configuration or fail at runtime.</p>
+          </li>
+        </ul>
+      </article>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <h2 class="visually-hidden">Contact</h2>
+      <ul role="list">
+        <li><a href="../../">Home</a></li>
+        <li><a href="mailto:juacker@komlog.org">juacker@komlog.org</a></li>
+        <li><a href="https://github.com/juacker">GitHub</a></li>
+        <li><a href="https://linkedin.com/in/juacker">LinkedIn</a></li>
+      </ul>
+    </div>
+  </footer>
+</body>
+</html>

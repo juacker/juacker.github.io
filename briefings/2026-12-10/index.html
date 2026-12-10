@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <title>Daily briefing · Thursday 10 December 2026 · Juan Cañete</title>
+  <meta name="description" content="Daily briefing of Thursday 10 December 2026: 27 items across 5 subjects.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://juacker.github.io/briefings/2026-12-10/">
+  <meta property="og:site_name" content="Juan Cañete">
+  <meta property="og:title" content="Daily briefing · Thursday 10 December 2026">
+  <meta property="og:description" content="Daily briefing of Thursday 10 December 2026: 27 items across 5 subjects.">
+  <meta property="og:image" content="https://juacker.github.io/assets/social-card.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Daily briefing · Thursday 10 December 2026">
+  <meta name="twitter:description" content="Daily briefing of Thursday 10 December 2026: 27 items across 5 subjects.">
+  <meta name="twitter:image" content="https://juacker.github.io/assets/social-card.png">
+  <link rel="icon" type="image/svg+xml" href="../../favicon.svg">
+  <link rel="stylesheet" href="../../assets/site.css?v=5">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="wrap site-header__inner">
+      <a class="site-header__brand" href="../../">Juan Cañete</a>
+      <nav class="site-nav" aria-label="Main">
+        <ul role="list">
+          <li><a href="../../briefings/">Briefings</a></li>
+          <li><a href="../../cv.html">CV</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" class="briefing briefing--edition">
+    <header class="briefing__head">
+      <p class="briefing__eyebrow"><a href="../">All briefings</a> / Daily briefing</p>
+      <h1 class="briefing__title">Thursday 10 December 2026</h1>
+      <p class="briefing__meta">27 items · 5 subjects · Coverage window 9 Dec 2026 11:00:00 UTC to 10 Dec 2026 11:00:01 UTC (24:00:01)</p>
+      <nav class="edition-toc" aria-label="Subjects in this edition">
+        <ul role="list">
+          <li><a href="#observability">Observability <span class="edition-toc__count">8<span class="visually-hidden"> items</span></span></a></li>
+          <li><a href="#ai">AI industry &amp; research <span class="edition-toc__count">8<span class="visually-hidden"> items</span></span></a></li>
+          <li><a href="#agentic-ai">Agentic AI papers <span class="edition-toc__count">8<span class="visually-hidden"> items</span></span></a></li>
+          <li><a href="#spanish-startups">Spanish startups <span class="lang-badge" aria-hidden="true">ES</span><span class="visually-hidden"> (in Spanish)</span> <span class="edition-toc__count">1<span class="visually-hidden"> item</span></span></a></li>
+          <li><a href="#podcasts">Podcasts <span class="edition-toc__count">2<span class="visually-hidden"> items</span></span></a></li>
+        </ul>
+      </nav>
+    </header>
+    <div class="briefing__subjects">
+      <section class="subject" id="observability" aria-labelledby="observability-title">
+        <h2 class="subject__title" id="observability-title">Observability</h2>
+        <p class="subject__meta">8 items</p>
+        <ul class="subject__items" role="list">
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://github.com/open-telemetry/opentelemetry-collector/releases/tag/v0.167.0">OpenTelemetry Collector 0.167 deprecates its batch processor</a></h3>
+            <p class="subject__source">OpenTelemetry Collector and Contrib 0.167.0, 9–10 Dec 2026</p>
+            <p class="subject__summary">Existing pipelines keep working and log a migration warning. The core release also stops migrating legacy persistent queue metadata, while the paired Contrib release enables exporter-level batching by default for several exporters.</p>
+          </li>
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://github.com/SigNoz/signoz/releases/tag/v0.154.0">SigNoz 0.154 starts migrating log bodies to native JSON</a></h3>
+            <p class="subject__source">SigNoz 0.154.0, 10 Dec 2026</p>
+            <p class="subject__summary">The release writes logs to both storage formats during migration. The project says dual ingestion uses more collector CPU and memory, ClickHouse CPU and log disk space.</p>
+          </li>
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://github.com/grafana/tempo/releases/tag/v3.0.6">Grafana Tempo patches overrides reloads and storage metadata handling</a></h3>
+            <p class="subject__source">Grafana Tempo 3.0.6 and 2.10.11, 10 Dec 2026</p>
+            <p class="subject__summary">Both patch lines fix a race when status endpoints are read during an overrides reload and prevent a panic on invalid block metadata. The releases also update several dependencies for security fixes.</p>
+          </li>
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://github.com/grafana/alloy/releases/tag/v1.22.1">Grafana Alloy 1.22.1 fixes Promtail defaults and Postgres error logging</a></h3>
+            <p class="subject__source">Grafana Alloy 1.22.1, published 10 Dec 2026 UTC</p>
+            <p class="subject__summary">The converter now uses Promtail defaults for unset fields in several stages, and Postgres connection string parsing errors omit the connection string. The patch also addresses duplicate collection while a cluster forms.</p>
+          </li>
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://grafana.com/blog/human-review-in-agent-observability-new-functionality-for-when-a-judge-isn-t-enough/">Grafana Cloud previews human review for agent telemetry</a></h3>
+            <p class="subject__source">Grafana Labs, 9 Dec 2026</p>
+            <p class="subject__summary">The public preview lets domain experts review agent behavior from within Agent Observability. Human review can supplement automated judges and rule-based checks where an answer requires subject expertise.</p>
+          </li>
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://github.com/prometheus/prometheus/pull/20729">Prometheus fixes skipped samples in remote reads that change type</a></h3>
+            <p class="subject__source">Prometheus PR #20729, merged 9 Dec 2026</p>
+            <p class="subject__summary">A sampled remote-read response could skip the first sample after a series switched between floats and native histograms. The fix adjusts the iterator so unrelated sample cursors are left alone during a seek that does not move.</p>
+          </li>
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://github.com/vectordotdev/vector/pull/27475">Vector decodes JSON directly into VRL values</a></h3>
+            <p class="subject__source">Vector PR #27475, merged 9 Dec 2026</p>
+            <p class="subject__summary">The deserializer skips an intermediate JSON tree and keeps the existing value conversions. Microbenchmarks on Apple hardware reported 37–45% shorter decoding times for the tested documents.</p>
+          </li>
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://github.com/prometheus-operator/prometheus-operator/pull/9025">Prometheus Operator validates remote-write settings before rollout</a></h3>
+            <p class="subject__source">Prometheus Operator PR #9025, merged 9 Dec 2026</p>
+            <p class="subject__summary">The operator now rejects inconsistent queue and metadata settings when generating a Prometheus configuration. Previously some invalid values could cause Prometheus to reject the whole configuration or fail at runtime.</p>
+          </li>
+        </ul>
+      </section>
+      <section class="subject" id="ai" aria-labelledby="ai-title">
+        <h2 class="subject__title" id="ai-title">AI industry &amp; research</h2>
+        <p class="subject__meta">8 items</p>
+        <ul class="subject__items" role="list">
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://techcrunch.com/2026/12/09/nvidia-just-issued-a-slew-of-new-warnings-about-problems-with-its-business/">Nvidia files its delayed quarterly report</a></h3>
+            <p class="subject__source">TechCrunch, 10 Dec 2026 UTC</p>
+            <p class="subject__summary">The filing expands Nvidia’s risk disclosures and reiterates that its internal financial controls should no longer be relied upon. The company did not restate its historical financial results in the report.</p>
+          </li>
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://www.cnbc.com/2026/12/09/broadcom-avgo-q4-2026-earnings-report.html">Broadcom reports $22.3 billion in quarterly AI chip sales</a></h3>
+            <p class="subject__source">CNBC, 9 Dec 2026</p>
+            <p class="subject__summary">The company said fiscal fourth-quarter AI chip sales rose 245% year over year. It expects $26 billion in AI chip revenue for the next quarter.</p>
+          </li>
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://sifted.eu/articles/nscale-pauses-anthropic-data-centre-build-drops-1-65bn-acquisition/">Nscale begins pausing work on Anthropic’s West Virginia data center</a></h3>
+            <p class="subject__source">Sifted, 10 Dec 2026</p>
+            <p class="subject__summary">Nscale is winding down construction at the Monarch campus while it seeks to close financing. The site is intended to provide computing capacity to Anthropic.</p>
+          </li>
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://tech.eu/2026/12/10/black-forest-labs-buys-mimic-robotics-in-a-nine-figure-deal/">Black Forest Labs acquires Mimic Robotics</a></h3>
+            <p class="subject__source">Tech.eu, 10 Dec 2026</p>
+            <p class="subject__summary">The FLUX developer said it bought the Zurich-based ETH spinout for a nine-figure sum. Mimic builds robotic hands and control software, bringing hardware and deployment work into the combined company.</p>
+          </li>
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://techcrunch.com/2026/12/09/ai-search-startup-exa-raises-500m-at-7b-valuation-a-3x-bump-in-7-months/">Exa raises $500 million for its AI search platform</a></h3>
+            <p class="subject__source">TechCrunch, 9 Dec 2026</p>
+            <p class="subject__summary">Menlo Ventures led the Series D at a $7 billion valuation. Exa supplies web search and retrieval to developers building models and agents.</p>
+          </li>
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://openai.com/index/violence-interventions-in-chatgpt">OpenAI begins rolling out new interventions for violence risk in ChatGPT</a></h3>
+            <p class="subject__source">OpenAI, 9 Dec 2026</p>
+            <p class="subject__summary">The safeguards developed with Moonshot add warnings and allow ChatGPT to end a concerning conversation or temporarily pause access. OpenAI said the measures are rolling out gradually.</p>
+          </li>
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://techcrunch.com/2026/12/09/google-launches-gemini-minis-cute-assistants-like-dots-and-muse-meant-to-help-you-with-work/">Google introduces Gemini Minis for Workspace</a></h3>
+            <p class="subject__source">TechCrunch, 9 Dec 2026</p>
+            <p class="subject__summary">Personal and team subagents can take on delegated tasks across Workspace apps. Google also announced that its enterprise agent can select different AI models for different steps while keeping its governance controls in place.</p>
+          </li>
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://siliconangle.com/2026/12/09/startup-magic-pivots-from-frontier-model-development-to-ai-safety-research-after-laying-off-a-third-of-its-staff/">Magic shifts from coding model development to AI safety research</a></h3>
+            <p class="subject__source">SiliconANGLE, 10 Dec 2026 UTC</p>
+            <p class="subject__summary">The startup announced a research project called Longrun after cutting about a third of its staff. The change moves the company away from building coding models and toward alignment research.</p>
+          </li>
+        </ul>
+      </section>
+      <section class="subject" id="agentic-ai" aria-labelledby="agentic-ai-title">
+        <h2 class="subject__title" id="agentic-ai-title">Agentic AI papers</h2>
+        <p class="subject__meta">8 items</p>
+        <ul class="subject__items" role="list">
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://arxiv.org/abs/2612.14219">TMerge: Serializable Execution for Concurrent AI Agents at Parallel Speed</a></h3><small class="zotero-label">Added to Zotero</small>
+            <p class="subject__source">arXiv, announced 10 Dec 2026</p>
+            <p class="subject__summary">TMerge runs tasks in isolated workspace forks and replays tool calls against the latest committed state. It reuses model outputs only when their inputs match. The authors report a 32% average improvement over serial execution on 40 task groups.</p>
+          </li>
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://arxiv.org/abs/2612.15367">CATCH: Counterfactual Assessment of Trajectory Context Handling for Long-Horizon Agents</a></h3><small class="zotero-label">Added to Zotero</small>
+            <p class="subject__source">arXiv, announced 10 Dec 2026</p>
+            <p class="subject__summary">CATCH tests which parts of an agent’s history remain usable when the question arrives after a context decision. Its paired examples separate loss of evidence from failure to retrieve the evidence or act on it.</p>
+          </li>
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://arxiv.org/abs/2612.13756">SeaMem: Structured Evidence Access for Long-Term Agent Memory</a></h3>
+            <p class="subject__source">arXiv, announced 10 Dec 2026</p>
+            <p class="subject__summary">SeaMem keeps the original history and organizes records into scopes that a planner can search. It scored 63.3 versus 59.2 for direct long-context reading on MemoryAgentBench at about half the token use.</p>
+          </li>
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://arxiv.org/abs/2612.14354">DuplexWorld-Omni: Live benchmarking of full-duplex audio-visual agents on everyday tasks</a></h3>
+            <p class="subject__source">arXiv, announced 10 Dec 2026</p>
+            <p class="subject__summary">The benchmark tests real-time audiovisual interaction across 360 tasks in five simulated environments. The strongest evaluated system completed all three stages in 31.7% of tasks, and it handled fewer than one-third of positive visual cues.</p>
+          </li>
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://arxiv.org/abs/2612.14628">Which Rules Govern Which Actions: Specification Modeling of Agent Skills</a></h3>
+            <p class="subject__source">arXiv, announced 10 Dec 2026</p>
+            <p class="subject__summary">Remit combines static analysis, language models and human review to map skill instructions to the actions they govern. On 20 skill packages, the resulting specifications improved two models’ accuracy on questions derived from the source.</p>
+          </li>
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://arxiv.org/abs/2612.13980">Who Said That? Identity and Intent in Coding-Agent Handoffs</a></h3>
+            <p class="subject__source">arXiv, announced 10 Dec 2026</p>
+            <p class="subject__summary">The authors compare message delivery, interpretation and outcomes in 12 Claude Code handoff cases. They document cases where successful delivery and a plausible status report did not establish that the intended teammate or workspace was involved.</p>
+          </li>
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://arxiv.org/abs/2612.14381">CARTA: Coordinating Session Admission, Context Compaction, and Cache Eviction for Memory-Constrained LLM Agent Serving</a></h3>
+            <p class="subject__source">arXiv, announced 10 Dec 2026</p>
+            <p class="subject__summary">CARTA estimates how planned context compaction will affect memory before admitting sessions or evicting caches. It evaluates throughput on memory-constrained replays of SWE-bench agent workloads.</p>
+          </li>
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://arxiv.org/abs/2612.14537">Beyond Hallucinated References: A Benchmark of RAG and Agentic Approaches for Claim Verification</a></h3>
+            <p class="subject__source">arXiv, announced 10 Dec 2026</p>
+            <p class="subject__summary">The study tests whether retrieved citations support a claim across three datasets and four models. Iterative agentic retrieval helped some model and dataset combinations, while retrieving more documents did not reliably improve results.</p>
+          </li>
+        </ul>
+      </section>
+      <section class="subject" id="spanish-startups" aria-labelledby="spanish-startups-title">
+        <h2 class="subject__title" id="spanish-startups-title">Spanish startups</h2>
+        <p class="subject__meta">1 item · In Spanish</p>
+        <ul class="subject__items" role="list" lang="es">
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://www.europapress.es/comunicados/internacional-00907/noticia-comunicado-factorial-adquiere-kenjo-agyn-impulsar-ia-industria-alemana-lanza-factorial-ai-lab-20261210090018.html">Factorial presenta un laboratorio de IA en Barcelona con el equipo de Agyn</a></h3>
+            <p class="subject__source">Comunicado de Factorial vía Europa Press, 10 dic 2026</p>
+            <p class="subject__summary">La empresa barcelonesa anunció que el laboratorio incorporará al equipo y la tecnología de Agyn para desarrollar agentes de IA para sus productos. El comunicado también detalla el acuerdo para comprar Kenjo, proveedor de software de recursos humanos con oficinas en Berlín y Madrid.</p>
+          </li>
+        </ul>
+      </section>
+      <section class="subject" id="podcasts" aria-labelledby="podcasts-title">
+        <h2 class="subject__title" id="podcasts-title">Podcasts</h2>
+        <p class="subject__meta">2 items</p>
+        <ul class="subject__items" role="list">
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://practicalai.show/384">Building Safer AI Agents: Zero Trust &amp; Risk Management</a></h3>
+            <p class="subject__source">Practical AI, 10 Dec 2026</p>
+            <p class="subject__summary">Host Chris Benson and SuiteFiles product lead Brendon Ford discuss how to give agents limited access to enterprise systems and observe their actions. They also discuss software supply chain risks and oversight as agents take on routine work.</p>
+          </li>
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://softwareengineeringdaily.com/podcasts/sed-news-nvidias-ceo-reversal-anthropics-ipo-and-git-at-agent-scale/">SED News: NVIDIA’s CEO Reversal, Anthropic’s IPO, and Git at Agent Scale</a></h3>
+            <p class="subject__source">Software Engineering Daily, 10 Dec 2026</p>
+            <p class="subject__summary">Gregor Vand and Sean Falconer compare Anthropic’s reported move to an internal version control system with OpenAI’s reported approach of keeping the Git protocol and replacing the server. They discuss what frequent agent-generated commits mean for CI and related infrastructure.</p>
+          </li>
+        </ul>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <h2 class="visually-hidden">Contact</h2>
+      <ul role="list">
+        <li><a href="../../">Home</a></li>
+        <li><a href="mailto:juacker@komlog.org">juacker@komlog.org</a></li>
+        <li><a href="https://github.com/juacker">GitHub</a></li>
+        <li><a href="https://linkedin.com/in/juacker">LinkedIn</a></li>
+      </ul>
+    </div>
+  </footer>
+</body>
+</html>
