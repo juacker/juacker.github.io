@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T11:46:41Z",
+  "generated_at": "2026-12-11T11:27:34Z",
   "subjects": [
     {
       "slug": "observability",
@@ -28,6 +28,168 @@
     }
   ],
   "editions": [
+    {
+      "date": "2026-12-11",
+      "published_at": "2026-12-11T11:00:04Z",
+      "window": {
+        "start": "2026-12-10T11:00:01Z",
+        "end": "2026-12-11T11:00:04Z",
+        "duration": "24:00:03"
+      },
+      "path": "briefings/2026-12-11/index.html",
+      "total_items": 26,
+      "subjects": [
+        {
+          "slug": "observability",
+          "title": "Observability",
+          "lang": "en",
+          "count": 8,
+          "path": "briefings/2026-12-11/observability.html",
+          "headlines": [
+            {
+              "title": "Grafana releases open-weight models for observability and agent evaluation",
+              "url": "https://grafana.com/blog/introducing-grafana-o11y-1-flash/"
+            },
+            {
+              "title": "Prometheus 3.17 adds PromQL operators and experimental remote-write queue sharding",
+              "url": "https://github.com/prometheus/prometheus/releases/tag/v3.17.0"
+            },
+            {
+              "title": "k6 Operator 1.8 starts most tests without a starter pod",
+              "url": "https://github.com/grafana/k6-operator/releases/tag/v1.8.0"
+            },
+            {
+              "title": "Grafana Tempo 3.1.2 updates dependencies and points to a community-maintained operator",
+              "url": "https://github.com/grafana/tempo/releases/tag/v3.1.2"
+            },
+            {
+              "title": "Grafana clears dashboard performance entries to curb browser memory growth",
+              "url": "https://github.com/grafana/grafana/pull/140201"
+            },
+            {
+              "title": "OpenTelemetry Collector fixes an Arrow receiver shutdown deadlock",
+              "url": "https://github.com/open-telemetry/opentelemetry-collector-contrib/pull/54177"
+            },
+            {
+              "title": "OpenObserve adjusts service catalog metrics for trace sampling",
+              "url": "https://github.com/openobserve/openobserve/pull/17360"
+            },
+            {
+              "title": "OpenTelemetry Go handles typed nil errors in RecordError",
+              "url": "https://github.com/open-telemetry/opentelemetry-go/pull/9652"
+            }
+          ]
+        },
+        {
+          "slug": "ai",
+          "title": "AI industry & research",
+          "lang": "en",
+          "count": 8,
+          "path": "briefings/2026-12-11/ai.html",
+          "headlines": [
+            {
+              "title": "Google releases Gemini Transcribe 1 and Transcribe Live 1",
+              "url": "https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio/"
+            },
+            {
+              "title": "Claude Duet leaves research preview and drops its waitlist",
+              "url": "https://the-decoder.com/anthropic-officially-launches-claude-duet-in-more-than-150-countries-without-a-waitlist/"
+            },
+            {
+              "title": "Black Forest Labs releases Flung 8B, a diffusion language model",
+              "url": "https://the-decoder.com/black-forest-labs-releases-flung-8b-its-first-language-model-built-with-its-flux-image-generation-technique/"
+            },
+            {
+              "title": "DeepMind and EMBL-EBI release AlphaFold Kinome predictions",
+              "url": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/"
+            },
+            {
+              "title": "Conduct raises $100 million at a $1.35 billion valuation",
+              "url": "https://siliconangle.com/2026/12/10/conduct-raises-100m-at-1-35b-valuation-to-speed-up-erp-upgrades/"
+            },
+            {
+              "title": "Runlayer raises $90 million for agent governance",
+              "url": "https://siliconangle.com/2026/12/10/agentic-security-startup-runlayer-gets-90m-in-funding-from-iconiq-khosla-a"
+            },
+            {
+              "title": "Google adds Content Credentials checks to SynthID Detector",
+              "url": "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/"
+            },
+            {
+              "title": "ZaiNar raises $190 million for wireless positioning",
+              "url": "https://siliconangle.com/2026/12/10/zainar-reels-in-190m-to-track-robots-location-with-wireless-networks/"
+            }
+          ]
+        },
+        {
+          "slug": "agentic-ai",
+          "title": "Agentic AI papers",
+          "lang": "en",
+          "count": 7,
+          "path": "briefings/2026-12-11/agentic-ai.html",
+          "headlines": [
+            {
+              "title": "EvidenceQuest: A Woven, Deterministically Graded Benchmark for Reproducible Evaluations of Web Agents",
+              "url": "https://arxiv.org/abs/2612.16826"
+            },
+            {
+              "title": "Screenshot or Text Memory for GUI Agents? Public Benchmarks Almost Never Test When Pixels Matter",
+              "url": "https://arxiv.org/abs/2612.16433"
+            },
+            {
+              "title": "From Solving Data Tasks to Learning a Data Space: Benchmarking Learning Capabilities of Data Agents",
+              "url": "https://arxiv.org/abs/2612.16865"
+            },
+            {
+              "title": "When the Gain Is in the Ruler: Criteria, Sampling, and Models: Quantifying Measurement Sensitivity in Post-Training and Agent Evaluation",
+              "url": "https://arxiv.org/abs/2612.16742"
+            },
+            {
+              "title": "MI-MMSearch: Multi-Image Vision Centric Benchmark for Multimodal Agentic Search",
+              "url": "https://arxiv.org/abs/2612.17347"
+            },
+            {
+              "title": "Concordia Island: A Sandbox World for Evaluating Psychology with Generative Agents",
+              "url": "https://arxiv.org/abs/2612.16981"
+            },
+            {
+              "title": "DriveVerse: Agentic Driving World Modeling for Generation, Simulation and Evaluation",
+              "url": "https://arxiv.org/abs/2612.17071"
+            }
+          ]
+        },
+        {
+          "slug": "spanish-startups",
+          "title": "Spanish startups",
+          "lang": "es",
+          "count": 1,
+          "path": "briefings/2026-12-11/spanish-startups.html",
+          "headlines": [
+            {
+              "title": "La madrileña Hander VET cierra una ronda para ampliar sus servicios veterinarios",
+              "url": "https://elreferente.es/inversiones/hander-vet-cierra-una-ronda-de-inversion-de-173-000-euros-para-convertirse-en-la-agencia-de-viajes-de-las-mascotas/"
+            }
+          ]
+        },
+        {
+          "slug": "podcasts",
+          "title": "Podcasts",
+          "lang": "en",
+          "count": 2,
+          "path": "briefings/2026-12-11/podcasts.html",
+          "headlines": [
+            {
+              "title": "Inside Lovable: Engineering the $13B Vibe Coding Machine — A Latent Space × Syntax.fm Special",
+              "url": "https://lspace.beehiiv.com/podcast/s/latent_space_the_ai_engineer_podcast/inside_lovable_engineering_the_13b_vibe_coding_machine_a_latent_space_x_syntax_fm_special"
+            },
+            {
+              "title": "Factorial compra Kenjo: así se cerró su mayor adquisición",
+              "url": "https://creators.spotify.com/pod/profile/itnig/episodes/Factorial-compra-Kenjo-as-se-cerr-su-mayor-adquisicin-e3tukhk"
+            }
+          ]
+        }
+      ]
+    },
     {
       "date": "2026-12-10",
       "published_at": "2026-12-10T11:00:01Z",

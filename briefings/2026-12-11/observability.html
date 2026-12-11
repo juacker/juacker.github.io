@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <title>Observability · Friday 11 December 2026 · Juan Cañete</title>
+  <meta name="description" content="Observability — 8 items from the daily briefing of Friday 11 December 2026.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://juacker.github.io/briefings/2026-12-11/observability.html">
+  <meta property="og:site_name" content="Juan Cañete">
+  <meta property="og:title" content="Observability · Friday 11 December 2026">
+  <meta property="og:description" content="Observability — 8 items from the daily briefing of Friday 11 December 2026.">
+  <meta property="og:image" content="https://juacker.github.io/assets/social-card.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Observability · Friday 11 December 2026">
+  <meta name="twitter:description" content="Observability — 8 items from the daily briefing of Friday 11 December 2026.">
+  <meta name="twitter:image" content="https://juacker.github.io/assets/social-card.png">
+  <link rel="icon" type="image/svg+xml" href="../../favicon.svg">
+  <link rel="stylesheet" href="../../assets/site.css?v=5">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="wrap site-header__inner">
+      <a class="site-header__brand" href="../../">Juan Cañete</a>
+      <nav class="site-nav" aria-label="Main">
+        <ul role="list">
+          <li><a href="../../briefings/">Briefings</a></li>
+          <li><a href="../../cv.html">CV</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" class="briefing briefing--subject">
+    <header class="briefing__head">
+      <p class="briefing__eyebrow"><a href="index.html#observability">← Full edition</a> · Daily briefing</p>
+      <h1 class="briefing__title">Observability</h1>
+      <p class="briefing__meta">8 items · English · Coverage window 10 Dec 2026 11:00:01 UTC to 11 Dec 2026 11:00:04 UTC (24:00:03)</p>
+    </header>
+    <section class="briefing__subjects" aria-label="Stories">
+      <article class="subject">
+        <h2 class="subject__title">Stories</h2>
+        <ul class="subject__items" role="list">
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://grafana.com/blog/introducing-grafana-o11y-1-flash/">Grafana releases open-weight models for observability and agent evaluation</a></h3>
+            <p class="subject__source">Grafana Labs, 10 Dec 2026</p>
+            <p class="subject__summary">O11y-1 Flash is a self-hostable fine-tune of Qwen3.8-27B for dashboard, query and incident workflows. Grafana also released weights for Gavel-1 Flash and Nano, which evaluate agent conversations, and put the largest Gavel-1 model in private preview.</p>
+          </li>
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://github.com/prometheus/prometheus/releases/tag/v3.17.0">Prometheus 3.17 adds PromQL operators and experimental remote-write queue sharding</a></h3>
+            <p class="subject__source">Prometheus 3.17.0, 11 Dec 2026 UTC</p>
+            <p class="subject__summary">PromQL gains bitwise operators and accepts unquoted Unicode and dotted names by default. The release adds experimental remote-write sharding by label values and deprecates the OTLP delta-to-cumulative flag in favor of native delta ingestion.</p>
+          </li>
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://github.com/grafana/k6-operator/releases/tag/v1.8.0">k6 Operator 1.8 starts most tests without a starter pod</a></h3>
+            <p class="subject__source">Grafana k6 Operator 1.8.0, 10 Dec 2026</p>
+            <p class="subject__summary">The operator now starts runners directly when a TestRun omits its starter section. Tests with an explicit starter section and tests in PLZ mode still use a starter pod.</p>
+          </li>
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://github.com/grafana/tempo/releases/tag/v3.1.2">Grafana Tempo 3.1.2 updates dependencies and points to a community-maintained operator</a></h3>
+            <p class="subject__source">Grafana Tempo 3.1.2, 10 Dec 2026</p>
+            <p class="subject__summary">The patch updates Go and several libraries for security fixes. Its documentation now points to the Tempo Operator’s new home under the grafana-community organization.</p>
+          </li>
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://github.com/grafana/grafana/pull/140201">Grafana clears dashboard performance entries to curb browser memory growth</a></h3>
+            <p class="subject__source">Grafana PR #140201, merged 11 Dec 2026</p>
+            <p class="subject__summary">With dashboard performance instrumentation enabled, long-running dashboards accumulated browser performance marks and measures. The change clears those entries after recording them, including when a dashboard refresh interrupts an operation.</p>
+          </li>
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://github.com/open-telemetry/opentelemetry-collector-contrib/pull/54177">OpenTelemetry Collector fixes an Arrow receiver shutdown deadlock</a></h3>
+            <p class="subject__source">OpenTelemetry Collector Contrib PR #54177, merged 10 Dec 2026</p>
+            <p class="subject__summary">Closing a stream could leave shutdown waiting on in-flight requests whose responses could not be drained. The receiver now continues sending responses while it waits for those requests to finish.</p>
+          </li>
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://github.com/openobserve/openobserve/pull/17360">OpenObserve adjusts service catalog metrics for trace sampling</a></h3>
+            <p class="subject__source">OpenObserve PR #17360, merged 11 Dec 2026</p>
+            <p class="subject__summary">The catalog uses OpenTelemetry probability sampling thresholds to weight request and error estimates, latency and its side-panel charts. Traces without an applicable sampling threshold retain their original weighting.</p>
+          </li>
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://github.com/open-telemetry/opentelemetry-go/pull/9652">OpenTelemetry Go handles typed nil errors in RecordError</a></h3>
+            <p class="subject__source">OpenTelemetry Go PR #9652, merged 10 Dec 2026</p>
+            <p class="subject__summary">When a typed nil error pointer causes its Error method to panic, the tracing SDK records the exception type and omits the message. Panics from non-nil errors still propagate.</p>
+          </li>
+        </ul>
+      </article>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <h2 class="visually-hidden">Contact</h2>
+      <ul role="list">
+        <li><a href="../../">Home</a></li>
+        <li><a href="mailto:juacker@komlog.org">juacker@komlog.org</a></li>
+        <li><a href="https://github.com/juacker">GitHub</a></li>
+        <li><a href="https://linkedin.com/in/juacker">LinkedIn</a></li>
+      </ul>
+    </div>
+  </footer>
+</body>
+</html>
