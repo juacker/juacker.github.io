@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <title>Observability · Sunday 13 December 2026 · Juan Cañete</title>
+  <meta name="description" content="Observability — 8 items from the daily briefing of Sunday 13 December 2026.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://juacker.github.io/briefings/2026-12-13/observability.html">
+  <meta property="og:site_name" content="Juan Cañete">
+  <meta property="og:title" content="Observability · Sunday 13 December 2026">
+  <meta property="og:description" content="Observability — 8 items from the daily briefing of Sunday 13 December 2026.">
+  <meta property="og:image" content="https://juacker.github.io/assets/social-card.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Observability · Sunday 13 December 2026">
+  <meta name="twitter:description" content="Observability — 8 items from the daily briefing of Sunday 13 December 2026.">
+  <meta name="twitter:image" content="https://juacker.github.io/assets/social-card.png">
+  <link rel="icon" type="image/svg+xml" href="../../favicon.svg">
+  <link rel="stylesheet" href="../../assets/site.css?v=5">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="wrap site-header__inner">
+      <a class="site-header__brand" href="../../">Juan Cañete</a>
+      <nav class="site-nav" aria-label="Main">
+        <ul role="list">
+          <li><a href="../../briefings/">Briefings</a></li>
+          <li><a href="../../cv.html">CV</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" class="briefing briefing--subject">
+    <header class="briefing__head">
+      <p class="briefing__eyebrow"><a href="index.html#observability">← Full edition</a> · Daily briefing</p>
+      <h1 class="briefing__title">Observability</h1>
+      <p class="briefing__meta">8 items · English · Coverage window 11 Dec 2026 11:00:04 UTC to 13 Dec 2026 10:56:23 UTC (47:56:19)</p>
+    </header>
+    <section class="briefing__subjects" aria-label="Stories">
+      <article class="subject">
+        <h2 class="subject__title">Stories</h2>
+        <ul class="subject__items" role="list">
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://github.com/open-telemetry/opentelemetry-java/releases/tag/v1.69.0">OpenTelemetry Java 1.69 stabilizes declarative configuration APIs</a></h3>
+            <p class="subject__source">OpenTelemetry Java 1.69.0, 11 Dec 2026</p>
+            <p class="subject__summary">The release stabilizes the configuration properties and exception types. It also adds opt-in experimental support for context-scoped attributes on spans, metrics and logs.</p>
+          </li>
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://github.com/grafana/loki/pull/27050">Loki extends label-based access checks to pattern and aggregate reads</a></h3>
+            <p class="subject__source">Grafana Loki PRs #27050 and #27056, merged 11 Dec 2026</p>
+            <p class="subject__summary">The pattern ingester now propagates access policies and applies them when filtering chunks. A related change enforces the policies on the labels carried inside aggregated metric lines.</p>
+          </li>
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://github.com/jaegertracing/jaeger/pull/10436">Jaeger moves memory backend tenancy into the storage extension</a></h3>
+            <p class="subject__source">Jaeger PRs #10436 and #10439, merged 13 Dec 2026</p>
+            <p class="subject__summary">For memory storage, older tenancy configuration can still start but tenant-scoped requests fail until the settings are moved to the storage extension. When tenancy is enabled in the jaeger_storage extension, the exporter writes each batch under the tenant identified by its valid tenant header.</p>
+          </li>
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://github.com/netdata/netdata/pull/25378">Netdata adds opt-in eBPF attribution for TCP queue overflows and retransmissions</a></h3>
+            <p class="subject__source">Netdata PRs #25378 and #25370, merged 11 Dec 2026</p>
+            <p class="subject__summary">The development socket collector can attribute inbound accept-queue overflows to listeners and outbound retransmissions to workloads and peers. It reports unattributed events and tracking gaps separately.</p>
+          </li>
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://github.com/grafana/mimir/pull/17676">Mimir validates native histogram structure at ingestion</a></h3>
+            <p class="subject__source">Grafana Mimir PR #17676, merged 11 Dec 2026</p>
+            <p class="subject__summary">The distributor validates native histograms before forwarding them to the rest of the ingestion pipeline.</p>
+          </li>
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://github.com/open-telemetry/opentelemetry-python/pull/5922">OpenTelemetry Python supports custom processors in declarative configuration</a></h3>
+            <p class="subject__source">OpenTelemetry Python PR #5922, merged 11 Dec 2026</p>
+            <p class="subject__summary">The SDK loads custom span and log-record processors through package entry points and passes their configuration to the registered processor.</p>
+          </li>
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://github.com/openobserve/openobserve/pull/17874">OpenObserve adds configuration changes to its audit stream</a></h3>
+            <p class="subject__source">OpenObserve PR #17874, merged 13 Dec 2026</p>
+            <p class="subject__summary">Audit records can identify the actor, affected object and operation and include redacted before-and-after values. Trace IDs connect change records with requests.</p>
+          </li>
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://github.com/vectordotdev/vector/pull/27521">Vector adds event-type checks to its remap language</a></h3>
+            <p class="subject__source">Vector PR #27521, merged 11 Dec 2026</p>
+            <p class="subject__summary">Remap transforms can distinguish logs, metrics and traces directly, so one transform can apply different edits to each type.</p>
+          </li>
+        </ul>
+      </article>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <h2 class="visually-hidden">Contact</h2>
+      <ul role="list">
+        <li><a href="../../">Home</a></li>
+        <li><a href="mailto:juacker@komlog.org">juacker@komlog.org</a></li>
+        <li><a href="https://github.com/juacker">GitHub</a></li>
+        <li><a href="https://linkedin.com/in/juacker">LinkedIn</a></li>
+      </ul>
+    </div>
+  </footer>
+</body>
+</html>

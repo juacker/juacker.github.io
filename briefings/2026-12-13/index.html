@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <title>Daily briefing · Sunday 13 December 2026 · Juan Cañete</title>
+  <meta name="description" content="Daily briefing of Sunday 13 December 2026: 12 items across 5 subjects.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://juacker.github.io/briefings/2026-12-13/">
+  <meta property="og:site_name" content="Juan Cañete">
+  <meta property="og:title" content="Daily briefing · Sunday 13 December 2026">
+  <meta property="og:description" content="Daily briefing of Sunday 13 December 2026: 12 items across 5 subjects.">
+  <meta property="og:image" content="https://juacker.github.io/assets/social-card.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Daily briefing · Sunday 13 December 2026">
+  <meta name="twitter:description" content="Daily briefing of Sunday 13 December 2026: 12 items across 5 subjects.">
+  <meta name="twitter:image" content="https://juacker.github.io/assets/social-card.png">
+  <link rel="icon" type="image/svg+xml" href="../../favicon.svg">
+  <link rel="stylesheet" href="../../assets/site.css?v=5">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="wrap site-header__inner">
+      <a class="site-header__brand" href="../../">Juan Cañete</a>
+      <nav class="site-nav" aria-label="Main">
+        <ul role="list">
+          <li><a href="../../briefings/">Briefings</a></li>
+          <li><a href="../../cv.html">CV</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" class="briefing briefing--edition">
+    <header class="briefing__head">
+      <p class="briefing__eyebrow"><a href="../">All briefings</a> / Daily briefing</p>
+      <h1 class="briefing__title">Sunday 13 December 2026</h1>
+      <p class="briefing__meta">12 items · 5 subjects · Coverage window 11 Dec 2026 11:00:04 UTC to 13 Dec 2026 10:56:23 UTC (47:56:19)</p>
+      <nav class="edition-toc" aria-label="Subjects in this edition">
+        <ul role="list">
+          <li><a href="#observability">Observability <span class="edition-toc__count">8<span class="visually-hidden"> items</span></span></a></li>
+          <li><a href="#ai">AI industry &amp; research <span class="edition-toc__count">3<span class="visually-hidden"> items</span></span></a></li>
+          <li><a href="#agentic-ai">Agentic AI papers <span class="edition-toc__count">0<span class="visually-hidden"> items</span></span></a></li>
+          <li><a href="#spanish-startups">Spanish startups <span class="lang-badge" aria-hidden="true">ES</span><span class="visually-hidden"> (in Spanish)</span> <span class="edition-toc__count">1<span class="visually-hidden"> item</span></span></a></li>
+          <li><a href="#podcasts">Podcasts <span class="edition-toc__count">0<span class="visually-hidden"> items</span></span></a></li>
+        </ul>
+      </nav>
+    </header>
+    <div class="briefing__subjects">
+      <section class="subject" id="observability" aria-labelledby="observability-title">
+        <h2 class="subject__title" id="observability-title">Observability</h2>
+        <p class="subject__meta">8 items</p>
+        <ul class="subject__items" role="list">
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://github.com/open-telemetry/opentelemetry-java/releases/tag/v1.69.0">OpenTelemetry Java 1.69 stabilizes declarative configuration APIs</a></h3>
+            <p class="subject__source">OpenTelemetry Java 1.69.0, 11 Dec 2026</p>
+            <p class="subject__summary">The release stabilizes the configuration properties and exception types. It also adds opt-in experimental support for context-scoped attributes on spans, metrics and logs.</p>
+          </li>
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://github.com/grafana/loki/pull/27050">Loki extends label-based access checks to pattern and aggregate reads</a></h3>
+            <p class="subject__source">Grafana Loki PRs #27050 and #27056, merged 11 Dec 2026</p>
+            <p class="subject__summary">The pattern ingester now propagates access policies and applies them when filtering chunks. A related change enforces the policies on the labels carried inside aggregated metric lines.</p>
+          </li>
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://github.com/jaegertracing/jaeger/pull/10436">Jaeger moves memory backend tenancy into the storage extension</a></h3>
+            <p class="subject__source">Jaeger PRs #10436 and #10439, merged 13 Dec 2026</p>
+            <p class="subject__summary">For memory storage, older tenancy configuration can still start but tenant-scoped requests fail until the settings are moved to the storage extension. When tenancy is enabled in the jaeger_storage extension, the exporter writes each batch under the tenant identified by its valid tenant header.</p>
+          </li>
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://github.com/netdata/netdata/pull/25378">Netdata adds opt-in eBPF attribution for TCP queue overflows and retransmissions</a></h3>
+            <p class="subject__source">Netdata PRs #25378 and #25370, merged 11 Dec 2026</p>
+            <p class="subject__summary">The development socket collector can attribute inbound accept-queue overflows to listeners and outbound retransmissions to workloads and peers. It reports unattributed events and tracking gaps separately.</p>
+          </li>
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://github.com/grafana/mimir/pull/17676">Mimir validates native histogram structure at ingestion</a></h3>
+            <p class="subject__source">Grafana Mimir PR #17676, merged 11 Dec 2026</p>
+            <p class="subject__summary">The distributor validates native histograms before forwarding them to the rest of the ingestion pipeline.</p>
+          </li>
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://github.com/open-telemetry/opentelemetry-python/pull/5922">OpenTelemetry Python supports custom processors in declarative configuration</a></h3>
+            <p class="subject__source">OpenTelemetry Python PR #5922, merged 11 Dec 2026</p>
+            <p class="subject__summary">The SDK loads custom span and log-record processors through package entry points and passes their configuration to the registered processor.</p>
+          </li>
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://github.com/openobserve/openobserve/pull/17874">OpenObserve adds configuration changes to its audit stream</a></h3>
+            <p class="subject__source">OpenObserve PR #17874, merged 13 Dec 2026</p>
+            <p class="subject__summary">Audit records can identify the actor, affected object and operation and include redacted before-and-after values. Trace IDs connect change records with requests.</p>
+          </li>
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://github.com/vectordotdev/vector/pull/27521">Vector adds event-type checks to its remap language</a></h3>
+            <p class="subject__source">Vector PR #27521, merged 11 Dec 2026</p>
+            <p class="subject__summary">Remap transforms can distinguish logs, metrics and traces directly, so one transform can apply different edits to each type.</p>
+          </li>
+        </ul>
+      </section>
+      <section class="subject" id="ai" aria-labelledby="ai-title">
+        <h2 class="subject__title" id="ai-title">AI industry &amp; research</h2>
+        <p class="subject__meta">3 items</p>
+        <ul class="subject__items" role="list">
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://openai.com/index/introducing-gpt-6-3-astra">OpenAI releases GPT-6.3 Astra with native audio and video input</a></h3>
+            <p class="subject__source">OpenAI, 11 Dec 2026</p>
+            <p class="subject__summary">The model can analyze motion and sound directly in recordings. OpenAI reported a 25% increase in API serving speed for both standard and fast modes.</p>
+          </li>
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://techcrunch.com/2026/12/11/spacex-inspired-heat-pump-startup-raises-320m-to-cool-data-centers/">Karman Industries raises $320 million for data center cooling</a></h3>
+            <p class="subject__source">TechCrunch, 11 Dec 2026</p>
+            <p class="subject__summary">The financing valued Karman at $1.6 billion after the round. The company is adapting industrial heat-pump technology to cool high-density data center hardware.</p>
+          </li>
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/">DeepMind tests two machine-learning models for power grid congestion</a></h3>
+            <p class="subject__source">Google DeepMind, 11 Dec 2026</p>
+            <p class="subject__summary">CANOS-PST and CANOS-Switch evaluate possible power-flow and network changes in simulations. DeepMind says the models can assess alternatives faster than conventional optimizers on the tested grids.</p>
+          </li>
+        </ul>
+      </section>
+      <section class="subject" id="agentic-ai" aria-labelledby="agentic-ai-title">
+        <h2 class="subject__title" id="agentic-ai-title">Agentic AI papers</h2>
+        <p class="subject__meta">0 items</p>
+        <p class="subject__empty">No qualifying new paper could be verified in this window.</p>
+      </section>
+      <section class="subject" id="spanish-startups" aria-labelledby="spanish-startups-title">
+        <h2 class="subject__title" id="spanish-startups-title">Spanish startups</h2>
+        <p class="subject__meta">1 item · In Spanish</p>
+        <ul class="subject__items" role="list" lang="es">
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://www.webcapitalriesgo.com/aumdrive-cierra-una-ronda-de-e890-000-liderada-por-next-tier-para-anticipar-con-ia-los-flujos-de-capital-en-fondos-de-inversion/">La madrileña AUMdrive capta 890.000 euros para ampliar sus previsiones de flujos de fondos</a></h3>
+            <p class="subject__source">Webcapitalriesgo, 11 dic 2026</p>
+            <p class="subject__summary">Next Tier GVC Gaesco lideró la ronda presemilla. AUMdrive desarrolla modelos que estiman las entradas y salidas de capital de fondos de inversión y prevé reforzar sus equipos de producto, ventas y atención al cliente.</p>
+          </li>
+        </ul>
+      </section>
+      <section class="subject" id="podcasts" aria-labelledby="podcasts-title">
+        <h2 class="subject__title" id="podcasts-title">Podcasts</h2>
+        <p class="subject__meta">0 items</p>
+        <p class="subject__empty">No qualifying episode could be verified in this window.</p>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <h2 class="visually-hidden">Contact</h2>
+      <ul role="list">
+        <li><a href="../../">Home</a></li>
+        <li><a href="mailto:juacker@komlog.org">juacker@komlog.org</a></li>
+        <li><a href="https://github.com/juacker">GitHub</a></li>
+        <li><a href="https://linkedin.com/in/juacker">LinkedIn</a></li>
+      </ul>
+    </div>
+  </footer>
+</body>
+</html>

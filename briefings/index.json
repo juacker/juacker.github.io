@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T11:27:34Z",
+  "generated_at": "2026-12-13T11:20:40Z",
   "subjects": [
     {
       "slug": "observability",
@@ -28,6 +28,110 @@
     }
   ],
   "editions": [
+    {
+      "date": "2026-12-13",
+      "published_at": "2026-12-13T10:56:23Z",
+      "window": {
+        "start": "2026-12-11T11:00:04Z",
+        "end": "2026-12-13T10:56:23Z",
+        "duration": "47:56:19"
+      },
+      "path": "briefings/2026-12-13/index.html",
+      "total_items": 12,
+      "subjects": [
+        {
+          "slug": "observability",
+          "title": "Observability",
+          "lang": "en",
+          "count": 8,
+          "path": "briefings/2026-12-13/observability.html",
+          "headlines": [
+            {
+              "title": "OpenTelemetry Java 1.69 stabilizes declarative configuration APIs",
+              "url": "https://github.com/open-telemetry/opentelemetry-java/releases/tag/v1.69.0"
+            },
+            {
+              "title": "Loki extends label-based access checks to pattern and aggregate reads",
+              "url": "https://github.com/grafana/loki/pull/27050"
+            },
+            {
+              "title": "Jaeger moves memory backend tenancy into the storage extension",
+              "url": "https://github.com/jaegertracing/jaeger/pull/10436"
+            },
+            {
+              "title": "Netdata adds opt-in eBPF attribution for TCP queue overflows and retransmissions",
+              "url": "https://github.com/netdata/netdata/pull/25378"
+            },
+            {
+              "title": "Mimir validates native histogram structure at ingestion",
+              "url": "https://github.com/grafana/mimir/pull/17676"
+            },
+            {
+              "title": "OpenTelemetry Python supports custom processors in declarative configuration",
+              "url": "https://github.com/open-telemetry/opentelemetry-python/pull/5922"
+            },
+            {
+              "title": "OpenObserve adds configuration changes to its audit stream",
+              "url": "https://github.com/openobserve/openobserve/pull/17874"
+            },
+            {
+              "title": "Vector adds event-type checks to its remap language",
+              "url": "https://github.com/vectordotdev/vector/pull/27521"
+            }
+          ]
+        },
+        {
+          "slug": "ai",
+          "title": "AI industry & research",
+          "lang": "en",
+          "count": 3,
+          "path": "briefings/2026-12-13/ai.html",
+          "headlines": [
+            {
+              "title": "OpenAI releases GPT-6.3 Astra with native audio and video input",
+              "url": "https://openai.com/index/introducing-gpt-6-3-astra"
+            },
+            {
+              "title": "Karman Industries raises $320 million for data center cooling",
+              "url": "https://techcrunch.com/2026/12/11/spacex-inspired-heat-pump-startup-raises-320m-to-cool-data-centers/"
+            },
+            {
+              "title": "DeepMind tests two machine-learning models for power grid congestion",
+              "url": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/"
+            }
+          ]
+        },
+        {
+          "slug": "agentic-ai",
+          "title": "Agentic AI papers",
+          "lang": "en",
+          "count": 0,
+          "path": "briefings/2026-12-13/agentic-ai.html",
+          "headlines": []
+        },
+        {
+          "slug": "spanish-startups",
+          "title": "Spanish startups",
+          "lang": "es",
+          "count": 1,
+          "path": "briefings/2026-12-13/spanish-startups.html",
+          "headlines": [
+            {
+              "title": "La madrileña AUMdrive capta 890.000 euros para ampliar sus previsiones de flujos de fondos",
+              "url": "https://www.webcapitalriesgo.com/aumdrive-cierra-una-ronda-de-e890-000-liderada-por-next-tier-para-anticipar-con-ia-los-flujos-de-capital-en-fondos-de-inversion/"
+            }
+          ]
+        },
+        {
+          "slug": "podcasts",
+          "title": "Podcasts",
+          "lang": "en",
+          "count": 0,
+          "path": "briefings/2026-12-13/podcasts.html",
+          "headlines": []
+        }
+      ]
+    },
     {
       "date": "2026-12-11",
       "published_at": "2026-12-11T11:00:04Z",
