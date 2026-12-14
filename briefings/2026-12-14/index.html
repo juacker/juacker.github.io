@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <title>Daily briefing · Monday 14 December 2026 · Juan Cañete</title>
+  <meta name="description" content="Daily briefing of Monday 14 December 2026: 20 items across 5 subjects.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://juacker.github.io/briefings/2026-12-14/">
+  <meta property="og:site_name" content="Juan Cañete">
+  <meta property="og:title" content="Daily briefing · Monday 14 December 2026">
+  <meta property="og:description" content="Daily briefing of Monday 14 December 2026: 20 items across 5 subjects.">
+  <meta property="og:image" content="https://juacker.github.io/assets/social-card.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Daily briefing · Monday 14 December 2026">
+  <meta name="twitter:description" content="Daily briefing of Monday 14 December 2026: 20 items across 5 subjects.">
+  <meta name="twitter:image" content="https://juacker.github.io/assets/social-card.png">
+  <link rel="icon" type="image/svg+xml" href="../../favicon.svg">
+  <link rel="stylesheet" href="../../assets/site.css?v=5">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="wrap site-header__inner">
+      <a class="site-header__brand" href="../../">Juan Cañete</a>
+      <nav class="site-nav" aria-label="Main">
+        <ul role="list">
+          <li><a href="../../briefings/">Briefings</a></li>
+          <li><a href="../../cv.html">CV</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" class="briefing briefing--edition">
+    <header class="briefing__head">
+      <p class="briefing__eyebrow"><a href="../">All briefings</a> / Daily briefing</p>
+      <h1 class="briefing__title">Monday 14 December 2026</h1>
+      <p class="briefing__meta">20 items · 5 subjects · Coverage window 13 Dec 2026 10:56:23 UTC to 14 Dec 2026 11:00:01 UTC (24:03:38)</p>
+      <nav class="edition-toc" aria-label="Subjects in this edition">
+        <ul role="list">
+          <li><a href="#observability">Observability <span class="edition-toc__count">8<span class="visually-hidden"> items</span></span></a></li>
+          <li><a href="#ai">AI industry &amp; research <span class="edition-toc__count">1<span class="visually-hidden"> item</span></span></a></li>
+          <li><a href="#agentic-ai">Agentic AI papers <span class="edition-toc__count">8<span class="visually-hidden"> items</span></span></a></li>
+          <li><a href="#spanish-startups">Spanish startups <span class="lang-badge" aria-hidden="true">ES</span><span class="visually-hidden"> (in Spanish)</span> <span class="edition-toc__count">2<span class="visually-hidden"> items</span></span></a></li>
+          <li><a href="#podcasts">Podcasts <span class="edition-toc__count">1<span class="visually-hidden"> item</span></span></a></li>
+        </ul>
+      </nav>
+    </header>
+    <div class="briefing__subjects">
+      <section class="subject" id="observability" aria-labelledby="observability-title">
+        <h2 class="subject__title" id="observability-title">Observability</h2>
+        <p class="subject__meta">8 items</p>
+        <ul class="subject__items" role="list">
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://github.com/open-telemetry/opentelemetry-dotnet/releases/tag/core-1.22.0">OpenTelemetry .NET 1.22 changes baggage and export behavior</a></h3>
+            <p class="subject__source">OpenTelemetry .NET 1.22.0, 14 Dec 2026</p>
+            <p class="subject__summary">With the default context carrier, baggage now flows into child contexts as a snapshot. The simple OTLP processor exports spans and logs asynchronously through a bounded queue. The release removes the deprecated Zipkin exporter from the core package set and splits oversized OTLP metric batches to fit the configured request limit.</p>
+          </li>
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://github.com/prometheus/prometheus/pull/20819">Prometheus adds gzip and Zstandard to its Remote Write 2.0 receiver</a></h3>
+            <p class="subject__source">Prometheus PR #20819, merged 14 Dec 2026</p>
+            <p class="subject__summary">The receiver accepts gzip and Zstandard alongside Snappy for Remote Write 2.0 release candidate 7. Remote Write 1.0 continues to accept Snappy only.</p>
+          </li>
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://github.com/jaegertracing/jaeger/pull/10450">Jaeger changes which remote-storage write errors it retries</a></h3>
+            <p class="subject__source">Jaeger PR #10450, merged 13 Dec 2026</p>
+            <p class="subject__summary">By default, the exporter now treats invalid arguments and resource-exhausted responses without retry guidance as permanent errors. A backend that reports temporary overload without gRPC RetryInfo can therefore cause a batch to be dropped on the first attempt.</p>
+          </li>
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://github.com/jaegertracing/jaeger/pull/10203">Jaeger adds full-text and event predicates to ClickHouse trace filters</a></h3>
+            <p class="subject__source">Jaeger PRs #10203 and #10200, merged 13 Dec 2026</p>
+            <p class="subject__summary">Structured filters can match words or phrases in string attributes and require several conditions to hold on the same span event or link. ClickHouse tokenizes the stored text at query time.</p>
+          </li>
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://github.com/open-telemetry/opentelemetry-collector-contrib/pull/53854">OpenTelemetry updates Kubernetes memory metrics in the kubeletstats receiver</a></h3>
+            <p class="subject__source">OpenTelemetry Collector Contrib PR #53854, merged 14 Dec 2026</p>
+            <p class="subject__summary">The opt-in Kubernetes semantics migration now emits eight pod and node memory metrics as integer UpDownCounter sums under their existing names. The default configuration still emits gauges.</p>
+          </li>
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://github.com/grafana/loki/pull/27153">Loki corrects match-all selectors and coalesces metadata cache reads</a></h3>
+            <p class="subject__source">Grafana Loki PRs #27153 and #27049, merged 14 Dec 2026</p>
+            <p class="subject__summary">Data-object queries now retain streams that lack a label when a match-all regex selects that label, aligning results with the chunk path. Concurrent requests for the same object metadata share a cache lookup and, on a miss, a load.</p>
+          </li>
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://github.com/openobserve/openobserve/pull/17877">OpenObserve adds telemetry drop-rule previews and checks</a></h3>
+            <p class="subject__source">OpenObserve PRs #17877 and #17946, merged 14 Dec 2026</p>
+            <p class="subject__summary">Telemetry Advisor adds drop rules for matching log rows, unused log fields and whole metrics, with dependency checks before applying a rule. The companion migration enforces one enabled user real-time pipeline per source stream.</p>
+          </li>
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://github.com/grafana/alloy/pull/7878">Grafana Alloy adds syntax-only configuration validation</a></h3>
+            <p class="subject__source">Grafana Alloy PR #7878, merged 14 Dec 2026</p>
+            <p class="subject__summary">The validate command gains a syntax mode that checks whether configuration parses. Full validation remains the default.</p>
+          </li>
+        </ul>
+      </section>
+      <section class="subject" id="ai" aria-labelledby="ai-title">
+        <h2 class="subject__title" id="ai-title">AI industry &amp; research</h2>
+        <p class="subject__meta">1 item</p>
+        <ul class="subject__items" role="list">
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://tech.eu/2026/12/14/pulposemi-raises-105m-to-cut-power-delivery-losses-in-ai-data-centres-by-over-50/">PulpoSemi raises $10.5 million for AI processor power delivery</a></h3>
+            <p class="subject__source">Tech.eu, 14 Dec 2026</p>
+            <p class="subject__summary">ArcTern Ventures led the round, with participation from UMC Capital, Foothill Ventures, WakeUp Capital and Silicon Catalyst Ventures. The Irish chip company is developing voltage-regulator chiplets that move power conversion closer to AI processors.</p>
+          </li>
+        </ul>
+      </section>
+      <section class="subject" id="agentic-ai" aria-labelledby="agentic-ai-title">
+        <h2 class="subject__title" id="agentic-ai-title">Agentic AI papers</h2>
+        <p class="subject__meta">8 items</p>
+        <ul class="subject__items" role="list">
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://arxiv.org/abs/2612.17637">ToolVisor isolates tentative writes during agent tool use</a></h3><small class="zotero-label">Added to Zotero</small>
+            <p class="subject__source">arXiv, announced 14 Dec 2026</p>
+            <p class="subject__summary">Microsoft’s system holds tentative writes in a private session and lets later calls see their modeled effects. In the authors’ 600-task AutomationBench comparison, first-attempt success rose from 48.6% with immediate commitment at each write to 77.0% with virtualization.</p>
+          </li>
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://arxiv.org/abs/2612.18117">Beyond Recall tests agent memory across multimodal sessions</a></h3>
+            <p class="subject__source">arXiv, announced 14 Dec 2026</p>
+            <p class="subject__summary">The benchmark has 1,269 questions that require evidence from images, videos or PDFs across sessions. Evaluated retrieval and memory systems had complete evidence in 70.0% of cases on average, with 40.7% answer accuracy on those cases.</p>
+          </li>
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://arxiv.org/abs/2612.17451">Partial-order skills let agents reuse procedures with flexible action ordering</a></h3>
+            <p class="subject__source">arXiv, announced 14 Dec 2026</p>
+            <p class="subject__summary">The authors learn precedence constraints from action-labeled traces. On 120 paired synthetic retail tasks, an executor using the learned skills used 86.97% fewer online tokens than a stepwise agent while meeting the prespecified success margin.</p>
+          </li>
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://arxiv.org/abs/2612.17924">FABLoc detects multi-agent failures during execution and traces them back</a></h3>
+            <p class="subject__source">arXiv, announced 14 Dec 2026</p>
+            <p class="subject__summary">The method raises an alarm from a partial trajectory and then looks backward to identify the likely error. The paper reports a 7.89-point gain in exact F1 over AgentForesight-7B on AFTraj-2K.</p>
+          </li>
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://arxiv.org/abs/2612.18837">Agent privacy study measures permitted disclosure alongside leakage</a></h3>
+            <p class="subject__source">arXiv, announced 14 Dec 2026</p>
+            <p class="subject__summary">Across 182 ConVerse cases, the configuration with the lowest measured leakage withheld the requested information in half of the cases counted as successful defenses. The authors propose scoring allowed disclosure separately.</p>
+          </li>
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://arxiv.org/abs/2612.17436">Decision Span measures serial generation depth in agent systems</a></h3>
+            <p class="subject__source">arXiv, announced 14 Dec 2026</p>
+            <p class="subject__summary">The metric counts generated tokens along the longest dependency path before a decision, accounting for parallel branches. On MATH-500, the authors report that parallel sampling matched serial accuracy with 4.4 times lower span and no extra work.</p>
+          </li>
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://arxiv.org/abs/2612.17463">A controller weighs when recurring agent tasks justify building a tool</a></h3>
+            <p class="subject__source">arXiv, announced 14 Dec 2026</p>
+            <p class="subject__summary">The policy estimates task recurrence and tool quality before spending the upfront cost of building a reusable tool. In an API-migration benchmark, it lowered modeled cost by 6.7% relative to building on first occurrence over 200 task sequences.</p>
+          </li>
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://arxiv.org/abs/2612.18128">VEL trains agents on verified progress across repeated attempts</a></h3>
+            <p class="subject__source">arXiv, announced 14 Dec 2026</p>
+            <p class="subject__summary">The method rewards measurable progress between attempts at the same task and lets an agent reuse distilled experience. Across four benchmarks, the paper reports average relative improvement of 49.3% from the first to the third attempt.</p>
+          </li>
+        </ul>
+      </section>
+      <section class="subject" id="spanish-startups" aria-labelledby="spanish-startups-title">
+        <h2 class="subject__title" id="spanish-startups-title">Spanish startups</h2>
+        <p class="subject__meta">2 items · In Spanish</p>
+        <ul class="subject__items" role="list" lang="es">
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://www.expansion.com/empresas/distribucion/2026/12/14/dimas-gimeno-lanza-ronda-30-millones-euros-crecer-wow.html">Wow abre una ronda de hasta 30 millones de euros para financiar su expansión</a></h3>
+            <p class="subject__source">Expansión, 14 dic 2026</p>
+            <p class="subject__summary">La empresa de Dimas Gimeno ha encargado el proceso a Implica Corporate Finance. Los planes incluyen abrir su primera tienda en Barcelona, expandirse en Europa y Latinoamérica y lanzar una plataforma de venta para marcas.</p>
+          </li>
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://elreferente.es/startups/internxt-factura-mas-de-12-millones-de-euros-unicamente-en-el-mes-de-noviembre-y-supera-en-un-solo-mes-los-ingresos-de-todo-el-tercer-trimestre/">Internxt comunica 1,2 millones de euros de facturación neta en noviembre</a></h3>
+            <p class="subject__source">El Referente, 14 dic 2026</p>
+            <p class="subject__summary">La compañía valenciana de almacenamiento en la nube situó su facturación neta de noviembre por encima del millón de euros comunicado para todo el tercer trimestre. Internxt atribuyó parte del crecimiento a sus acuerdos con proveedores de servicios gestionados e integradores.</p>
+          </li>
+        </ul>
+      </section>
+      <section class="subject" id="podcasts" aria-labelledby="podcasts-title">
+        <h2 class="subject__title" id="podcasts-title">Podcasts</h2>
+        <p class="subject__meta">1 item</p>
+        <ul class="subject__items" role="list">
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://www.youtube.com/watch?v=c6005rsvdAg">How Silicon Valley Fakes Its Numbers — Jessy Huang</a></h3>
+            <p class="subject__source">Latent Space, 13 Dec 2026</p>
+            <p class="subject__summary">Jessy Huang joins the Latent Space podcast to discuss how startup revenue and valuation figures can mislead. The conversation covers why engineers considering a job should ask about recurring revenue, cash received and margins.</p>
+          </li>
+        </ul>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <h2 class="visually-hidden">Contact</h2>
+      <ul role="list">
+        <li><a href="../../">Home</a></li>
+        <li><a href="mailto:juacker@komlog.org">juacker@komlog.org</a></li>
+        <li><a href="https://github.com/juacker">GitHub</a></li>
+        <li><a href="https://linkedin.com/in/juacker">LinkedIn</a></li>
+      </ul>
+    </div>
+  </footer>
+</body>
+</html>

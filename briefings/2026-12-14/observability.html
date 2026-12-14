@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <title>Observability · Monday 14 December 2026 · Juan Cañete</title>
+  <meta name="description" content="Observability — 8 items from the daily briefing of Monday 14 December 2026.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://juacker.github.io/briefings/2026-12-14/observability.html">
+  <meta property="og:site_name" content="Juan Cañete">
+  <meta property="og:title" content="Observability · Monday 14 December 2026">
+  <meta property="og:description" content="Observability — 8 items from the daily briefing of Monday 14 December 2026.">
+  <meta property="og:image" content="https://juacker.github.io/assets/social-card.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Observability · Monday 14 December 2026">
+  <meta name="twitter:description" content="Observability — 8 items from the daily briefing of Monday 14 December 2026.">
+  <meta name="twitter:image" content="https://juacker.github.io/assets/social-card.png">
+  <link rel="icon" type="image/svg+xml" href="../../favicon.svg">
+  <link rel="stylesheet" href="../../assets/site.css?v=5">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="wrap site-header__inner">
+      <a class="site-header__brand" href="../../">Juan Cañete</a>
+      <nav class="site-nav" aria-label="Main">
+        <ul role="list">
+          <li><a href="../../briefings/">Briefings</a></li>
+          <li><a href="../../cv.html">CV</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" class="briefing briefing--subject">
+    <header class="briefing__head">
+      <p class="briefing__eyebrow"><a href="index.html#observability">← Full edition</a> · Daily briefing</p>
+      <h1 class="briefing__title">Observability</h1>
+      <p class="briefing__meta">8 items · English · Coverage window 13 Dec 2026 10:56:23 UTC to 14 Dec 2026 11:00:01 UTC (24:03:38)</p>
+    </header>
+    <section class="briefing__subjects" aria-label="Stories">
+      <article class="subject">
+        <h2 class="subject__title">Stories</h2>
+        <ul class="subject__items" role="list">
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://github.com/open-telemetry/opentelemetry-dotnet/releases/tag/core-1.22.0">OpenTelemetry .NET 1.22 changes baggage and export behavior</a></h3>
+            <p class="subject__source">OpenTelemetry .NET 1.22.0, 14 Dec 2026</p>
+            <p class="subject__summary">With the default context carrier, baggage now flows into child contexts as a snapshot. The simple OTLP processor exports spans and logs asynchronously through a bounded queue. The release removes the deprecated Zipkin exporter from the core package set and splits oversized OTLP metric batches to fit the configured request limit.</p>
+          </li>
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://github.com/prometheus/prometheus/pull/20819">Prometheus adds gzip and Zstandard to its Remote Write 2.0 receiver</a></h3>
+            <p class="subject__source">Prometheus PR #20819, merged 14 Dec 2026</p>
+            <p class="subject__summary">The receiver accepts gzip and Zstandard alongside Snappy for Remote Write 2.0 release candidate 7. Remote Write 1.0 continues to accept Snappy only.</p>
+          </li>
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://github.com/jaegertracing/jaeger/pull/10450">Jaeger changes which remote-storage write errors it retries</a></h3>
+            <p class="subject__source">Jaeger PR #10450, merged 13 Dec 2026</p>
+            <p class="subject__summary">By default, the exporter now treats invalid arguments and resource-exhausted responses without retry guidance as permanent errors. A backend that reports temporary overload without gRPC RetryInfo can therefore cause a batch to be dropped on the first attempt.</p>
+          </li>
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://github.com/jaegertracing/jaeger/pull/10203">Jaeger adds full-text and event predicates to ClickHouse trace filters</a></h3>
+            <p class="subject__source">Jaeger PRs #10203 and #10200, merged 13 Dec 2026</p>
+            <p class="subject__summary">Structured filters can match words or phrases in string attributes and require several conditions to hold on the same span event or link. ClickHouse tokenizes the stored text at query time.</p>
+          </li>
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://github.com/open-telemetry/opentelemetry-collector-contrib/pull/53854">OpenTelemetry updates Kubernetes memory metrics in the kubeletstats receiver</a></h3>
+            <p class="subject__source">OpenTelemetry Collector Contrib PR #53854, merged 14 Dec 2026</p>
+            <p class="subject__summary">The opt-in Kubernetes semantics migration now emits eight pod and node memory metrics as integer UpDownCounter sums under their existing names. The default configuration still emits gauges.</p>
+          </li>
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://github.com/grafana/loki/pull/27153">Loki corrects match-all selectors and coalesces metadata cache reads</a></h3>
+            <p class="subject__source">Grafana Loki PRs #27153 and #27049, merged 14 Dec 2026</p>
+            <p class="subject__summary">Data-object queries now retain streams that lack a label when a match-all regex selects that label, aligning results with the chunk path. Concurrent requests for the same object metadata share a cache lookup and, on a miss, a load.</p>
+          </li>
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://github.com/openobserve/openobserve/pull/17877">OpenObserve adds telemetry drop-rule previews and checks</a></h3>
+            <p class="subject__source">OpenObserve PRs #17877 and #17946, merged 14 Dec 2026</p>
+            <p class="subject__summary">Telemetry Advisor adds drop rules for matching log rows, unused log fields and whole metrics, with dependency checks before applying a rule. The companion migration enforces one enabled user real-time pipeline per source stream.</p>
+          </li>
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://github.com/grafana/alloy/pull/7878">Grafana Alloy adds syntax-only configuration validation</a></h3>
+            <p class="subject__source">Grafana Alloy PR #7878, merged 14 Dec 2026</p>
+            <p class="subject__summary">The validate command gains a syntax mode that checks whether configuration parses. Full validation remains the default.</p>
+          </li>
+        </ul>
+      </article>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <h2 class="visually-hidden">Contact</h2>
+      <ul role="list">
+        <li><a href="../../">Home</a></li>
+        <li><a href="mailto:juacker@komlog.org">juacker@komlog.org</a></li>
+        <li><a href="https://github.com/juacker">GitHub</a></li>
+        <li><a href="https://linkedin.com/in/juacker">LinkedIn</a></li>
+      </ul>
+    </div>
+  </footer>
+</body>
+</html>

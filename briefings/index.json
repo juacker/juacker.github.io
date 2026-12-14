@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T11:20:40Z",
+  "generated_at": "2026-12-14T11:20:15Z",
   "subjects": [
     {
       "slug": "observability",
@@ -28,6 +28,144 @@
     }
   ],
   "editions": [
+    {
+      "date": "2026-12-14",
+      "published_at": "2026-12-14T11:00:01Z",
+      "window": {
+        "start": "2026-12-13T10:56:23Z",
+        "end": "2026-12-14T11:00:01Z",
+        "duration": "24:03:38"
+      },
+      "path": "briefings/2026-12-14/index.html",
+      "total_items": 20,
+      "subjects": [
+        {
+          "slug": "observability",
+          "title": "Observability",
+          "lang": "en",
+          "count": 8,
+          "path": "briefings/2026-12-14/observability.html",
+          "headlines": [
+            {
+              "title": "OpenTelemetry .NET 1.22 changes baggage and export behavior",
+              "url": "https://github.com/open-telemetry/opentelemetry-dotnet/releases/tag/core-1.22.0"
+            },
+            {
+              "title": "Prometheus adds gzip and Zstandard to its Remote Write 2.0 receiver",
+              "url": "https://github.com/prometheus/prometheus/pull/20819"
+            },
+            {
+              "title": "Jaeger changes which remote-storage write errors it retries",
+              "url": "https://github.com/jaegertracing/jaeger/pull/10450"
+            },
+            {
+              "title": "Jaeger adds full-text and event predicates to ClickHouse trace filters",
+              "url": "https://github.com/jaegertracing/jaeger/pull/10203"
+            },
+            {
+              "title": "OpenTelemetry updates Kubernetes memory metrics in the kubeletstats receiver",
+              "url": "https://github.com/open-telemetry/opentelemetry-collector-contrib/pull/53854"
+            },
+            {
+              "title": "Loki corrects match-all selectors and coalesces metadata cache reads",
+              "url": "https://github.com/grafana/loki/pull/27153"
+            },
+            {
+              "title": "OpenObserve adds telemetry drop-rule previews and checks",
+              "url": "https://github.com/openobserve/openobserve/pull/17877"
+            },
+            {
+              "title": "Grafana Alloy adds syntax-only configuration validation",
+              "url": "https://github.com/grafana/alloy/pull/7878"
+            }
+          ]
+        },
+        {
+          "slug": "ai",
+          "title": "AI industry & research",
+          "lang": "en",
+          "count": 1,
+          "path": "briefings/2026-12-14/ai.html",
+          "headlines": [
+            {
+              "title": "PulpoSemi raises $10.5 million for AI processor power delivery",
+              "url": "https://tech.eu/2026/12/14/pulposemi-raises-105m-to-cut-power-delivery-losses-in-ai-data-centres-by-over-50/"
+            }
+          ]
+        },
+        {
+          "slug": "agentic-ai",
+          "title": "Agentic AI papers",
+          "lang": "en",
+          "count": 8,
+          "path": "briefings/2026-12-14/agentic-ai.html",
+          "headlines": [
+            {
+              "title": "ToolVisor isolates tentative writes during agent tool use",
+              "url": "https://arxiv.org/abs/2612.17637"
+            },
+            {
+              "title": "Beyond Recall tests agent memory across multimodal sessions",
+              "url": "https://arxiv.org/abs/2612.18117"
+            },
+            {
+              "title": "Partial-order skills let agents reuse procedures with flexible action ordering",
+              "url": "https://arxiv.org/abs/2612.17451"
+            },
+            {
+              "title": "FABLoc detects multi-agent failures during execution and traces them back",
+              "url": "https://arxiv.org/abs/2612.17924"
+            },
+            {
+              "title": "Agent privacy study measures permitted disclosure alongside leakage",
+              "url": "https://arxiv.org/abs/2612.18837"
+            },
+            {
+              "title": "Decision Span measures serial generation depth in agent systems",
+              "url": "https://arxiv.org/abs/2612.17436"
+            },
+            {
+              "title": "A controller weighs when recurring agent tasks justify building a tool",
+              "url": "https://arxiv.org/abs/2612.17463"
+            },
+            {
+              "title": "VEL trains agents on verified progress across repeated attempts",
+              "url": "https://arxiv.org/abs/2612.18128"
+            }
+          ]
+        },
+        {
+          "slug": "spanish-startups",
+          "title": "Spanish startups",
+          "lang": "es",
+          "count": 2,
+          "path": "briefings/2026-12-14/spanish-startups.html",
+          "headlines": [
+            {
+              "title": "Wow abre una ronda de hasta 30 millones de euros para financiar su expansión",
+              "url": "https://www.expansion.com/empresas/distribucion/2026/12/14/dimas-gimeno-lanza-ronda-30-millones-euros-crecer-wow.html"
+            },
+            {
+              "title": "Internxt comunica 1,2 millones de euros de facturación neta en noviembre",
+              "url": "https://elreferente.es/startups/internxt-factura-mas-de-12-millones-de-euros-unicamente-en-el-mes-de-noviembre-y-supera-en-un-solo-mes-los-ingresos-de-todo-el-tercer-trimestre/"
+            }
+          ]
+        },
+        {
+          "slug": "podcasts",
+          "title": "Podcasts",
+          "lang": "en",
+          "count": 1,
+          "path": "briefings/2026-12-14/podcasts.html",
+          "headlines": [
+            {
+              "title": "How Silicon Valley Fakes Its Numbers — Jessy Huang",
+              "url": "https://www.youtube.com/watch?v=c6005rsvdAg"
+            }
+          ]
+        }
+      ]
+    },
     {
       "date": "2026-12-13",
       "published_at": "2026-12-13T10:56:23Z",
