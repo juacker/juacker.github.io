@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <title>Observability · Tuesday 15 December 2026 · Juan Cañete</title>
+  <meta name="description" content="Observability — 8 items from the daily briefing of Tuesday 15 December 2026.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://juacker.github.io/briefings/2026-12-15/observability.html">
+  <meta property="og:site_name" content="Juan Cañete">
+  <meta property="og:title" content="Observability · Tuesday 15 December 2026">
+  <meta property="og:description" content="Observability — 8 items from the daily briefing of Tuesday 15 December 2026.">
+  <meta property="og:image" content="https://juacker.github.io/assets/social-card.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Observability · Tuesday 15 December 2026">
+  <meta name="twitter:description" content="Observability — 8 items from the daily briefing of Tuesday 15 December 2026.">
+  <meta name="twitter:image" content="https://juacker.github.io/assets/social-card.png">
+  <link rel="icon" type="image/svg+xml" href="../../favicon.svg">
+  <link rel="stylesheet" href="../../assets/site.css?v=5">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="wrap site-header__inner">
+      <a class="site-header__brand" href="../../">Juan Cañete</a>
+      <nav class="site-nav" aria-label="Main">
+        <ul role="list">
+          <li><a href="../../briefings/">Briefings</a></li>
+          <li><a href="../../cv.html">CV</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" class="briefing briefing--subject">
+    <header class="briefing__head">
+      <p class="briefing__eyebrow"><a href="index.html#observability">← Full edition</a> · Daily briefing</p>
+      <h1 class="briefing__title">Observability</h1>
+      <p class="briefing__meta">8 items · English · Coverage window 14 Dec 2026 11:00:01 UTC to 15 Dec 2026 11:00:01 UTC (24:00:00)</p>
+    </header>
+    <section class="briefing__subjects" aria-label="Stories">
+      <article class="subject">
+        <h2 class="subject__title">Stories</h2>
+        <ul class="subject__items" role="list">
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://github.com/grafana/alloy/releases/tag/v1.23.0">Grafana Alloy 1.23 changes Collector defaults and Remote Write metrics</a></h3>
+            <p class="subject__source">Grafana Alloy 1.23.0, 14 Dec 2026</p>
+            <p class="subject__summary">Several embedded OpenTelemetry receivers now reject configurations that disable HTTP keep-alives, and the Fluent Forward receiver defaults to 100 connections. Remote Write 2.0 queues stop exposing four metadata counters that Remote Write 1.0 queues still report.</p>
+          </li>
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://github.com/open-telemetry/semantic-conventions/releases/tag/v1.46.0">OpenTelemetry semantic conventions 1.46 updates ASP.NET identity and EKS signals</a></h3>
+            <p class="subject__source">OpenTelemetry Semantic Conventions 1.46.0, 14 Dec 2026</p>
+            <p class="subject__summary">The release aligns ASP.NET Core Identity attributes with the names emitted by ASP.NET Core 10.0 and replaces the AWS EKS entity with the Kubernetes cluster entity. It also stabilizes QUERY as a value of the HTTP request method attribute.</p>
+          </li>
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://github.com/SigNoz/signoz/releases/tag/v0.154.1">SigNoz 0.154.1 brings dashboards to more pages</a></h3>
+            <p class="subject__source">SigNoz 0.154.1, 15 Dec 2026</p>
+            <p class="subject__summary">The release lets any page host a dashboard and shows cost breakdowns within the dashboard container. It also adds a feature flag for rejecting invalid ClickHouse SQL in the querier.</p>
+          </li>
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://github.com/open-telemetry/opentelemetry-collector/pull/16414">OpenTelemetry Collector merges a proposal to make unstable features opt-in</a></h3>
+            <p class="subject__source">OpenTelemetry Collector RFC, merged 14 Dec 2026</p>
+            <p class="subject__summary">The proposal would change Collector policy and startup behavior so users explicitly enable unstable components and features. The merge lands the design document.</p>
+          </li>
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://github.com/netdata/netdata/pull/25440">Netdata will ship experimental collection failover on Linux and Windows</a></h3>
+            <p class="subject__source">Netdata PR #25440, merged 14 Dec 2026</p>
+            <p class="subject__summary">The experimental plugin is included by default in Linux and Windows builds. In a configured high-availability group, one agent runs each shared collection job and another can take over when it stops.</p>
+          </li>
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://github.com/openobserve/openobserve/pull/17852">OpenObserve adds field-first search across log streams</a></h3>
+            <p class="subject__source">OpenObserve PR #17852, merged 15 Dec 2026</p>
+            <p class="subject__summary">The log search dialog finds readable streams that contain all selected fields before users choose which streams to query. It can show the generated SQL across the selected streams.</p>
+          </li>
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://github.com/grafana/loki/releases/tag/v4.0.0-rc.7">Loki 4.0 release candidate adds configurable Kafka SASL</a></h3>
+            <p class="subject__source">Grafana Loki 4.0.0-rc.7, 14 Dec 2026</p>
+            <p class="subject__summary">The release candidate lets operators configure the Kafka SASL mechanism. It also applies the shared filesystem chunks directory to object-store configuration and fixes nondeterministic ingester flushes.</p>
+          </li>
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://github.com/grafana/grafana/pull/140118">Grafana lets editors start quick panel changes from dashboard view mode</a></h3>
+            <p class="subject__source">Grafana PR #140118, merged 15 Dec 2026</p>
+            <p class="subject__summary">With both relevant feature flags enabled, dashboard editors can open quick edits from supported panels. The first actual change enters edit mode and can be undone or saved like other dashboard edits.</p>
+          </li>
+        </ul>
+      </article>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <h2 class="visually-hidden">Contact</h2>
+      <ul role="list">
+        <li><a href="../../">Home</a></li>
+        <li><a href="mailto:juacker@komlog.org">juacker@komlog.org</a></li>
+        <li><a href="https://github.com/juacker">GitHub</a></li>
+        <li><a href="https://linkedin.com/in/juacker">LinkedIn</a></li>
+      </ul>
+    </div>
+  </footer>
+</body>
+</html>

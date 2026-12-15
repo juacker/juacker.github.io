@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T11:20:15Z",
+  "generated_at": "2026-12-15T11:13:30Z",
   "subjects": [
     {
       "slug": "observability",
@@ -28,6 +28,196 @@
     }
   ],
   "editions": [
+    {
+      "date": "2026-12-15",
+      "published_at": "2026-12-15T11:00:01Z",
+      "window": {
+        "start": "2026-12-14T11:00:01Z",
+        "end": "2026-12-15T11:00:01Z",
+        "duration": "24:00:00"
+      },
+      "path": "briefings/2026-12-15/index.html",
+      "total_items": 33,
+      "subjects": [
+        {
+          "slug": "observability",
+          "title": "Observability",
+          "lang": "en",
+          "count": 8,
+          "path": "briefings/2026-12-15/observability.html",
+          "headlines": [
+            {
+              "title": "Grafana Alloy 1.23 changes Collector defaults and Remote Write metrics",
+              "url": "https://github.com/grafana/alloy/releases/tag/v1.23.0"
+            },
+            {
+              "title": "OpenTelemetry semantic conventions 1.46 updates ASP.NET identity and EKS signals",
+              "url": "https://github.com/open-telemetry/semantic-conventions/releases/tag/v1.46.0"
+            },
+            {
+              "title": "SigNoz 0.154.1 brings dashboards to more pages",
+              "url": "https://github.com/SigNoz/signoz/releases/tag/v0.154.1"
+            },
+            {
+              "title": "OpenTelemetry Collector merges a proposal to make unstable features opt-in",
+              "url": "https://github.com/open-telemetry/opentelemetry-collector/pull/16414"
+            },
+            {
+              "title": "Netdata will ship experimental collection failover on Linux and Windows",
+              "url": "https://github.com/netdata/netdata/pull/25440"
+            },
+            {
+              "title": "OpenObserve adds field-first search across log streams",
+              "url": "https://github.com/openobserve/openobserve/pull/17852"
+            },
+            {
+              "title": "Loki 4.0 release candidate adds configurable Kafka SASL",
+              "url": "https://github.com/grafana/loki/releases/tag/v4.0.0-rc.7"
+            },
+            {
+              "title": "Grafana lets editors start quick panel changes from dashboard view mode",
+              "url": "https://github.com/grafana/grafana/pull/140118"
+            }
+          ]
+        },
+        {
+          "slug": "ai",
+          "title": "AI industry & research",
+          "lang": "en",
+          "count": 7,
+          "path": "briefings/2026-12-15/ai.html",
+          "headlines": [
+            {
+              "title": "Google rolls out a free Gemini agent in four countries",
+              "url": "https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent/"
+            },
+            {
+              "title": "Perplexity discloses a funding round at a $35 billion valuation",
+              "url": "https://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia/"
+            },
+            {
+              "title": "OpenAI rolls out voice-controlled desktop use with Skydive",
+              "url": "https://openai.com/index/meet-skydive"
+            },
+            {
+              "title": "DeepSeek updates V4.1 Flash with parallel tool calls",
+              "url": "https://the-decoder.com/deepseeks-v4-1-flash-1214-update-speeds-up-agents-with-parallel-tool-calls-and-expanded-computer-control/"
+            },
+            {
+              "title": "South Korea unveils a free AI service using domestic models",
+              "url": "https://the-decoder.com/south-korea-launches-free-government-backed-ai-service-to-rival-chatgpt/"
+            },
+            {
+              "title": "Calcore raises €31 million to build AI data centers at sites with available power",
+              "url": "https://tech.eu/2026/12/15/calcore-raises-eur31m-from-serena-and-impala-to-turn-europes-energy-into-ai-compute/"
+            },
+            {
+              "title": "Kara raises $8.2 million to develop diamond heat spreaders for AI chips",
+              "url": "https://techcrunch.com/2026/12/14/kara-raises-8-2m-to-cool-ai-chips-with-lab-grown-diamonds/"
+            }
+          ]
+        },
+        {
+          "slug": "agentic-ai",
+          "title": "Agentic AI papers",
+          "lang": "en",
+          "count": 8,
+          "path": "briefings/2026-12-15/agentic-ai.html",
+          "headlines": [
+            {
+              "title": "FIDA-Bench measures which deviations agents disclose to users",
+              "url": "https://arxiv.org/abs/2612.21511"
+            },
+            {
+              "title": "A context-compression benchmark measures evidence retention separately from answer quality",
+              "url": "https://arxiv.org/abs/2612.22551"
+            },
+            {
+              "title": "WhatsApp reports production results for its operations agent",
+              "url": "https://arxiv.org/abs/2612.21445"
+            },
+            {
+              "title": "ToolDerive retrieves tools based on missing execution prerequisites",
+              "url": "https://arxiv.org/abs/2612.22756"
+            },
+            {
+              "title": "HaltBench tests whether permission withdrawal survives agent retries",
+              "url": "https://arxiv.org/abs/2612.20191"
+            },
+            {
+              "title": "CommAudit traces instruction changes across agent handoffs",
+              "url": "https://arxiv.org/abs/2612.21020"
+            },
+            {
+              "title": "Researchers measure the energy cost of cached context in agent calls",
+              "url": "https://arxiv.org/abs/2612.20495"
+            },
+            {
+              "title": "PrefGUI tests whether mobile agents use information that fits user preferences",
+              "url": "https://arxiv.org/abs/2612.20095"
+            }
+          ]
+        },
+        {
+          "slug": "spanish-startups",
+          "title": "Spanish startups",
+          "lang": "es",
+          "count": 8,
+          "path": "briefings/2026-12-15/spanish-startups.html",
+          "headlines": [
+            {
+              "title": "Kibo Ventures cierra su cuarto fondo en 150 millones de euros",
+              "url": "https://elreferente.es/venture-capital/kibo-ventures-cierra-su-cuarto-fondo-en-150-millones-y-lanza-shira-para-invertir-en-startups-desde-la-fase-pre-seed/"
+            },
+            {
+              "title": "Zinco levanta 23 millones de euros en una serie A",
+              "url": "https://elreferente.es/inversiones/zinco-levanta-23-me-en-una-ronda-liderada-por-left-lane-capital/"
+            },
+            {
+              "title": "ZNEXT adquiere una participación mayoritaria en la andaluza STEMDO",
+              "url": "https://elreferente.es/startups/la-italiana-znext-desembarca-en-espana-con-la-compra-de-la-startup-andaluza-stemdo/"
+            },
+            {
+              "title": "Unicaja presenta Edge y prevé invertir hasta 60 millones de euros",
+              "url": "https://elreferente.es/venture-capital/unicaja-lanza-edge-y-preve-invertir-hasta-60-millones-en-startups-tecnologicas-durante-cinco-anos/"
+            },
+            {
+              "title": "BBVA Spark concede 3,5 millones de euros de financiación a BUSUP",
+              "url": "https://elreferente.es/inversiones/bbva-spark-financia-con-35-millones-de-euros-a-busup/"
+            },
+            {
+              "title": "NGL cierra una ronda de 2,6 millones de euros para su biomaterial",
+              "url": "https://elreferente.es/inversiones/ngl-cierra-una-ronda-de-26-millones-de-euros-para-llevar-su-biomaterial-premium-a-la-marroquineria-de-la-industria-del-lujo/"
+            },
+            {
+              "title": "Loud Intelligence capta 1,5 millones de euros para publicidad contextual",
+              "url": "https://elreferente.es/inversiones/loud-intelligence-levanta-15-millones-de-euros-en-una-ronda-liderada-por-encomenda-y-faraday/"
+            },
+            {
+              "title": "Danone Ventures invierte en la empresa española de tecnología sanitaria ARTIS",
+              "url": "https://elreferente.es/startups/artis-anuncia-una-inversion-de-danone-ventures/"
+            }
+          ]
+        },
+        {
+          "slug": "podcasts",
+          "title": "Podcasts",
+          "lang": "en",
+          "count": 2,
+          "path": "briefings/2026-12-15/podcasts.html",
+          "headlines": [
+            {
+              "title": "Python 3.15 and the Future of the Language",
+              "url": "https://softwareengineeringdaily.com/podcasts/python-3-15-and-the-future-of-the-language/"
+            },
+            {
+              "title": "Así venden las grandes tecnológicas sin contratar a miles de comerciales",
+              "url": "https://creators.spotify.com/pod/profile/itnig/episodes/As-venden-las-grandes-tecnolgicas-sin-contratar-a-miles-de-comerciales-e3u74do"
+            }
+          ]
+        }
+      ]
+    },
     {
       "date": "2026-12-14",
       "published_at": "2026-12-14T11:00:01Z",
