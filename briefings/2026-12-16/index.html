@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <title>Daily briefing · Wednesday 16 December 2026 · Juan Cañete</title>
+  <meta name="description" content="Daily briefing of Wednesday 16 December 2026: 29 items across 5 subjects.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://juacker.github.io/briefings/2026-12-16/">
+  <meta property="og:site_name" content="Juan Cañete">
+  <meta property="og:title" content="Daily briefing · Wednesday 16 December 2026">
+  <meta property="og:description" content="Daily briefing of Wednesday 16 December 2026: 29 items across 5 subjects.">
+  <meta property="og:image" content="https://juacker.github.io/assets/social-card.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Daily briefing · Wednesday 16 December 2026">
+  <meta name="twitter:description" content="Daily briefing of Wednesday 16 December 2026: 29 items across 5 subjects.">
+  <meta name="twitter:image" content="https://juacker.github.io/assets/social-card.png">
+  <link rel="icon" type="image/svg+xml" href="../../favicon.svg">
+  <link rel="stylesheet" href="../../assets/site.css?v=5">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="wrap site-header__inner">
+      <a class="site-header__brand" href="../../">Juan Cañete</a>
+      <nav class="site-nav" aria-label="Main">
+        <ul role="list">
+          <li><a href="../../briefings/">Briefings</a></li>
+          <li><a href="../../cv.html">CV</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" class="briefing briefing--edition">
+    <header class="briefing__head">
+      <p class="briefing__eyebrow"><a href="../">All briefings</a> / Daily briefing</p>
+      <h1 class="briefing__title">Wednesday 16 December 2026</h1>
+      <p class="briefing__meta">29 items · 5 subjects · Coverage window 15 Dec 2026 11:00:01 UTC to 16 Dec 2026 11:00:03 UTC (24:00:02)</p>
+      <nav class="edition-toc" aria-label="Subjects in this edition">
+        <ul role="list">
+          <li><a href="#observability">Observability <span class="edition-toc__count">8<span class="visually-hidden"> items</span></span></a></li>
+          <li><a href="#ai">AI industry &amp; research <span class="edition-toc__count">8<span class="visually-hidden"> items</span></span></a></li>
+          <li><a href="#agentic-ai">Agentic AI papers <span class="edition-toc__count">8<span class="visually-hidden"> items</span></span></a></li>
+          <li><a href="#spanish-startups">Spanish startups <span class="lang-badge" aria-hidden="true">ES</span><span class="visually-hidden"> (in Spanish)</span> <span class="edition-toc__count">2<span class="visually-hidden"> items</span></span></a></li>
+          <li><a href="#podcasts">Podcasts <span class="edition-toc__count">3<span class="visually-hidden"> items</span></span></a></li>
+        </ul>
+      </nav>
+    </header>
+    <div class="briefing__subjects">
+      <section class="subject" id="observability" aria-labelledby="observability-title">
+        <h2 class="subject__title" id="observability-title">Observability</h2>
+        <p class="subject__meta">8 items</p>
+        <ul class="subject__items" role="list">
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://github.com/open-telemetry/opentelemetry-specification/pull/5390">OpenTelemetry stabilizes metric start timestamps and its Prometheus pull exporter specification</a></h3>
+            <p class="subject__source">OpenTelemetry specification PRs #5390 and #5413, merged 15 Dec 2026</p>
+            <p class="subject__summary">The metrics SDK specification now marks start timestamps as stable. A separate merge stabilizes the Prometheus pull-exporter section implemented across six SDKs, while the separate metric-conversion section remains in development.</p>
+          </li>
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://github.com/grafana/loki/pull/27129">Loki can preload indexes before an index gateway reports ready</a></h3>
+            <p class="subject__source">Grafana Loki PR #27129, merged 15 Dec 2026</p>
+            <p class="subject__summary">Simple-mode gateways can wait for runtime overrides and load configured indexes before signaling readiness over HTTP or gRPC. Failed preloads are retried without holding up shutdown.</p>
+          </li>
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://github.com/grafana/grafana/pull/138956">Grafana can preserve rule order when importing Prometheus alerting groups</a></h3>
+            <p class="subject__source">Grafana PR #138956, merged 15 Dec 2026</p>
+            <p class="subject__summary">Behind a feature flag, the conversion API creates a rule sequence so recording rules run before alerts that depend on them. It validates every new or updated rule in a dry run before writing the import.</p>
+          </li>
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://github.com/jaegertracing/jaeger/pull/10514">Jaeger stops reading oversized traces during lookups by ID</a></h3>
+            <p class="subject__source">Jaeger PR #10514, merged 15 Dec 2026</p>
+            <p class="subject__summary">A single-trace lookup stops consuming storage chunks once truncation is established and still returns its warning. Storage errors encountered only beyond that point no longer affect the response.</p>
+          </li>
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://github.com/SigNoz/signoz/releases/tag/v0.155.0">SigNoz 0.155 adds permission controls for the workspace URL card</a></h3>
+            <p class="subject__source">SigNoz 0.155.0, 16 Dec 2026</p>
+            <p class="subject__summary">The release gates the settings card on deployment-host permissions and exposes those permissions in the role editor. It also fixes how telemetry metadata derives the key of a materialized column.</p>
+          </li>
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://github.com/openobserve/openobserve/pull/18046">OpenObserve can find an exact trace ID outside the selected time window</a></h3>
+            <p class="subject__source">OpenObserve PR #18046, merged 15 Dec 2026</p>
+            <p class="subject__summary">For a single trace-ID equality in Traces filter mode, the interface consults the existing time index and adjusts the window before querying. If the lookup fails or returns an incomplete match, it keeps the original window.</p>
+          </li>
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://github.com/open-telemetry/opentelemetry-collector-contrib/pull/53990">OpenTelemetry Collector Contrib adds its AWS ECS attributes processor to the distribution</a></h3>
+            <p class="subject__source">OpenTelemetry Collector Contrib PR #53990, merged 15 Dec 2026</p>
+            <p class="subject__summary">The AWS ECS attributes processor is now included in the Contrib distribution. Logs, metrics and traces were promoted to alpha, while profiles remain in development.</p>
+          </li>
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://github.com/grafana/tempo/pull/8513">Tempo CLI adds trace fingerprinting to offline Parquet rewrites</a></h3>
+            <p class="subject__source">Grafana Tempo PR #8513, merged 15 Dec 2026</p>
+            <p class="subject__summary">The rewrite command can compute or remove fingerprints and report output size, timing and accuracy. On five development blocks, fingerprints increased file size by 3–6% and rewrite time by 4–5%.</p>
+          </li>
+        </ul>
+      </section>
+      <section class="subject" id="ai" aria-labelledby="ai-title">
+        <h2 class="subject__title" id="ai-title">AI industry &amp; research</h2>
+        <p class="subject__meta">8 items</p>
+        <ul class="subject__items" role="list">
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://www.theverge.com/tech/1056950/nyt-google-ai-licensing-deal">The New York Times expands its Google deal to license content for AI</a></h3>
+            <p class="subject__source">The Verge, 15 Dec 2026</p>
+            <p class="subject__summary">The multiyear agreement allows Google to use Times content in its AI products, including summaries and excerpts. The companies did not disclose financial terms.</p>
+          </li>
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/">Google releases Gemini Decision 2 for multimodal scoring</a></h3>
+            <p class="subject__source">Google, 15 Dec 2026</p>
+            <p class="subject__summary">The model returns probability scores for predefined questions about text, images, audio, video or PDFs. It is available through the Gemini Decisions API in Google AI Studio and in public preview for Gemini business users.</p>
+          </li>
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://the-decoder.com/nvidia-halts-shipments-of-four-us-compliant-ai-chips-to-china/">Nvidia reportedly pauses shipments of several AI chips to China</a></h3>
+            <p class="subject__source">The Decoder, citing Reuters, 15 Dec 2026</p>
+            <p class="subject__summary">Reuters reported that Nvidia paused shipments of four products that comply with U.S. export rules and canceled planned December deliveries of the RTX Pro 5500. The report did not establish the reason or duration.</p>
+          </li>
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://siliconangle.com/2026/12/15/goodfire-bags-200m-in-funding-to-help-frontier-labs-understand-their-ai-models-behavior/">Goodfire raises $200 million for AI interpretability research</a></h3>
+            <p class="subject__source">SiliconANGLE, 16 Dec 2026</p>
+            <p class="subject__summary">NEA led the Series C, which valued Goodfire at $2.1 billion. The company studies internal model behavior and works with AI developers on safety evaluation.</p>
+          </li>
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://siliconangle.com/2026/12/15/ai-safety-specialist-irregular-closes-200m-investment/">Irregular raises $200 million at a $1.5 billion valuation</a></h3>
+            <p class="subject__source">SiliconANGLE, 15 Dec 2026</p>
+            <p class="subject__summary">Greenoaks led the Series B. Irregular builds controlled environments for AI developers to assess model behavior and evaluate safeguards.</p>
+          </li>
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://siliconangle.com/2026/12/15/ai-agent-swarm-startup-all-purpose-raises-180m-from-prominent-investors/">All Purpose discloses $180 million in funding across three rounds</a></h3>
+            <p class="subject__source">SiliconANGLE, 15 Dec 2026</p>
+            <p class="subject__summary">NEA led the latest Series A, and the reported valuation exceeds $1 billion. The company is developing systems that combine multiple AI agents, models and tools for enterprise workflows.</p>
+          </li>
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4/">Google releases Lyria 4 with section-level music editing</a></h3>
+            <p class="subject__source">Google DeepMind, 15 Dec 2026</p>
+            <p class="subject__summary">The model creates a structured song plan before generating audio. Users can supply recordings, revise sections or replace individual instrument tracks.</p>
+          </li>
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://the-decoder.com/kling-ai-launches-kling-4-5-preview-generating-45-second-ai-video-clips-in-one-pass/">Kling 4.5 Preview generates up to 45 seconds of video in one pass</a></h3>
+            <p class="subject__source">The Decoder, 15 Dec 2026</p>
+            <p class="subject__summary">Subscribers can use the preview on the web and desktop to generate video from text or images. The model also produces music, sound effects and synchronized dialogue.</p>
+          </li>
+        </ul>
+      </section>
+      <section class="subject" id="agentic-ai" aria-labelledby="agentic-ai-title">
+        <h2 class="subject__title" id="agentic-ai-title">Agentic AI papers</h2>
+        <p class="subject__meta">8 items</p>
+        <ul class="subject__items" role="list">
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://arxiv.org/abs/2612.22975">SafeRetry-Bench tests how agents recover from uncertain writes</a></h3><small class="zotero-label">Added to Zotero</small>
+            <p class="subject__source">arXiv, announced 16 Dec 2026</p>
+            <p class="subject__summary">Across 6,840 runs on a mock backend, record-level lookups kept duplicate writes to 0–7% of fault cases with vague errors and no idempotency key. With only aggregate lookups, some agents frequently duplicated writes and others stopped before completing the task.</p>
+          </li>
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://arxiv.org/abs/2612.23645">Stillbound applies resource-owner rules to opaque agent tools</a></h3><small class="zotero-label">Added to Zotero</small>
+            <p class="subject__source">arXiv, announced 16 Dec 2026</p>
+            <p class="subject__summary">A gateway limits which resource fields tools can see and checks whether pending writes can break obligations such as recovery access. In a forwarding test, 18 reports using field filtering preserved the requested inventory without revealing the protected value, compared with six disclosures in six endpoint-only reports.</p>
+          </li>
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://arxiv.org/abs/2612.25039">A storage audit checks which messages an agent memory plugin retains</a></h3>
+            <p class="subject__source">arXiv, announced 16 Dec 2026</p>
+            <p class="subject__summary">The study compares the Hermes Agent transcript with the LCM-X store through replays, retries and restarts. Every final transcript row matched a stored row across 12 short chats, while retries, undos and external deliveries often left visible copies.</p>
+          </li>
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://arxiv.org/abs/2612.23740">A holdout audit reduces false discoveries reported by scientific agents</a></h3>
+            <p class="subject__source">arXiv, announced 16 Dec 2026</p>
+            <p class="subject__summary">The protocol separates exploratory hypotheses from tests on withheld data and controls the false discovery rate before reporting. Across five agents in environments with known ground truth, the observed false discovery rate fell from 18–66% to at most 1.3%.</p>
+          </li>
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://arxiv.org/abs/2612.24182">A study compares code execution and structured telemetry tools for root cause analysis</a></h3>
+            <p class="subject__source">arXiv, announced 16 Dec 2026</p>
+            <p class="subject__summary">Researchers evaluated 30 models on 47 injected faults across three microservice systems. The study compares raw-data access through a Python sandbox, read-only tools exposing ranked telemetry evidence, and a baseline without telemetry.</p>
+          </li>
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://arxiv.org/abs/2612.23508">TRIAL trains tool-using agents to recover from interrupted responses</a></h3>
+            <p class="subject__source">arXiv, announced 16 Dec 2026</p>
+            <p class="subject__summary">The training combines clean trajectories with timeouts, malformed responses and inconsistent tool output. Across three model scales, the authors report more recoveries and fewer additional interactions than the base and GRPO baselines on their recovery tests.</p>
+          </li>
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://arxiv.org/abs/2612.22981">ScreenPlay separates task solving from visual interface control</a></h3>
+            <p class="subject__source">arXiv, announced 16 Dec 2026</p>
+            <p class="subject__summary">The benchmark pairs 45 identical game scenarios across graphical and symbolic interfaces. All five models improved in aggregate with the symbolic interface, but the model rankings changed.</p>
+          </li>
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://arxiv.org/abs/2612.22969">SkillRefiner updates deployed agent skills from historical traces</a></h3>
+            <p class="subject__source">arXiv, announced 16 Dec 2026</p>
+            <p class="subject__summary">The method clusters past successes and failures to propose evidence-backed skill edits without requiring fresh agent runs for refinement. The authors report improvements over human- and model-authored skills on spreadsheet, mathematics and production code-review tasks.</p>
+          </li>
+        </ul>
+      </section>
+      <section class="subject" id="spanish-startups" aria-labelledby="spanish-startups-title">
+        <h2 class="subject__title" id="spanish-startups-title">Spanish startups</h2>
+        <p class="subject__meta">2 items · In Spanish</p>
+        <ul class="subject__items" role="list" lang="es">
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://forbes.es/ultima-hora/1090192/santalucia-dota-con-30-millones-un-vehiculo-de-capital-riesgo-para-invertir-en-unas-20-startups/">Santalucía lanza un vehículo de capital riesgo con 30 millones de euros</a></h3>
+            <p class="subject__source">Forbes España, 16 dic 2026</p>
+            <p class="subject__summary">Santalucía Ventures prevé invertir durante cinco años en unas 20 empresas emergentes españolas y europeas. La aseguradora reservará parte del capital para rondas posteriores y facilitará pruebas piloto a las participadas.</p>
+          </li>
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://elreferente.es/actualidad/nace-startups-for-europe-la-nueva-alianza-europea-para-impulsar-la-voz-del-ecosistema-emprendedor/">Adigital entra en la junta fundacional de Startups for Europe</a></h3>
+            <p class="subject__source">El Referente, 15 dic 2026</p>
+            <p class="subject__summary">La nueva alianza reúne a más de 40 asociaciones nacionales y agrupa iniciativas como Allied for Startups, European Startup Network y EU-Inc. Adigital representará los intereses de las empresas tecnológicas españolas en los debates europeos sobre competitividad y mercado único.</p>
+          </li>
+        </ul>
+      </section>
+      <section class="subject" id="podcasts" aria-labelledby="podcasts-title">
+        <h2 class="subject__title" id="podcasts-title">Podcasts</h2>
+        <p class="subject__meta">3 items</p>
+        <ul class="subject__items" role="list">
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://lspace.beehiiv.com/podcast/s/latent_space_the_ai_engineer_podcast/how_harbor_became_the_standard_for_ai_agent_evals_alex_shaw_manifest">How Harbor became an evaluation framework for AI agents</a></h3>
+            <p class="subject__source">Latent Space, 15 Dec 2026</p>
+            <p class="subject__summary">Alex Shaw discusses the path from Terminal-Bench to Harbor and how the evaluation framework uses tasks, sandboxes and verifiers to measure agent performance.</p>
+          </li>
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://creators.spotify.com/pod/profile/somoscodigoabierto/episodes/109---Qu-debera-olvidar-una-IA--con-Ubaldo-Her-e3u7ns5">Código Abierto asks what an AI should forget</a></h3>
+            <p class="subject__source">Código Abierto, 16 Dec 2026</p>
+            <p class="subject__summary">Ubaldo Hervás explains how a multi-agent system incorporates human feedback across sessions. The conversation covers what to store in agent memory, how to prioritize findings and why adding more instructions can make responses worse.</p>
+          </li>
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://changelog.com/podcast/695">Changelog Interviews discusses automated bug finding with Dan Robinson</a></h3>
+            <p class="subject__source">Changelog Interviews, 15 Dec 2026</p>
+            <p class="subject__summary">Dan Robinson talks with Adam Stacoviak about selecting actionable findings from automated code scans, running checks with open models and turning a bug-finding experiment into a product.</p>
+          </li>
+        </ul>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <h2 class="visually-hidden">Contact</h2>
+      <ul role="list">
+        <li><a href="../../">Home</a></li>
+        <li><a href="mailto:juacker@komlog.org">juacker@komlog.org</a></li>
+        <li><a href="https://github.com/juacker">GitHub</a></li>
+        <li><a href="https://linkedin.com/in/juacker">LinkedIn</a></li>
+      </ul>
+    </div>
+  </footer>
+</body>
+</html>

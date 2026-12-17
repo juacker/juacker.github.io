@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <title>Observability · Wednesday 16 December 2026 · Juan Cañete</title>
+  <meta name="description" content="Observability — 8 items from the daily briefing of Wednesday 16 December 2026.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://juacker.github.io/briefings/2026-12-16/observability.html">
+  <meta property="og:site_name" content="Juan Cañete">
+  <meta property="og:title" content="Observability · Wednesday 16 December 2026">
+  <meta property="og:description" content="Observability — 8 items from the daily briefing of Wednesday 16 December 2026.">
+  <meta property="og:image" content="https://juacker.github.io/assets/social-card.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Observability · Wednesday 16 December 2026">
+  <meta name="twitter:description" content="Observability — 8 items from the daily briefing of Wednesday 16 December 2026.">
+  <meta name="twitter:image" content="https://juacker.github.io/assets/social-card.png">
+  <link rel="icon" type="image/svg+xml" href="../../favicon.svg">
+  <link rel="stylesheet" href="../../assets/site.css?v=5">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="wrap site-header__inner">
+      <a class="site-header__brand" href="../../">Juan Cañete</a>
+      <nav class="site-nav" aria-label="Main">
+        <ul role="list">
+          <li><a href="../../briefings/">Briefings</a></li>
+          <li><a href="../../cv.html">CV</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" class="briefing briefing--subject">
+    <header class="briefing__head">
+      <p class="briefing__eyebrow"><a href="index.html#observability">← Full edition</a> · Daily briefing</p>
+      <h1 class="briefing__title">Observability</h1>
+      <p class="briefing__meta">8 items · English · Coverage window 15 Dec 2026 11:00:01 UTC to 16 Dec 2026 11:00:03 UTC (24:00:02)</p>
+    </header>
+    <section class="briefing__subjects" aria-label="Stories">
+      <article class="subject">
+        <h2 class="subject__title">Stories</h2>
+        <ul class="subject__items" role="list">
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://github.com/open-telemetry/opentelemetry-specification/pull/5390">OpenTelemetry stabilizes metric start timestamps and its Prometheus pull exporter specification</a></h3>
+            <p class="subject__source">OpenTelemetry specification PRs #5390 and #5413, merged 15 Dec 2026</p>
+            <p class="subject__summary">The metrics SDK specification now marks start timestamps as stable. A separate merge stabilizes the Prometheus pull-exporter section implemented across six SDKs, while the separate metric-conversion section remains in development.</p>
+          </li>
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://github.com/grafana/loki/pull/27129">Loki can preload indexes before an index gateway reports ready</a></h3>
+            <p class="subject__source">Grafana Loki PR #27129, merged 15 Dec 2026</p>
+            <p class="subject__summary">Simple-mode gateways can wait for runtime overrides and load configured indexes before signaling readiness over HTTP or gRPC. Failed preloads are retried without holding up shutdown.</p>
+          </li>
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://github.com/grafana/grafana/pull/138956">Grafana can preserve rule order when importing Prometheus alerting groups</a></h3>
+            <p class="subject__source">Grafana PR #138956, merged 15 Dec 2026</p>
+            <p class="subject__summary">Behind a feature flag, the conversion API creates a rule sequence so recording rules run before alerts that depend on them. It validates every new or updated rule in a dry run before writing the import.</p>
+          </li>
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://github.com/jaegertracing/jaeger/pull/10514">Jaeger stops reading oversized traces during lookups by ID</a></h3>
+            <p class="subject__source">Jaeger PR #10514, merged 15 Dec 2026</p>
+            <p class="subject__summary">A single-trace lookup stops consuming storage chunks once truncation is established and still returns its warning. Storage errors encountered only beyond that point no longer affect the response.</p>
+          </li>
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://github.com/SigNoz/signoz/releases/tag/v0.155.0">SigNoz 0.155 adds permission controls for the workspace URL card</a></h3>
+            <p class="subject__source">SigNoz 0.155.0, 16 Dec 2026</p>
+            <p class="subject__summary">The release gates the settings card on deployment-host permissions and exposes those permissions in the role editor. It also fixes how telemetry metadata derives the key of a materialized column.</p>
+          </li>
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://github.com/openobserve/openobserve/pull/18046">OpenObserve can find an exact trace ID outside the selected time window</a></h3>
+            <p class="subject__source">OpenObserve PR #18046, merged 15 Dec 2026</p>
+            <p class="subject__summary">For a single trace-ID equality in Traces filter mode, the interface consults the existing time index and adjusts the window before querying. If the lookup fails or returns an incomplete match, it keeps the original window.</p>
+          </li>
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://github.com/open-telemetry/opentelemetry-collector-contrib/pull/53990">OpenTelemetry Collector Contrib adds its AWS ECS attributes processor to the distribution</a></h3>
+            <p class="subject__source">OpenTelemetry Collector Contrib PR #53990, merged 15 Dec 2026</p>
+            <p class="subject__summary">The AWS ECS attributes processor is now included in the Contrib distribution. Logs, metrics and traces were promoted to alpha, while profiles remain in development.</p>
+          </li>
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://github.com/grafana/tempo/pull/8513">Tempo CLI adds trace fingerprinting to offline Parquet rewrites</a></h3>
+            <p class="subject__source">Grafana Tempo PR #8513, merged 15 Dec 2026</p>
+            <p class="subject__summary">The rewrite command can compute or remove fingerprints and report output size, timing and accuracy. On five development blocks, fingerprints increased file size by 3–6% and rewrite time by 4–5%.</p>
+          </li>
+        </ul>
+      </article>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <h2 class="visually-hidden">Contact</h2>
+      <ul role="list">
+        <li><a href="../../">Home</a></li>
+        <li><a href="mailto:juacker@komlog.org">juacker@komlog.org</a></li>
+        <li><a href="https://github.com/juacker">GitHub</a></li>
+        <li><a href="https://linkedin.com/in/juacker">LinkedIn</a></li>
+      </ul>
+    </div>
+  </footer>
+</body>
+</html>

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T11:13:30Z",
+  "generated_at": "2026-12-16T11:15:37Z",
   "subjects": [
     {
       "slug": "observability",
@@ -28,6 +28,180 @@
     }
   ],
   "editions": [
+    {
+      "date": "2026-12-16",
+      "published_at": "2026-12-16T11:00:03Z",
+      "window": {
+        "start": "2026-12-15T11:00:01Z",
+        "end": "2026-12-16T11:00:03Z",
+        "duration": "24:00:02"
+      },
+      "path": "briefings/2026-12-16/index.html",
+      "total_items": 29,
+      "subjects": [
+        {
+          "slug": "observability",
+          "title": "Observability",
+          "lang": "en",
+          "count": 8,
+          "path": "briefings/2026-12-16/observability.html",
+          "headlines": [
+            {
+              "title": "OpenTelemetry stabilizes metric start timestamps and its Prometheus pull exporter specification",
+              "url": "https://github.com/open-telemetry/opentelemetry-specification/pull/5390"
+            },
+            {
+              "title": "Loki can preload indexes before an index gateway reports ready",
+              "url": "https://github.com/grafana/loki/pull/27129"
+            },
+            {
+              "title": "Grafana can preserve rule order when importing Prometheus alerting groups",
+              "url": "https://github.com/grafana/grafana/pull/138956"
+            },
+            {
+              "title": "Jaeger stops reading oversized traces during lookups by ID",
+              "url": "https://github.com/jaegertracing/jaeger/pull/10514"
+            },
+            {
+              "title": "SigNoz 0.155 adds permission controls for the workspace URL card",
+              "url": "https://github.com/SigNoz/signoz/releases/tag/v0.155.0"
+            },
+            {
+              "title": "OpenObserve can find an exact trace ID outside the selected time window",
+              "url": "https://github.com/openobserve/openobserve/pull/18046"
+            },
+            {
+              "title": "OpenTelemetry Collector Contrib adds its AWS ECS attributes processor to the distribution",
+              "url": "https://github.com/open-telemetry/opentelemetry-collector-contrib/pull/53990"
+            },
+            {
+              "title": "Tempo CLI adds trace fingerprinting to offline Parquet rewrites",
+              "url": "https://github.com/grafana/tempo/pull/8513"
+            }
+          ]
+        },
+        {
+          "slug": "ai",
+          "title": "AI industry & research",
+          "lang": "en",
+          "count": 8,
+          "path": "briefings/2026-12-16/ai.html",
+          "headlines": [
+            {
+              "title": "The New York Times expands its Google deal to license content for AI",
+              "url": "https://www.theverge.com/tech/1056950/nyt-google-ai-licensing-deal"
+            },
+            {
+              "title": "Google releases Gemini Decision 2 for multimodal scoring",
+              "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/"
+            },
+            {
+              "title": "Nvidia reportedly pauses shipments of several AI chips to China",
+              "url": "https://the-decoder.com/nvidia-halts-shipments-of-four-us-compliant-ai-chips-to-china/"
+            },
+            {
+              "title": "Goodfire raises $200 million for AI interpretability research",
+              "url": "https://siliconangle.com/2026/12/15/goodfire-bags-200m-in-funding-to-help-frontier-labs-understand-their-ai-models-behavior/"
+            },
+            {
+              "title": "Irregular raises $200 million at a $1.5 billion valuation",
+              "url": "https://siliconangle.com/2026/12/15/ai-safety-specialist-irregular-closes-200m-investment/"
+            },
+            {
+              "title": "All Purpose discloses $180 million in funding across three rounds",
+              "url": "https://siliconangle.com/2026/12/15/ai-agent-swarm-startup-all-purpose-raises-180m-from-prominent-investors/"
+            },
+            {
+              "title": "Google releases Lyria 4 with section-level music editing",
+              "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4/"
+            },
+            {
+              "title": "Kling 4.5 Preview generates up to 45 seconds of video in one pass",
+              "url": "https://the-decoder.com/kling-ai-launches-kling-4-5-preview-generating-45-second-ai-video-clips-in-one-pass/"
+            }
+          ]
+        },
+        {
+          "slug": "agentic-ai",
+          "title": "Agentic AI papers",
+          "lang": "en",
+          "count": 8,
+          "path": "briefings/2026-12-16/agentic-ai.html",
+          "headlines": [
+            {
+              "title": "SafeRetry-Bench tests how agents recover from uncertain writes",
+              "url": "https://arxiv.org/abs/2612.22975"
+            },
+            {
+              "title": "Stillbound applies resource-owner rules to opaque agent tools",
+              "url": "https://arxiv.org/abs/2612.23645"
+            },
+            {
+              "title": "A storage audit checks which messages an agent memory plugin retains",
+              "url": "https://arxiv.org/abs/2612.25039"
+            },
+            {
+              "title": "A holdout audit reduces false discoveries reported by scientific agents",
+              "url": "https://arxiv.org/abs/2612.23740"
+            },
+            {
+              "title": "A study compares code execution and structured telemetry tools for root cause analysis",
+              "url": "https://arxiv.org/abs/2612.24182"
+            },
+            {
+              "title": "TRIAL trains tool-using agents to recover from interrupted responses",
+              "url": "https://arxiv.org/abs/2612.23508"
+            },
+            {
+              "title": "ScreenPlay separates task solving from visual interface control",
+              "url": "https://arxiv.org/abs/2612.22981"
+            },
+            {
+              "title": "SkillRefiner updates deployed agent skills from historical traces",
+              "url": "https://arxiv.org/abs/2612.22969"
+            }
+          ]
+        },
+        {
+          "slug": "spanish-startups",
+          "title": "Spanish startups",
+          "lang": "es",
+          "count": 2,
+          "path": "briefings/2026-12-16/spanish-startups.html",
+          "headlines": [
+            {
+              "title": "Santalucía lanza un vehículo de capital riesgo con 30 millones de euros",
+              "url": "https://forbes.es/ultima-hora/1090192/santalucia-dota-con-30-millones-un-vehiculo-de-capital-riesgo-para-invertir-en-unas-20-startups/"
+            },
+            {
+              "title": "Adigital entra en la junta fundacional de Startups for Europe",
+              "url": "https://elreferente.es/actualidad/nace-startups-for-europe-la-nueva-alianza-europea-para-impulsar-la-voz-del-ecosistema-emprendedor/"
+            }
+          ]
+        },
+        {
+          "slug": "podcasts",
+          "title": "Podcasts",
+          "lang": "en",
+          "count": 3,
+          "path": "briefings/2026-12-16/podcasts.html",
+          "headlines": [
+            {
+              "title": "How Harbor became an evaluation framework for AI agents",
+              "url": "https://lspace.beehiiv.com/podcast/s/latent_space_the_ai_engineer_podcast/how_harbor_became_the_standard_for_ai_agent_evals_alex_shaw_manifest"
+            },
+            {
+              "title": "Código Abierto asks what an AI should forget",
+              "url": "https://creators.spotify.com/pod/profile/somoscodigoabierto/episodes/109---Qu-debera-olvidar-una-IA--con-Ubaldo-Her-e3u7ns5"
+            },
+            {
+              "title": "Changelog Interviews discusses automated bug finding with Dan Robinson",
+              "url": "https://changelog.com/podcast/695"
+            }
+          ]
+        }
+      ]
+    },
     {
       "date": "2026-12-15",
       "published_at": "2026-12-15T11:00:01Z",
