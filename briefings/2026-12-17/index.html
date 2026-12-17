@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <title>Daily briefing · Thursday 17 December 2026 · Juan Cañete</title>
+  <meta name="description" content="Daily briefing of Thursday 17 December 2026: 26 items across 5 subjects.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://juacker.github.io/briefings/2026-12-17/">
+  <meta property="og:site_name" content="Juan Cañete">
+  <meta property="og:title" content="Daily briefing · Thursday 17 December 2026">
+  <meta property="og:description" content="Daily briefing of Thursday 17 December 2026: 26 items across 5 subjects.">
+  <meta property="og:image" content="https://juacker.github.io/assets/social-card.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Daily briefing · Thursday 17 December 2026">
+  <meta name="twitter:description" content="Daily briefing of Thursday 17 December 2026: 26 items across 5 subjects.">
+  <meta name="twitter:image" content="https://juacker.github.io/assets/social-card.png">
+  <link rel="icon" type="image/svg+xml" href="../../favicon.svg">
+  <link rel="stylesheet" href="../../assets/site.css?v=5">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="wrap site-header__inner">
+      <a class="site-header__brand" href="../../">Juan Cañete</a>
+      <nav class="site-nav" aria-label="Main">
+        <ul role="list">
+          <li><a href="../../briefings/">Briefings</a></li>
+          <li><a href="../../cv.html">CV</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" class="briefing briefing--edition">
+    <header class="briefing__head">
+      <p class="briefing__eyebrow"><a href="../">All briefings</a> / Daily briefing</p>
+      <h1 class="briefing__title">Thursday 17 December 2026</h1>
+      <p class="briefing__meta">26 items · 5 subjects · Coverage window 16 Dec 2026 11:00:03 UTC to 17 Dec 2026 11:00:00 UTC (23:59:57)</p>
+      <nav class="edition-toc" aria-label="Subjects in this edition">
+        <ul role="list">
+          <li><a href="#observability">Observability <span class="edition-toc__count">7<span class="visually-hidden"> items</span></span></a></li>
+          <li><a href="#ai">AI industry &amp; research <span class="edition-toc__count">8<span class="visually-hidden"> items</span></span></a></li>
+          <li><a href="#agentic-ai">Agentic AI papers <span class="edition-toc__count">7<span class="visually-hidden"> items</span></span></a></li>
+          <li><a href="#spanish-startups">Spanish startups <span class="lang-badge" aria-hidden="true">ES</span><span class="visually-hidden"> (in Spanish)</span> <span class="edition-toc__count">2<span class="visually-hidden"> items</span></span></a></li>
+          <li><a href="#podcasts">Podcasts <span class="edition-toc__count">2<span class="visually-hidden"> items</span></span></a></li>
+        </ul>
+      </nav>
+    </header>
+    <div class="briefing__subjects">
+      <section class="subject" id="observability" aria-labelledby="observability-title">
+        <h2 class="subject__title" id="observability-title">Observability</h2>
+        <p class="subject__meta">7 items</p>
+        <ul class="subject__items" role="list">
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://github.com/open-telemetry/opentelemetry-js/releases/tag/v3.2.0">OpenTelemetry JavaScript 3.2 adds per-scope tracer settings and fixes telemetry shutdown</a></h3>
+            <p class="subject__source">OpenTelemetry JavaScript</p>
+            <p class="subject__summary">The release adds experimental per-scope tracer configuration and composable metric views. Shutdown and force-flush now wait for every processor or reader to settle, and the 3.2 and 2.12 lines both tighten limits on incoming propagation headers.</p>
+          </li>
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://github.com/open-telemetry/opentelemetry-python/releases/tag/v1.46.2">OpenTelemetry Python 1.46.2 tightens OTLP TLS handling</a></h3>
+            <p class="subject__source">OpenTelemetry Python</p>
+            <p class="subject__summary">The OTLP gRPC exporter now fails closed for TLS endpoints when certificate files are missing. The patch also bounds how much baggage-header data it scans and deduplicates warnings.</p>
+          </li>
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://github.com/grafana/loki/pull/27199">Loki fixes a metrics scrape that could stall data-object compaction</a></h3>
+            <p class="subject__source">Grafana Loki</p>
+            <p class="subject__summary">The project merged a fix for a lock cycle observed after a worker rollout. It removes the scheduler load gauge callback that took the scheduler lock during collection, allowing metric scrapes and task assignment to proceed independently.</p>
+          </li>
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://github.com/prometheus/prometheus/pull/20897">Prometheus restores Google federated credentials for remote write</a></h3>
+            <p class="subject__source">Prometheus</p>
+            <p class="subject__summary">A merged fix restores support for Workload Identity Federation and other supported non-service-account credentials supplied through google_iam.credentials_file. The previous loader accepted only service-account credential files.</p>
+          </li>
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://github.com/openobserve/openobserve/pull/18169">OpenObserve fixes trace pagination when start times match</a></h3>
+            <p class="subject__source">OpenObserve</p>
+            <p class="subject__summary">A merged change uses trace ID to break ties in paginated results, avoiding duplicate or missing traces when start times are identical. It also aligns the streaming timestamp sort with the query and honors ascending order.</p>
+          </li>
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://github.com/openobserve/openobserve/pull/17950">OpenObserve merges server support for mobile on-call paging</a></h3>
+            <p class="subject__source">OpenObserve</p>
+            <p class="subject__summary">The change adds phone pairing, push delivery, receipts and acknowledgments. Mobile paging requires a configured relay and an Enterprise license with On-Call enabled.</p>
+          </li>
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://github.com/grafana/mimir/pull/17789">Mimir checks Kafka addresses for experimental write compartments</a></h3>
+            <p class="subject__source">Grafana Mimir</p>
+            <p class="subject__summary">Block builders and their scheduler now require a compartment placeholder in the Kafka address when multiple write compartments are configured. The check prevents each compartment from consuming the same partitions when the address resolves to one cluster.</p>
+          </li>
+        </ul>
+      </section>
+      <section class="subject" id="ai" aria-labelledby="ai-title">
+        <h2 class="subject__title" id="ai-title">AI industry &amp; research</h2>
+        <p class="subject__meta">8 items</p>
+        <ul class="subject__items" role="list">
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://techcrunch.com/2026/12/16/google-will-let-schools-switch-off-ai-in-search-after-1b-ftc-settlement/">Google agrees to $1 billion FTC settlement and AI controls for schools</a></h3>
+            <p class="subject__source">TechCrunch</p>
+            <p class="subject__summary">The settlement resolves allegations over Google’s rollout of Gemini to children under 13. Google will let schools disable AI features while retaining access to Search and plans to introduce similar controls for parents.</p>
+          </li>
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://www.cnbc.com/2026/12/16/four-states-sue-anthropic-openai-meta-spacex-over-safety-concerns.html">Four state attorneys general sue AI model developers over safety</a></h3>
+            <p class="subject__source">CNBC</p>
+            <p class="subject__summary">Rhode Island, Kentucky, New Mexico and New Hampshire filed suit in federal court in Rhode Island. They seek independent safety oversight and allege that U.S. and Chinese developers, including Anthropic, OpenAI, Google and DeepSeek, failed to address risks as they built more capable models.</p>
+          </li>
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://techstartups.com/2026/12/16/replit-acquires-ai-coding-rival-cline-for-around-110-million-paying-6-5-million-per-employee/">Replit acquires open-source coding agent developer Cline</a></h3>
+            <p class="subject__source">TechStartups</p>
+            <p class="subject__summary">Replit is acquiring Cline, which makes a coding agent that works with multiple model providers. Cline says the open-source tools will continue to work and that its hosted credits and subscriptions will end on January 15.</p>
+          </li>
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/">Google introduces Gemini Live 1 and a full-duplex voice model</a></h3>
+            <p class="subject__source">Google DeepMind</p>
+            <p class="subject__summary">The models support real-time audio and video conversations. Gemini Live Duplex 1 can listen and speak simultaneously, allowing users to interrupt or continue speaking during the model’s response.</p>
+          </li>
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://the-decoder.com/meta-launches-muse-video-2-and-muse-image-2-ai-models/">Meta releases Muse Video 2 and Muse Image 2</a></h3>
+            <p class="subject__source">The Decoder</p>
+            <p class="subject__summary">Muse Video 2 accepts text, images, video or audio and generates 720p clips with sound up to 30 seconds long. Meta is offering both models through Muse and its API.</p>
+          </li>
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://techcrunch.com/2026/12/16/cyera-a-cybersecurity-startup-focused-on-agent-safety-raises-1b/">Cyera raises $1 billion at a $20 billion valuation</a></h3>
+            <p class="subject__source">TechCrunch</p>
+            <p class="subject__summary">Cyberstarts led the round, with participation from investors including Goldman Sachs, Accel, Sequoia and Blackstone. Cyera sells enterprise software for monitoring and approving AI agent actions.</p>
+          </li>
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/">Google introduces Gemini Titanium for approved cybersecurity partners</a></h3>
+            <p class="subject__source">Google DeepMind</p>
+            <p class="subject__summary">Google made the cybersecurity model available to approved partners through its Fairwind Beacon access tier. The announcement describes controlled access for defensive security work.</p>
+          </li>
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://siliconangle.com/2026/12/16/anthropic-brings-arm-onboard-to-advance-the-model-hardware-standard-for-physical-ai-devices">Arm joins Anthropic’s Model Hardware Standard effort</a></h3>
+            <p class="subject__source">SiliconANGLE</p>
+            <p class="subject__summary">The companies are collaborating on an open interface for connecting AI models to physical devices. Anthropic began the project with the Howard Hughes Medical Institute’s Janelia Research Campus.</p>
+          </li>
+        </ul>
+      </section>
+      <section class="subject" id="agentic-ai" aria-labelledby="agentic-ai-title">
+        <h2 class="subject__title" id="agentic-ai-title">Agentic AI papers</h2>
+        <p class="subject__meta">7 items</p>
+        <ul class="subject__items" role="list">
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://arxiv.org/abs/2612.26750">When retrieval returns plausible but irrelevant evidence, agents can answer anyway</a></h3><small class="zotero-label">Added to Zotero</small>
+            <p class="subject__source">arXiv</p>
+            <p class="subject__summary">A preregistered study ran 150 multi-hop questions across six retrieval conditions and eight model configurations. Agents answered 33.9% of the time when results looked normal but omitted the supporting evidence, and 78% of those answers were wrong under the primary scoring rule.</p>
+          </li>
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://arxiv.org/abs/2612.26972">StatValidBench tests whether an agent’s data supports its statistical conclusion</a></h3><small class="zotero-label">Added to Zotero</small>
+            <p class="subject__source">arXiv</p>
+            <p class="subject__summary">The benchmark pairs 72 simulation tasks with 20 public-data tasks. Across six models on the simulated tasks, a workflow that explicitly recorded the statistical target and checked the evidence raised supported answers from 320 to 369 out of 432.</p>
+          </li>
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://arxiv.org/abs/2612.26760">DuplexGUI measures whether interface agents act on interruptions</a></h3>
+            <p class="subject__source">arXiv</p>
+            <p class="subject__summary">The benchmark separates recognition of user feedback from successful execution in web, mobile and desktop tasks. Among updates correctly understood by collaborative frontends, the evaluated systems successfully executed 18.18% to 34.48%.</p>
+          </li>
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://arxiv.org/abs/2612.26010">LifeArcBench tests personal agents over months of household history</a></h3>
+            <p class="subject__source">arXiv</p>
+            <p class="subject__summary">The benchmark tracks ten fictional personas across 600 episodes, with service records, household memory and permission boundaries. Providing the relevant source records substantially improved performance on a subset of unprompted tasks, pointing to retrieval and query planning as bottlenecks.</p>
+          </li>
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://arxiv.org/abs/2612.26529">A review finds little agreement among agent guardrail benchmarks</a></h3>
+            <p class="subject__source">arXiv</p>
+            <p class="subject__summary">The authors catalogued 150 benchmarks and found little agreement in system rankings. They argue for evaluations that capture authority, tool semantics, prior actions and recovery over longer trajectories.</p>
+          </li>
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://arxiv.org/abs/2612.25223">Zero represents mathematical research as workflows across agents and tools</a></h3>
+            <p class="subject__source">arXiv</p>
+            <p class="subject__summary">A supervising agent builds and revises procedures that a runtime executes across agents, solvers and verification tools. Four case studies include work on discrete packing, plane coloring and Lagrangian relaxation.</p>
+          </li>
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://arxiv.org/abs/2612.26367">WatchYourSTEP checks whether agent-designed mechanisms can be built</a></h3>
+            <p class="subject__source">arXiv</p>
+            <p class="subject__summary">The benchmark uses 44 deterministic checks on 20 open-ended designs. Across four agents, functional categories passed in 63% to 86% of runs, while checks based on engineering design rules passed in 23% to 41%.</p>
+          </li>
+        </ul>
+      </section>
+      <section class="subject" id="spanish-startups" aria-labelledby="spanish-startups-title">
+        <h2 class="subject__title" id="spanish-startups-title">Spanish startups</h2>
+        <p class="subject__meta">2 items · In Spanish</p>
+        <ul class="subject__items" role="list" lang="es">
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://elreferente.es/inversiones/luis-abril-apuesta-por-la-ia-espanola-de-logixs-y-se-incorpora-a-la-compania-como-inversor-y-miembro-del-consejo/">Luis Abril entra en Logixs como inversor y miembro de su consejo</a></h3>
+            <p class="subject__source">El Referente</p>
+            <p class="subject__summary">El exconsejero delegado de Minsait entra en el capital de la empresa española, que desarrolla e integra soluciones de inteligencia artificial para otras compañías. José Piñera Lucas también se incorpora a la empresa.</p>
+          </li>
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://elreferente.es/actualidad/eit-food-accelerator-network-destinara-600-000-euros-a-la-validacion-tecnologica-de-18-empresas-emergentes-agroalimentarias/">Clic Recycle recibe 20.000 euros de EIT Food para validación tecnológica</a></h3>
+            <p class="subject__source">El Referente</p>
+            <p class="subject__summary">La empresa barcelonesa, que transforma residuos de peluquería y fibras de cáñamo en biomateriales, figura entre las 18 beneficiarias del programa europeo. La ayuda financiará un proyecto de validación en 2027.</p>
+          </li>
+        </ul>
+      </section>
+      <section class="subject" id="podcasts" aria-labelledby="podcasts-title">
+        <h2 class="subject__title" id="podcasts-title">Podcasts</h2>
+        <p class="subject__meta">2 items</p>
+        <ul class="subject__items" role="list">
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://practicalai.show/385">Practical AI #385: An AI Agent Walks Into a Bank…</a></h3>
+            <p class="subject__source">Practical AI</p>
+            <p class="subject__summary">Chris Benson and NVIDIA banking and insurance lead Aser Blanco discuss how banks could handle customers’ agent-initiated transactions, including spending limits and personalized services.</p>
+          </li>
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://softwareengineeringdaily.com/podcasts/inside-metas-open-source-build-system/">Inside Meta’s Open-Source Build System</a></h3>
+            <p class="subject__source">Software Engineering Daily</p>
+            <p class="subject__summary">Buck2 developer Neil Mitchell joins Kevin Ball to discuss the build system’s incremental execution, remote workers and support for repositories with multiple programming languages.</p>
+          </li>
+        </ul>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <h2 class="visually-hidden">Contact</h2>
+      <ul role="list">
+        <li><a href="../../">Home</a></li>
+        <li><a href="mailto:juacker@komlog.org">juacker@komlog.org</a></li>
+        <li><a href="https://github.com/juacker">GitHub</a></li>
+        <li><a href="https://linkedin.com/in/juacker">LinkedIn</a></li>
+      </ul>
+    </div>
+  </footer>
+</body>
+</html>

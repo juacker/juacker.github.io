@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T11:15:37Z",
+  "generated_at": "2026-12-17T11:31:31Z",
   "subjects": [
     {
       "slug": "observability",
@@ -28,6 +28,168 @@
     }
   ],
   "editions": [
+    {
+      "date": "2026-12-17",
+      "published_at": "2026-12-17T11:00:00Z",
+      "window": {
+        "start": "2026-12-16T11:00:03Z",
+        "end": "2026-12-17T11:00:00Z",
+        "duration": "23:59:57"
+      },
+      "path": "briefings/2026-12-17/index.html",
+      "total_items": 26,
+      "subjects": [
+        {
+          "slug": "observability",
+          "title": "Observability",
+          "lang": "en",
+          "count": 7,
+          "path": "briefings/2026-12-17/observability.html",
+          "headlines": [
+            {
+              "title": "OpenTelemetry JavaScript 3.2 adds per-scope tracer settings and fixes telemetry shutdown",
+              "url": "https://github.com/open-telemetry/opentelemetry-js/releases/tag/v3.2.0"
+            },
+            {
+              "title": "OpenTelemetry Python 1.46.2 tightens OTLP TLS handling",
+              "url": "https://github.com/open-telemetry/opentelemetry-python/releases/tag/v1.46.2"
+            },
+            {
+              "title": "Loki fixes a metrics scrape that could stall data-object compaction",
+              "url": "https://github.com/grafana/loki/pull/27199"
+            },
+            {
+              "title": "Prometheus restores Google federated credentials for remote write",
+              "url": "https://github.com/prometheus/prometheus/pull/20897"
+            },
+            {
+              "title": "OpenObserve fixes trace pagination when start times match",
+              "url": "https://github.com/openobserve/openobserve/pull/18169"
+            },
+            {
+              "title": "OpenObserve merges server support for mobile on-call paging",
+              "url": "https://github.com/openobserve/openobserve/pull/17950"
+            },
+            {
+              "title": "Mimir checks Kafka addresses for experimental write compartments",
+              "url": "https://github.com/grafana/mimir/pull/17789"
+            }
+          ]
+        },
+        {
+          "slug": "ai",
+          "title": "AI industry & research",
+          "lang": "en",
+          "count": 8,
+          "path": "briefings/2026-12-17/ai.html",
+          "headlines": [
+            {
+              "title": "Google agrees to $1 billion FTC settlement and AI controls for schools",
+              "url": "https://techcrunch.com/2026/12/16/google-will-let-schools-switch-off-ai-in-search-after-1b-ftc-settlement/"
+            },
+            {
+              "title": "Four state attorneys general sue AI model developers over safety",
+              "url": "https://www.cnbc.com/2026/12/16/four-states-sue-anthropic-openai-meta-spacex-over-safety-concerns.html"
+            },
+            {
+              "title": "Replit acquires open-source coding agent developer Cline",
+              "url": "https://techstartups.com/2026/12/16/replit-acquires-ai-coding-rival-cline-for-around-110-million-paying-6-5-million-per-employee/"
+            },
+            {
+              "title": "Google introduces Gemini Live 1 and a full-duplex voice model",
+              "url": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/"
+            },
+            {
+              "title": "Meta releases Muse Video 2 and Muse Image 2",
+              "url": "https://the-decoder.com/meta-launches-muse-video-2-and-muse-image-2-ai-models/"
+            },
+            {
+              "title": "Cyera raises $1 billion at a $20 billion valuation",
+              "url": "https://techcrunch.com/2026/12/16/cyera-a-cybersecurity-startup-focused-on-agent-safety-raises-1b/"
+            },
+            {
+              "title": "Google introduces Gemini Titanium for approved cybersecurity partners",
+              "url": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/"
+            },
+            {
+              "title": "Arm joins Anthropic’s Model Hardware Standard effort",
+              "url": "https://siliconangle.com/2026/12/16/anthropic-brings-arm-onboard-to-advance-the-model-hardware-standard-for-physical-ai-devices"
+            }
+          ]
+        },
+        {
+          "slug": "agentic-ai",
+          "title": "Agentic AI papers",
+          "lang": "en",
+          "count": 7,
+          "path": "briefings/2026-12-17/agentic-ai.html",
+          "headlines": [
+            {
+              "title": "When retrieval returns plausible but irrelevant evidence, agents can answer anyway",
+              "url": "https://arxiv.org/abs/2612.26750"
+            },
+            {
+              "title": "StatValidBench tests whether an agent’s data supports its statistical conclusion",
+              "url": "https://arxiv.org/abs/2612.26972"
+            },
+            {
+              "title": "DuplexGUI measures whether interface agents act on interruptions",
+              "url": "https://arxiv.org/abs/2612.26760"
+            },
+            {
+              "title": "LifeArcBench tests personal agents over months of household history",
+              "url": "https://arxiv.org/abs/2612.26010"
+            },
+            {
+              "title": "A review finds little agreement among agent guardrail benchmarks",
+              "url": "https://arxiv.org/abs/2612.26529"
+            },
+            {
+              "title": "Zero represents mathematical research as workflows across agents and tools",
+              "url": "https://arxiv.org/abs/2612.25223"
+            },
+            {
+              "title": "WatchYourSTEP checks whether agent-designed mechanisms can be built",
+              "url": "https://arxiv.org/abs/2612.26367"
+            }
+          ]
+        },
+        {
+          "slug": "spanish-startups",
+          "title": "Spanish startups",
+          "lang": "es",
+          "count": 2,
+          "path": "briefings/2026-12-17/spanish-startups.html",
+          "headlines": [
+            {
+              "title": "Luis Abril entra en Logixs como inversor y miembro de su consejo",
+              "url": "https://elreferente.es/inversiones/luis-abril-apuesta-por-la-ia-espanola-de-logixs-y-se-incorpora-a-la-compania-como-inversor-y-miembro-del-consejo/"
+            },
+            {
+              "title": "Clic Recycle recibe 20.000 euros de EIT Food para validación tecnológica",
+              "url": "https://elreferente.es/actualidad/eit-food-accelerator-network-destinara-600-000-euros-a-la-validacion-tecnologica-de-18-empresas-emergentes-agroalimentarias/"
+            }
+          ]
+        },
+        {
+          "slug": "podcasts",
+          "title": "Podcasts",
+          "lang": "en",
+          "count": 2,
+          "path": "briefings/2026-12-17/podcasts.html",
+          "headlines": [
+            {
+              "title": "Practical AI #385: An AI Agent Walks Into a Bank…",
+              "url": "https://practicalai.show/385"
+            },
+            {
+              "title": "Inside Meta’s Open-Source Build System",
+              "url": "https://softwareengineeringdaily.com/podcasts/inside-metas-open-source-build-system/"
+            }
+          ]
+        }
+      ]
+    },
     {
       "date": "2026-12-16",
       "published_at": "2026-12-16T11:00:03Z",
