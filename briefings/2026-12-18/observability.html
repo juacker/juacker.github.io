@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <title>Observability · Friday 18 December 2026 · Juan Cañete</title>
+  <meta name="description" content="Observability — 7 items from the daily briefing of Friday 18 December 2026.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://juacker.github.io/briefings/2026-12-18/observability.html">
+  <meta property="og:site_name" content="Juan Cañete">
+  <meta property="og:title" content="Observability · Friday 18 December 2026">
+  <meta property="og:description" content="Observability — 7 items from the daily briefing of Friday 18 December 2026.">
+  <meta property="og:image" content="https://juacker.github.io/assets/social-card.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Observability · Friday 18 December 2026">
+  <meta name="twitter:description" content="Observability — 7 items from the daily briefing of Friday 18 December 2026.">
+  <meta name="twitter:image" content="https://juacker.github.io/assets/social-card.png">
+  <link rel="icon" type="image/svg+xml" href="../../favicon.svg">
+  <link rel="stylesheet" href="../../assets/site.css?v=5">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="wrap site-header__inner">
+      <a class="site-header__brand" href="../../">Juan Cañete</a>
+      <nav class="site-nav" aria-label="Main">
+        <ul role="list">
+          <li><a href="../../briefings/">Briefings</a></li>
+          <li><a href="../../cv.html">CV</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" class="briefing briefing--subject">
+    <header class="briefing__head">
+      <p class="briefing__eyebrow"><a href="index.html#observability">← Full edition</a> · Daily briefing</p>
+      <h1 class="briefing__title">Observability</h1>
+      <p class="briefing__meta">7 items · English · Coverage window 17 Dec 2026 11:00:00 UTC to 18 Dec 2026 11:00:01 UTC (24:00:01)</p>
+    </header>
+    <section class="briefing__subjects" aria-label="Stories">
+      <article class="subject">
+        <h2 class="subject__title">Stories</h2>
+        <ul class="subject__items" role="list">
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://github.com/SigNoz/signoz/releases/tag/v0.156.0">SigNoz 0.156 disables legacy query and notification APIs by default</a></h3>
+            <p class="subject__source">SigNoz</p>
+            <p class="subject__summary">The release disables older query-range, metric metadata, autocomplete, PromQL and notification-channel endpoints by default. Direct API clients need to migrate to the supported endpoints, and several other deprecated v1 endpoints were removed.</p>
+          </li>
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://github.com/open-telemetry/opentelemetry-specification/releases/tag/v1.64.0">OpenTelemetry specification 1.64 adds a development-stage span type</a></h3>
+            <p class="subject__source">OpenTelemetry</p>
+            <p class="subject__summary">The release adds a Type field to the span data model and clarifies composable sampling and metric view behavior. It also recommends dropping non-finite histogram measurements before they change aggregation or exemplar state.</p>
+          </li>
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://github.com/open-telemetry/opentelemetry-java/releases/tag/v1.69.1">OpenTelemetry Java fixes a livelock during delta metric collection</a></h3>
+            <p class="subject__source">OpenTelemetry Java</p>
+            <p class="subject__summary">Version 1.69.1 fixes a livelock when measurements are recorded to delta instruments during collection. Declarative configuration providers now use the SDK class loader.</p>
+          </li>
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://github.com/netdata/netdata/releases/tag/v2.13.1">Netdata 2.13.1 fixes an alerting deadlock and incorrect query results</a></h3>
+            <p class="subject__source">Netdata</p>
+            <p class="subject__summary">The patch fixes a deadlock between alert evaluation and the alert variables API, incorrect query results when a cardinality limit folds the result, and several Agent crashes.</p>
+          </li>
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://github.com/grafana/beyla/releases/tag/v3.47.0">Beyla prerelease enables Rust support and Go namespace inference by default</a></h3>
+            <p class="subject__source">Grafana Beyla</p>
+            <p class="subject__summary">The v3.47.0 prerelease changes the defaults for Rust support and Go namespace inference. It also adds support for building Beyla on Apple Silicon.</p>
+          </li>
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://github.com/grafana/loki/pull/27238">Loki makes data-object metric queries respect tenant retention</a></h3>
+            <p class="subject__source">Grafana Loki</p>
+            <p class="subject__summary">The merged change sets a shared cutoff for the frontend and querier when selecting data objects. The querier reads the earlier range from chunks, avoiding missed samples when older data objects have been removed.</p>
+          </li>
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://github.com/cilium/cilium/releases/tag/v1.20.6">Cilium 1.20.6 distinguishes encrypted and decrypted traffic in trace events</a></h3>
+            <p class="subject__source">Cilium</p>
+            <p class="subject__summary">The patch separates trace reasons for encrypted and decrypted traffic and fixes an FQDN subsystem stall observed when many hostnames map to a small set of addresses.</p>
+          </li>
+        </ul>
+      </article>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <h2 class="visually-hidden">Contact</h2>
+      <ul role="list">
+        <li><a href="../../">Home</a></li>
+        <li><a href="mailto:juacker@komlog.org">juacker@komlog.org</a></li>
+        <li><a href="https://github.com/juacker">GitHub</a></li>
+        <li><a href="https://linkedin.com/in/juacker">LinkedIn</a></li>
+      </ul>
+    </div>
+  </footer>
+</body>
+</html>

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T11:31:31Z",
+  "generated_at": "2026-12-18T11:16:57Z",
   "subjects": [
     {
       "slug": "observability",
@@ -28,6 +28,147 @@
     }
   ],
   "editions": [
+    {
+      "date": "2026-12-18",
+      "published_at": "2026-12-18T11:00:01Z",
+      "window": {
+        "start": "2026-12-17T11:00:00Z",
+        "end": "2026-12-18T11:00:01Z",
+        "duration": "24:00:01"
+      },
+      "path": "briefings/2026-12-18/index.html",
+      "total_items": 21,
+      "subjects": [
+        {
+          "slug": "observability",
+          "title": "Observability",
+          "lang": "en",
+          "count": 7,
+          "path": "briefings/2026-12-18/observability.html",
+          "headlines": [
+            {
+              "title": "SigNoz 0.156 disables legacy query and notification APIs by default",
+              "url": "https://github.com/SigNoz/signoz/releases/tag/v0.156.0"
+            },
+            {
+              "title": "OpenTelemetry specification 1.64 adds a development-stage span type",
+              "url": "https://github.com/open-telemetry/opentelemetry-specification/releases/tag/v1.64.0"
+            },
+            {
+              "title": "OpenTelemetry Java fixes a livelock during delta metric collection",
+              "url": "https://github.com/open-telemetry/opentelemetry-java/releases/tag/v1.69.1"
+            },
+            {
+              "title": "Netdata 2.13.1 fixes an alerting deadlock and incorrect query results",
+              "url": "https://github.com/netdata/netdata/releases/tag/v2.13.1"
+            },
+            {
+              "title": "Beyla prerelease enables Rust support and Go namespace inference by default",
+              "url": "https://github.com/grafana/beyla/releases/tag/v3.47.0"
+            },
+            {
+              "title": "Loki makes data-object metric queries respect tenant retention",
+              "url": "https://github.com/grafana/loki/pull/27238"
+            },
+            {
+              "title": "Cilium 1.20.6 distinguishes encrypted and decrypted traffic in trace events",
+              "url": "https://github.com/cilium/cilium/releases/tag/v1.20.6"
+            }
+          ]
+        },
+        {
+          "slug": "ai",
+          "title": "AI industry & research",
+          "lang": "en",
+          "count": 6,
+          "path": "briefings/2026-12-18/ai.html",
+          "headlines": [
+            {
+              "title": "Mistral previews open-weight Nano and Flash 5 models",
+              "url": "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/"
+            },
+            {
+              "title": "Thinking Machines opens a limited preview of Inkling Interaction",
+              "url": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/"
+            },
+            {
+              "title": "Meta introduces Muse Realtime Voice",
+              "url": "https://siliconangle.com/2026/12/17/meta-launches-muse-realtime-voice-speech-model/"
+            },
+            {
+              "title": "Perplexity launches coding agents with a choice of models",
+              "url": "https://the-decoder.com/perplexity-wades-into-the-ai-coding-wars-with-model-agnostic-agents/"
+            },
+            {
+              "title": "Google Ad Manager will restrict unauthorized AI agent access",
+              "url": "https://the-decoder.com/google-will-ban-ai-agents-from-accessing-its-ad-platforms-starting-in-january-2027/"
+            },
+            {
+              "title": "Ellipsis Health raises $70 million for its AI care manager",
+              "url": "https://siliconangle.com/2026/12/17/healthcare-ai-startup-ellipsis-health-raises-70m-for-its-sage-care-manager/"
+            }
+          ]
+        },
+        {
+          "slug": "agentic-ai",
+          "title": "Agentic AI papers",
+          "lang": "en",
+          "count": 7,
+          "path": "briefings/2026-12-18/agentic-ai.html",
+          "headlines": [
+            {
+              "title": "Agent Arena randomizes models and harnesses in real user sessions",
+              "url": "https://arxiv.org/abs/2612.27331"
+            },
+            {
+              "title": "Ageval measures recovery from interruptions in long-running agent tasks",
+              "url": "https://arxiv.org/abs/2612.28044"
+            },
+            {
+              "title": "Coding-agent process rules may work on the original incident and fail to transfer",
+              "url": "https://arxiv.org/abs/2612.27948"
+            },
+            {
+              "title": "TwinEnv-Bench tests whether agents adapt to changes in their runtime",
+              "url": "https://arxiv.org/abs/2612.28863"
+            },
+            {
+              "title": "LexBench-Web-Fetch checks whether a successful request delivers usable content",
+              "url": "https://arxiv.org/abs/2612.28703"
+            },
+            {
+              "title": "EgoDIA measures why video agents abstain",
+              "url": "https://arxiv.org/abs/2612.27759"
+            },
+            {
+              "title": "GameEvoBench tests coding agents against changing game requirements",
+              "url": "https://arxiv.org/abs/2612.28293"
+            }
+          ]
+        },
+        {
+          "slug": "spanish-startups",
+          "title": "Spanish startups",
+          "lang": "es",
+          "count": 0,
+          "path": "briefings/2026-12-18/spanish-startups.html",
+          "headlines": []
+        },
+        {
+          "slug": "podcasts",
+          "title": "Podcasts",
+          "lang": "en",
+          "count": 1,
+          "path": "briefings/2026-12-18/podcasts.html",
+          "headlines": [
+            {
+              "title": "The State of Agent Engineering — Harrison Chase & Julia Schottenstein, LangChain",
+              "url": "https://lspace.beehiiv.com/podcast/s/latent_space_the_ai_engineer_podcast/the_state_of_agent_engineering_harrison_chase_julia_schottenstein_langchain"
+            }
+          ]
+        }
+      ]
+    },
     {
       "date": "2026-12-17",
       "published_at": "2026-12-17T11:00:00Z",
