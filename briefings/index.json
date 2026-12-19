@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T11:16:57Z",
+  "generated_at": "2026-12-19T11:44:28Z",
   "subjects": [
     {
       "slug": "observability",
@@ -28,6 +28,106 @@
     }
   ],
   "editions": [
+    {
+      "date": "2026-12-19",
+      "published_at": "2026-12-19T11:00:03Z",
+      "window": {
+        "start": "2026-12-18T11:00:01Z",
+        "end": "2026-12-19T11:00:03Z",
+        "duration": "24:00:02"
+      },
+      "path": "briefings/2026-12-19/index.html",
+      "total_items": 11,
+      "subjects": [
+        {
+          "slug": "observability",
+          "title": "Observability",
+          "lang": "en",
+          "count": 5,
+          "path": "briefings/2026-12-19/observability.html",
+          "headlines": [
+            {
+              "title": "OpenTelemetry Collector redacts endpoint paths from OTLP HTTP errors",
+              "url": "https://github.com/open-telemetry/opentelemetry-collector/pull/16710"
+            },
+            {
+              "title": "Azure decoder fixes silent loss of records after long lines",
+              "url": "https://github.com/open-telemetry/opentelemetry-collector-contrib/pull/54715"
+            },
+            {
+              "title": "Grafana MCP 2.10 adds Prometheus histogram heatmaps",
+              "url": "https://github.com/grafana/mcp-grafana/releases/tag/v2.10.0"
+            },
+            {
+              "title": "Loki adds histogram calculations to LogQL behind a feature flag",
+              "url": "https://github.com/grafana/loki/pull/26448"
+            },
+            {
+              "title": "Collector limits bucket growth in its Prometheus exporter",
+              "url": "https://github.com/open-telemetry/opentelemetry-collector-contrib/pull/54733"
+            }
+          ]
+        },
+        {
+          "slug": "ai",
+          "title": "AI industry & research",
+          "lang": "en",
+          "count": 5,
+          "path": "briefings/2026-12-19/ai.html",
+          "headlines": [
+            {
+              "title": "Google releases Gemini Helium for coding and parallel tasks",
+              "url": "https://the-decoder.com/google-launches-gemini-helium-a-fast-new-ai-model-for-everyday-work-and-ai-agents/"
+            },
+            {
+              "title": "GPT-Live-1.2 brings continuous video input to ChatGPT voice conversations",
+              "url": "https://the-decoder.com/gpt-live-1-2-lets-chatgpt-see-hear-and-speak-at-the-same-time/"
+            },
+            {
+              "title": "Meta releases a 30-billion-parameter Muse Glimmer model",
+              "url": "https://the-decoder.com/metas-muse-glimmer-1-5-runs-locally-on-a-single-graphics-card-with-24gb-of-memory/"
+            },
+            {
+              "title": "Anthropic offers up to $100 million to test Claude’s biology hypotheses",
+              "url": "https://www.theverge.com/ai-artificial-intelligence/1059029/anthropic-claude-conjectures-biology-hypotheses"
+            },
+            {
+              "title": "Savitar raises $45 million for energy and utility software",
+              "url": "https://siliconangle.com/2026/12/18/savitar-enterprises-raises-45m-for-its-ai-operating-system-for-energy-and-utilities/"
+            }
+          ]
+        },
+        {
+          "slug": "agentic-ai",
+          "title": "Agentic AI papers",
+          "lang": "en",
+          "count": 0,
+          "path": "briefings/2026-12-19/agentic-ai.html",
+          "headlines": []
+        },
+        {
+          "slug": "spanish-startups",
+          "title": "Spanish startups",
+          "lang": "es",
+          "count": 0,
+          "path": "briefings/2026-12-19/spanish-startups.html",
+          "headlines": []
+        },
+        {
+          "slug": "podcasts",
+          "title": "Podcasts",
+          "lang": "en",
+          "count": 1,
+          "path": "briefings/2026-12-19/podcasts.html",
+          "headlines": [
+            {
+              "title": "Mike Cannon-Brookes on how coding agents use team decisions",
+              "url": "https://latent.space/p/atlassian/"
+            }
+          ]
+        }
+      ]
+    },
     {
       "date": "2026-12-18",
       "published_at": "2026-12-18T11:00:01Z",

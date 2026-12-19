@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <title>Daily briefing · Saturday 19 December 2026 · Juan Cañete</title>
+  <meta name="description" content="Daily briefing of Saturday 19 December 2026: 11 items across 5 subjects.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://juacker.github.io/briefings/2026-12-19/">
+  <meta property="og:site_name" content="Juan Cañete">
+  <meta property="og:title" content="Daily briefing · Saturday 19 December 2026">
+  <meta property="og:description" content="Daily briefing of Saturday 19 December 2026: 11 items across 5 subjects.">
+  <meta property="og:image" content="https://juacker.github.io/assets/social-card.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Daily briefing · Saturday 19 December 2026">
+  <meta name="twitter:description" content="Daily briefing of Saturday 19 December 2026: 11 items across 5 subjects.">
+  <meta name="twitter:image" content="https://juacker.github.io/assets/social-card.png">
+  <link rel="icon" type="image/svg+xml" href="../../favicon.svg">
+  <link rel="stylesheet" href="../../assets/site.css?v=5">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="wrap site-header__inner">
+      <a class="site-header__brand" href="../../">Juan Cañete</a>
+      <nav class="site-nav" aria-label="Main">
+        <ul role="list">
+          <li><a href="../../briefings/">Briefings</a></li>
+          <li><a href="../../cv.html">CV</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" class="briefing briefing--edition">
+    <header class="briefing__head">
+      <p class="briefing__eyebrow"><a href="../">All briefings</a> / Daily briefing</p>
+      <h1 class="briefing__title">Saturday 19 December 2026</h1>
+      <p class="briefing__meta">11 items · 5 subjects · Coverage window 18 Dec 2026 11:00:01 UTC to 19 Dec 2026 11:00:03 UTC (24:00:02)</p>
+      <nav class="edition-toc" aria-label="Subjects in this edition">
+        <ul role="list">
+          <li><a href="#observability">Observability <span class="edition-toc__count">5<span class="visually-hidden"> items</span></span></a></li>
+          <li><a href="#ai">AI industry &amp; research <span class="edition-toc__count">5<span class="visually-hidden"> items</span></span></a></li>
+          <li><a href="#agentic-ai">Agentic AI papers <span class="edition-toc__count">0<span class="visually-hidden"> items</span></span></a></li>
+          <li><a href="#spanish-startups">Spanish startups <span class="lang-badge" aria-hidden="true">ES</span><span class="visually-hidden"> (in Spanish)</span> <span class="edition-toc__count">0<span class="visually-hidden"> items</span></span></a></li>
+          <li><a href="#podcasts">Podcasts <span class="edition-toc__count">1<span class="visually-hidden"> item</span></span></a></li>
+        </ul>
+      </nav>
+    </header>
+    <div class="briefing__subjects">
+      <section class="subject" id="observability" aria-labelledby="observability-title">
+        <h2 class="subject__title" id="observability-title">Observability</h2>
+        <p class="subject__meta">5 items</p>
+        <ul class="subject__items" role="list">
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://github.com/open-telemetry/opentelemetry-collector/pull/16710">OpenTelemetry Collector redacts endpoint paths from OTLP HTTP errors</a></h3>
+            <p class="subject__source">OpenTelemetry</p>
+            <p class="subject__summary">A merged exporter change limits logged endpoints to scheme, host and explicit port. Retry logs could expose tokens embedded in paths. Path attributes in metrics and HTTP spans can still contain them.</p>
+          </li>
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://github.com/open-telemetry/opentelemetry-collector-contrib/pull/54715">Azure decoder fixes silent loss of records after long lines</a></h3>
+            <p class="subject__source">OpenTelemetry Collector Contrib</p>
+            <p class="subject__summary">The merged fix replaces a scanner that stopped at a line longer than 64 KiB. The Azure extension previously discarded that record and every subsequent record in the same newline-delimited JSON input.</p>
+          </li>
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://github.com/grafana/mcp-grafana/releases/tag/v2.10.0">Grafana MCP 2.10 adds Prometheus histogram heatmaps</a></h3>
+            <p class="subject__source">Grafana</p>
+            <p class="subject__summary">The release recognizes histogram buckets and saves heatmaps with their underlying queries. In restricted mode, VictoriaMetrics and Cloud Monitoring plugins lose interactive Prometheus charts.</p>
+          </li>
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://github.com/grafana/loki/pull/26448">Loki adds histogram calculations to LogQL behind a feature flag</a></h3>
+            <p class="subject__source">Grafana Loki</p>
+            <p class="subject__summary">The merged query engine change uses Prometheus functions to calculate quantiles, fractions, counts, sums and averages. Operators must enable histogram support on the querier.</p>
+          </li>
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://github.com/open-telemetry/opentelemetry-collector-contrib/pull/54733">Collector limits bucket growth in its Prometheus exporter</a></h3>
+            <p class="subject__source">OpenTelemetry Collector Contrib</p>
+            <p class="subject__summary">The merged change bounds the bucket range when accumulating exponential histograms. The previous scale calculation could let the bucket list grow indefinitely.</p>
+          </li>
+        </ul>
+      </section>
+      <section class="subject" id="ai" aria-labelledby="ai-title">
+        <h2 class="subject__title" id="ai-title">AI industry &amp; research</h2>
+        <p class="subject__meta">5 items</p>
+        <ul class="subject__items" role="list">
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://the-decoder.com/google-launches-gemini-helium-a-fast-new-ai-model-for-everyday-work-and-ai-agents/">Google releases Gemini Helium for coding and parallel tasks</a></h3>
+            <p class="subject__source">The Decoder</p>
+            <p class="subject__summary">Google introduced Helium for routine workflows and agents running concurrently. At its highest reasoning setting it matched Claude Opus 5.5 on the Artificial Analysis Intelligence Index at about a third of the reported cost for that test.</p>
+          </li>
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://the-decoder.com/gpt-live-1-2-lets-chatgpt-see-hear-and-speak-at-the-same-time/">GPT-Live-1.2 brings continuous video input to ChatGPT voice conversations</a></h3>
+            <p class="subject__source">The Decoder</p>
+            <p class="subject__summary">OpenAI replaced Advanced Voice Mode with a model that can respond while processing camera or screen input. Developers also gained access to simultaneous video and voice interaction through the API.</p>
+          </li>
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://the-decoder.com/metas-muse-glimmer-1-5-runs-locally-on-a-single-graphics-card-with-24gb-of-memory/">Meta releases a 30-billion-parameter Muse Glimmer model</a></h3>
+            <p class="subject__source">The Decoder</p>
+            <p class="subject__summary">The open Muse Glimmer 1.5 model can run locally on one graphics card with 24 GB of memory. That puts local inference within reach of single-GPU workstations.</p>
+          </li>
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://www.theverge.com/ai-artificial-intelligence/1059029/anthropic-claude-conjectures-biology-hypotheses">Anthropic offers up to $100 million to test Claude’s biology hypotheses</a></h3>
+            <p class="subject__source">The Verge</p>
+            <p class="subject__summary">The program offers funding for scientists to investigate conjectures generated by Claude. The proposals still require independent experimental testing.</p>
+          </li>
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://siliconangle.com/2026/12/18/savitar-enterprises-raises-45m-for-its-ai-operating-system-for-energy-and-utilities/">Savitar raises $45 million for energy and utility software</a></h3>
+            <p class="subject__source">SiliconANGLE</p>
+            <p class="subject__summary">Savitar Enterprises said it will use the financing to expand internationally. Its AI software supports companies that manage critical infrastructure.</p>
+          </li>
+        </ul>
+      </section>
+      <section class="subject" id="agentic-ai" aria-labelledby="agentic-ai-title">
+        <h2 class="subject__title" id="agentic-ai-title">Agentic AI papers</h2>
+        <p class="subject__meta">0 items</p>
+        <p class="subject__empty">No qualifying new paper could be verified in this window.</p>
+      </section>
+      <section class="subject" id="spanish-startups" aria-labelledby="spanish-startups-title">
+        <h2 class="subject__title" id="spanish-startups-title">Spanish startups</h2>
+        <p class="subject__meta">0 items · In Spanish</p>
+        <p class="subject__empty" lang="es">No se verificó ninguna noticia que cumpliera los criterios en esta ventana.</p>
+      </section>
+      <section class="subject" id="podcasts" aria-labelledby="podcasts-title">
+        <h2 class="subject__title" id="podcasts-title">Podcasts</h2>
+        <p class="subject__meta">1 item</p>
+        <ul class="subject__items" role="list">
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://latent.space/p/atlassian/">Mike Cannon-Brookes on how coding agents use team decisions</a></h3>
+            <p class="subject__source">Latent Space</p>
+            <p class="subject__summary">Atlassian CEO Mike Cannon-Brookes discusses how Jira supplies project specifications and team decisions to Claude Code, Codex and Cursor. He also considers when an agent can attend a meeting on someone’s behalf.</p>
+          </li>
+        </ul>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <h2 class="visually-hidden">Contact</h2>
+      <ul role="list">
+        <li><a href="../../">Home</a></li>
+        <li><a href="mailto:juacker@komlog.org">juacker@komlog.org</a></li>
+        <li><a href="https://github.com/juacker">GitHub</a></li>
+        <li><a href="https://linkedin.com/in/juacker">LinkedIn</a></li>
+      </ul>
+    </div>
+  </footer>
+</body>
+</html>

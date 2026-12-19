@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <title>Observability · Saturday 19 December 2026 · Juan Cañete</title>
+  <meta name="description" content="Observability — 5 items from the daily briefing of Saturday 19 December 2026.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://juacker.github.io/briefings/2026-12-19/observability.html">
+  <meta property="og:site_name" content="Juan Cañete">
+  <meta property="og:title" content="Observability · Saturday 19 December 2026">
+  <meta property="og:description" content="Observability — 5 items from the daily briefing of Saturday 19 December 2026.">
+  <meta property="og:image" content="https://juacker.github.io/assets/social-card.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Observability · Saturday 19 December 2026">
+  <meta name="twitter:description" content="Observability — 5 items from the daily briefing of Saturday 19 December 2026.">
+  <meta name="twitter:image" content="https://juacker.github.io/assets/social-card.png">
+  <link rel="icon" type="image/svg+xml" href="../../favicon.svg">
+  <link rel="stylesheet" href="../../assets/site.css?v=5">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="wrap site-header__inner">
+      <a class="site-header__brand" href="../../">Juan Cañete</a>
+      <nav class="site-nav" aria-label="Main">
+        <ul role="list">
+          <li><a href="../../briefings/">Briefings</a></li>
+          <li><a href="../../cv.html">CV</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" class="briefing briefing--subject">
+    <header class="briefing__head">
+      <p class="briefing__eyebrow"><a href="index.html#observability">← Full edition</a> · Daily briefing</p>
+      <h1 class="briefing__title">Observability</h1>
+      <p class="briefing__meta">5 items · English · Coverage window 18 Dec 2026 11:00:01 UTC to 19 Dec 2026 11:00:03 UTC (24:00:02)</p>
+    </header>
+    <section class="briefing__subjects" aria-label="Stories">
+      <article class="subject">
+        <h2 class="subject__title">Stories</h2>
+        <ul class="subject__items" role="list">
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://github.com/open-telemetry/opentelemetry-collector/pull/16710">OpenTelemetry Collector redacts endpoint paths from OTLP HTTP errors</a></h3>
+            <p class="subject__source">OpenTelemetry</p>
+            <p class="subject__summary">A merged exporter change limits logged endpoints to scheme, host and explicit port. Retry logs could expose tokens embedded in paths. Path attributes in metrics and HTTP spans can still contain them.</p>
+          </li>
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://github.com/open-telemetry/opentelemetry-collector-contrib/pull/54715">Azure decoder fixes silent loss of records after long lines</a></h3>
+            <p class="subject__source">OpenTelemetry Collector Contrib</p>
+            <p class="subject__summary">The merged fix replaces a scanner that stopped at a line longer than 64 KiB. The Azure extension previously discarded that record and every subsequent record in the same newline-delimited JSON input.</p>
+          </li>
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://github.com/grafana/mcp-grafana/releases/tag/v2.10.0">Grafana MCP 2.10 adds Prometheus histogram heatmaps</a></h3>
+            <p class="subject__source">Grafana</p>
+            <p class="subject__summary">The release recognizes histogram buckets and saves heatmaps with their underlying queries. In restricted mode, VictoriaMetrics and Cloud Monitoring plugins lose interactive Prometheus charts.</p>
+          </li>
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://github.com/grafana/loki/pull/26448">Loki adds histogram calculations to LogQL behind a feature flag</a></h3>
+            <p class="subject__source">Grafana Loki</p>
+            <p class="subject__summary">The merged query engine change uses Prometheus functions to calculate quantiles, fractions, counts, sums and averages. Operators must enable histogram support on the querier.</p>
+          </li>
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://github.com/open-telemetry/opentelemetry-collector-contrib/pull/54733">Collector limits bucket growth in its Prometheus exporter</a></h3>
+            <p class="subject__source">OpenTelemetry Collector Contrib</p>
+            <p class="subject__summary">The merged change bounds the bucket range when accumulating exponential histograms. The previous scale calculation could let the bucket list grow indefinitely.</p>
+          </li>
+        </ul>
+      </article>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <h2 class="visually-hidden">Contact</h2>
+      <ul role="list">
+        <li><a href="../../">Home</a></li>
+        <li><a href="mailto:juacker@komlog.org">juacker@komlog.org</a></li>
+        <li><a href="https://github.com/juacker">GitHub</a></li>
+        <li><a href="https://linkedin.com/in/juacker">LinkedIn</a></li>
+      </ul>
+    </div>
+  </footer>
+</body>
+</html>
