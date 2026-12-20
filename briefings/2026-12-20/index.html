@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <title>Daily briefing · Sunday 20 December 2026 · Juan Cañete</title>
+  <meta name="description" content="Daily briefing of Sunday 20 December 2026: 9 items across 5 subjects.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://juacker.github.io/briefings/2026-12-20/">
+  <meta property="og:site_name" content="Juan Cañete">
+  <meta property="og:title" content="Daily briefing · Sunday 20 December 2026">
+  <meta property="og:description" content="Daily briefing of Sunday 20 December 2026: 9 items across 5 subjects.">
+  <meta property="og:image" content="https://juacker.github.io/assets/social-card.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Daily briefing · Sunday 20 December 2026">
+  <meta name="twitter:description" content="Daily briefing of Sunday 20 December 2026: 9 items across 5 subjects.">
+  <meta name="twitter:image" content="https://juacker.github.io/assets/social-card.png">
+  <link rel="icon" type="image/svg+xml" href="../../favicon.svg">
+  <link rel="stylesheet" href="../../assets/site.css?v=5">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="wrap site-header__inner">
+      <a class="site-header__brand" href="../../">Juan Cañete</a>
+      <nav class="site-nav" aria-label="Main">
+        <ul role="list">
+          <li><a href="../../briefings/">Briefings</a></li>
+          <li><a href="../../cv.html">CV</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" class="briefing briefing--edition">
+    <header class="briefing__head">
+      <p class="briefing__eyebrow"><a href="../">All briefings</a> / Daily briefing</p>
+      <h1 class="briefing__title">Sunday 20 December 2026</h1>
+      <p class="briefing__meta">9 items · 5 subjects · Coverage window 19 Dec 2026 11:00:03 UTC to 20 Dec 2026 11:00:04 UTC (24:00:01)</p>
+      <nav class="edition-toc" aria-label="Subjects in this edition">
+        <ul role="list">
+          <li><a href="#observability">Observability <span class="edition-toc__count">6<span class="visually-hidden"> items</span></span></a></li>
+          <li><a href="#ai">AI industry &amp; research <span class="edition-toc__count">3<span class="visually-hidden"> items</span></span></a></li>
+          <li><a href="#agentic-ai">Agentic AI papers <span class="edition-toc__count">0<span class="visually-hidden"> items</span></span></a></li>
+          <li><a href="#spanish-startups">Spanish startups <span class="lang-badge" aria-hidden="true">ES</span><span class="visually-hidden"> (in Spanish)</span> <span class="edition-toc__count">0<span class="visually-hidden"> items</span></span></a></li>
+          <li><a href="#podcasts">Podcasts <span class="edition-toc__count">0<span class="visually-hidden"> items</span></span></a></li>
+        </ul>
+      </nav>
+    </header>
+    <div class="briefing__subjects">
+      <section class="subject" id="observability" aria-labelledby="observability-title">
+        <h2 class="subject__title" id="observability-title">Observability</h2>
+        <p class="subject__meta">6 items</p>
+        <ul class="subject__items" role="list">
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://github.com/jaegertracing/jaeger/pull/10575">Jaeger disables the v2 gRPC query service by default on its main branch</a></h3>
+            <p class="subject__source">Jaeger</p>
+            <p class="subject__summary">Clients calling the old service receive an Unimplemented response under the new default. Operators can disable the feature gate to keep the service available during migration.</p>
+          </li>
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://github.com/open-telemetry/opentelemetry-python/pull/5945">OpenTelemetry Python reads retry delays from Collector responses</a></h3>
+            <p class="subject__source">OpenTelemetry</p>
+            <p class="subject__summary">The merged OTLP exporter fix reads the gRPC status details used by the Collector and grpc-go. It retains support for the older retry trailer so exporters can follow server backoff instructions in either format.</p>
+          </li>
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://github.com/openobserve/openobserve/pull/18289">OpenObserve adds network flows to its incident map</a></h3>
+            <p class="subject__source">OpenObserve</p>
+            <p class="subject__summary">The merged change uses eBPF network flows to link services to unhealthy Kubernetes workloads even when no trace spans connect them. This can reveal dependencies such as an uninstrumented cache or queue.</p>
+          </li>
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://github.com/jaegertracing/jaeger/pull/9627">Jaeger changes trace anonymizer output to OTLP JSON</a></h3>
+            <p class="subject__source">Jaeger</p>
+            <p class="subject__summary">The merged rewrite changes both original and anonymized trace files, requiring updates to parsers. The anonymized file can go directly into the Jaeger UI, and the mapping file retains its format.</p>
+          </li>
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://github.com/openobserve/openobserve/pull/17744">OpenObserve preserves write errors on the HTTP Event Collector route</a></h3>
+            <p class="subject__source">OpenObserve</p>
+            <p class="subject__summary">The merged fix passes through the write status instead of reporting every failure as HTTP 500. The previous behavior led senders to retry batches that exceeded the configured column limit.</p>
+          </li>
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://github.com/jaegertracing/jaeger/pull/10571">Jaeger removes an implicit 24-hour limit on Elasticsearch duration searches</a></h3>
+            <p class="subject__source">Jaeger</p>
+            <p class="subject__summary">A merged fix omits the upper bound when a query specifies no maximum duration. Previously, setting a minimum above 24 hours produced an inverted range.</p>
+          </li>
+        </ul>
+      </section>
+      <section class="subject" id="ai" aria-labelledby="ai-title">
+        <h2 class="subject__title" id="ai-title">AI industry &amp; research</h2>
+        <p class="subject__meta">3 items</p>
+        <ul class="subject__items" role="list">
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://the-decoder.com/chinas-world-ai-cooperation-organization-officially-begins-operations-in-shanghai/">China-backed AI cooperation body begins operations in Shanghai</a></h3>
+            <p class="subject__source">The Decoder</p>
+            <p class="subject__summary">The World Artificial Intelligence Cooperation Organization began operations in Shanghai. China pledged support for member countries to train models, build language databases and develop open-source software.</p>
+          </li>
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://the-decoder.com/anthropic-to-block-claude-users-from-ai-pretraining-research-while-exempting-its-own-labs/">Anthropic plans to restrict pretraining research in the next Claude Opus</a></h3>
+            <p class="subject__source">The Decoder</p>
+            <p class="subject__summary">Anthropic said the next public Opus model will block requests related to pretraining large language models. The restriction will leave its internal researchers with broader access than external teams.</p>
+          </li>
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://the-decoder.com/us-police-use-ai-to-match-bullet-casings-in-minutes-but-federal-experts-warn-it-could-fragment-national-crime-databases/">US police departments adopt smartphone-based cartridge case matching</a></h3>
+            <p class="subject__source">The Decoder</p>
+            <p class="subject__summary">About a dozen departments use Revelen to compare smartphone images of cartridge cases against earlier cases. The US Bureau of Alcohol, Tobacco, Firearms and Explosives warned that local matches can lead investigators to skip submissions to the national database, limiting searches across jurisdictions.</p>
+          </li>
+        </ul>
+      </section>
+      <section class="subject" id="agentic-ai" aria-labelledby="agentic-ai-title">
+        <h2 class="subject__title" id="agentic-ai-title">Agentic AI papers</h2>
+        <p class="subject__meta">0 items</p>
+        <p class="subject__empty">No qualifying new paper could be verified in this window.</p>
+      </section>
+      <section class="subject" id="spanish-startups" aria-labelledby="spanish-startups-title">
+        <h2 class="subject__title" id="spanish-startups-title">Spanish startups</h2>
+        <p class="subject__meta">0 items · In Spanish</p>
+        <p class="subject__empty" lang="es">No se verificó ninguna noticia que cumpliera los criterios en esta ventana.</p>
+      </section>
+      <section class="subject" id="podcasts" aria-labelledby="podcasts-title">
+        <h2 class="subject__title" id="podcasts-title">Podcasts</h2>
+        <p class="subject__meta">0 items</p>
+        <p class="subject__empty">No qualifying episode with verified human speakers was found in this window.</p>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <h2 class="visually-hidden">Contact</h2>
+      <ul role="list">
+        <li><a href="../../">Home</a></li>
+        <li><a href="mailto:juacker@komlog.org">juacker@komlog.org</a></li>
+        <li><a href="https://github.com/juacker">GitHub</a></li>
+        <li><a href="https://linkedin.com/in/juacker">LinkedIn</a></li>
+      </ul>
+    </div>
+  </footer>
+</body>
+</html>

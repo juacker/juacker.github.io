@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T11:44:28Z",
+  "generated_at": "2026-12-20T11:15:30Z",
   "subjects": [
     {
       "slug": "observability",
@@ -28,6 +28,97 @@
     }
   ],
   "editions": [
+    {
+      "date": "2026-12-20",
+      "published_at": "2026-12-20T11:00:04Z",
+      "window": {
+        "start": "2026-12-19T11:00:03Z",
+        "end": "2026-12-20T11:00:04Z",
+        "duration": "24:00:01"
+      },
+      "path": "briefings/2026-12-20/index.html",
+      "total_items": 9,
+      "subjects": [
+        {
+          "slug": "observability",
+          "title": "Observability",
+          "lang": "en",
+          "count": 6,
+          "path": "briefings/2026-12-20/observability.html",
+          "headlines": [
+            {
+              "title": "Jaeger disables the v2 gRPC query service by default on its main branch",
+              "url": "https://github.com/jaegertracing/jaeger/pull/10575"
+            },
+            {
+              "title": "OpenTelemetry Python reads retry delays from Collector responses",
+              "url": "https://github.com/open-telemetry/opentelemetry-python/pull/5945"
+            },
+            {
+              "title": "OpenObserve adds network flows to its incident map",
+              "url": "https://github.com/openobserve/openobserve/pull/18289"
+            },
+            {
+              "title": "Jaeger changes trace anonymizer output to OTLP JSON",
+              "url": "https://github.com/jaegertracing/jaeger/pull/9627"
+            },
+            {
+              "title": "OpenObserve preserves write errors on the HTTP Event Collector route",
+              "url": "https://github.com/openobserve/openobserve/pull/17744"
+            },
+            {
+              "title": "Jaeger removes an implicit 24-hour limit on Elasticsearch duration searches",
+              "url": "https://github.com/jaegertracing/jaeger/pull/10571"
+            }
+          ]
+        },
+        {
+          "slug": "ai",
+          "title": "AI industry & research",
+          "lang": "en",
+          "count": 3,
+          "path": "briefings/2026-12-20/ai.html",
+          "headlines": [
+            {
+              "title": "China-backed AI cooperation body begins operations in Shanghai",
+              "url": "https://the-decoder.com/chinas-world-ai-cooperation-organization-officially-begins-operations-in-shanghai/"
+            },
+            {
+              "title": "Anthropic plans to restrict pretraining research in the next Claude Opus",
+              "url": "https://the-decoder.com/anthropic-to-block-claude-users-from-ai-pretraining-research-while-exempting-its-own-labs/"
+            },
+            {
+              "title": "US police departments adopt smartphone-based cartridge case matching",
+              "url": "https://the-decoder.com/us-police-use-ai-to-match-bullet-casings-in-minutes-but-federal-experts-warn-it-could-fragment-national-crime-databases/"
+            }
+          ]
+        },
+        {
+          "slug": "agentic-ai",
+          "title": "Agentic AI papers",
+          "lang": "en",
+          "count": 0,
+          "path": "briefings/2026-12-20/agentic-ai.html",
+          "headlines": []
+        },
+        {
+          "slug": "spanish-startups",
+          "title": "Spanish startups",
+          "lang": "es",
+          "count": 0,
+          "path": "briefings/2026-12-20/spanish-startups.html",
+          "headlines": []
+        },
+        {
+          "slug": "podcasts",
+          "title": "Podcasts",
+          "lang": "en",
+          "count": 0,
+          "path": "briefings/2026-12-20/podcasts.html",
+          "headlines": []
+        }
+      ]
+    },
     {
       "date": "2026-12-19",
       "published_at": "2026-12-19T11:00:03Z",

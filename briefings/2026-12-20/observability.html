@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <title>Observability · Sunday 20 December 2026 · Juan Cañete</title>
+  <meta name="description" content="Observability — 6 items from the daily briefing of Sunday 20 December 2026.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://juacker.github.io/briefings/2026-12-20/observability.html">
+  <meta property="og:site_name" content="Juan Cañete">
+  <meta property="og:title" content="Observability · Sunday 20 December 2026">
+  <meta property="og:description" content="Observability — 6 items from the daily briefing of Sunday 20 December 2026.">
+  <meta property="og:image" content="https://juacker.github.io/assets/social-card.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Observability · Sunday 20 December 2026">
+  <meta name="twitter:description" content="Observability — 6 items from the daily briefing of Sunday 20 December 2026.">
+  <meta name="twitter:image" content="https://juacker.github.io/assets/social-card.png">
+  <link rel="icon" type="image/svg+xml" href="../../favicon.svg">
+  <link rel="stylesheet" href="../../assets/site.css?v=5">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="wrap site-header__inner">
+      <a class="site-header__brand" href="../../">Juan Cañete</a>
+      <nav class="site-nav" aria-label="Main">
+        <ul role="list">
+          <li><a href="../../briefings/">Briefings</a></li>
+          <li><a href="../../cv.html">CV</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" class="briefing briefing--subject">
+    <header class="briefing__head">
+      <p class="briefing__eyebrow"><a href="index.html#observability">← Full edition</a> · Daily briefing</p>
+      <h1 class="briefing__title">Observability</h1>
+      <p class="briefing__meta">6 items · English · Coverage window 19 Dec 2026 11:00:03 UTC to 20 Dec 2026 11:00:04 UTC (24:00:01)</p>
+    </header>
+    <section class="briefing__subjects" aria-label="Stories">
+      <article class="subject">
+        <h2 class="subject__title">Stories</h2>
+        <ul class="subject__items" role="list">
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://github.com/jaegertracing/jaeger/pull/10575">Jaeger disables the v2 gRPC query service by default on its main branch</a></h3>
+            <p class="subject__source">Jaeger</p>
+            <p class="subject__summary">Clients calling the old service receive an Unimplemented response under the new default. Operators can disable the feature gate to keep the service available during migration.</p>
+          </li>
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://github.com/open-telemetry/opentelemetry-python/pull/5945">OpenTelemetry Python reads retry delays from Collector responses</a></h3>
+            <p class="subject__source">OpenTelemetry</p>
+            <p class="subject__summary">The merged OTLP exporter fix reads the gRPC status details used by the Collector and grpc-go. It retains support for the older retry trailer so exporters can follow server backoff instructions in either format.</p>
+          </li>
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://github.com/openobserve/openobserve/pull/18289">OpenObserve adds network flows to its incident map</a></h3>
+            <p class="subject__source">OpenObserve</p>
+            <p class="subject__summary">The merged change uses eBPF network flows to link services to unhealthy Kubernetes workloads even when no trace spans connect them. This can reveal dependencies such as an uninstrumented cache or queue.</p>
+          </li>
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://github.com/jaegertracing/jaeger/pull/9627">Jaeger changes trace anonymizer output to OTLP JSON</a></h3>
+            <p class="subject__source">Jaeger</p>
+            <p class="subject__summary">The merged rewrite changes both original and anonymized trace files, requiring updates to parsers. The anonymized file can go directly into the Jaeger UI, and the mapping file retains its format.</p>
+          </li>
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://github.com/openobserve/openobserve/pull/17744">OpenObserve preserves write errors on the HTTP Event Collector route</a></h3>
+            <p class="subject__source">OpenObserve</p>
+            <p class="subject__summary">The merged fix passes through the write status instead of reporting every failure as HTTP 500. The previous behavior led senders to retry batches that exceeded the configured column limit.</p>
+          </li>
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://github.com/jaegertracing/jaeger/pull/10571">Jaeger removes an implicit 24-hour limit on Elasticsearch duration searches</a></h3>
+            <p class="subject__source">Jaeger</p>
+            <p class="subject__summary">A merged fix omits the upper bound when a query specifies no maximum duration. Previously, setting a minimum above 24 hours produced an inverted range.</p>
+          </li>
+        </ul>
+      </article>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <h2 class="visually-hidden">Contact</h2>
+      <ul role="list">
+        <li><a href="../../">Home</a></li>
+        <li><a href="mailto:juacker@komlog.org">juacker@komlog.org</a></li>
+        <li><a href="https://github.com/juacker">GitHub</a></li>
+        <li><a href="https://linkedin.com/in/juacker">LinkedIn</a></li>
+      </ul>
+    </div>
+  </footer>
+</body>
+</html>
