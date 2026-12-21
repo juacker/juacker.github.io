@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <title>Observability · Monday 21 December 2026 · Juan Cañete</title>
+  <meta name="description" content="Observability — 5 items from the daily briefing of Monday 21 December 2026.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://juacker.github.io/briefings/2026-12-21/observability.html">
+  <meta property="og:site_name" content="Juan Cañete">
+  <meta property="og:title" content="Observability · Monday 21 December 2026">
+  <meta property="og:description" content="Observability — 5 items from the daily briefing of Monday 21 December 2026.">
+  <meta property="og:image" content="https://juacker.github.io/assets/social-card.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Observability · Monday 21 December 2026">
+  <meta name="twitter:description" content="Observability — 5 items from the daily briefing of Monday 21 December 2026.">
+  <meta name="twitter:image" content="https://juacker.github.io/assets/social-card.png">
+  <link rel="icon" type="image/svg+xml" href="../../favicon.svg">
+  <link rel="stylesheet" href="../../assets/site.css?v=5">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="wrap site-header__inner">
+      <a class="site-header__brand" href="../../">Juan Cañete</a>
+      <nav class="site-nav" aria-label="Main">
+        <ul role="list">
+          <li><a href="../../briefings/">Briefings</a></li>
+          <li><a href="../../cv.html">CV</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" class="briefing briefing--subject">
+    <header class="briefing__head">
+      <p class="briefing__eyebrow"><a href="index.html#observability">← Full edition</a> · Daily briefing</p>
+      <h1 class="briefing__title">Observability</h1>
+      <p class="briefing__meta">5 items · English · Coverage window 20 Dec 2026 11:00:04 UTC to 21 Dec 2026 11:00:00 UTC (23:59:56)</p>
+    </header>
+    <section class="briefing__subjects" aria-label="Stories">
+      <article class="subject">
+        <h2 class="subject__title">Stories</h2>
+        <ul class="subject__items" role="list">
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://github.com/VictoriaMetrics/VictoriaMetrics/releases/tag/v1.159.0">VictoriaMetrics 1.159.0 exposes the Linux memory mapping limit</a></h3>
+            <p class="subject__source">VictoriaMetrics</p>
+            <p class="subject__summary">All components now report vm_max_map_count. Comparing it with vm_mmapped_files helps operators identify processes approaching the kernel limit.</p>
+          </li>
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://github.com/openobserve/openobserve/pull/18337">OpenObserve extends authorization checks to role changes</a></h3>
+            <p class="subject__source">OpenObserve</p>
+            <p class="subject__summary">The merged patch checks caller permissions when changing another account’s role or name. Earlier checks covered only a subset of account updates.</p>
+          </li>
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://github.com/thanos-io/thanos/pull/9231">Thanos adds support for Prometheus histogram start timestamps</a></h3>
+            <p class="subject__source">Thanos</p>
+            <p class="subject__summary">The merged change maps the upstream histogram chunk encoding in Store and Query so both components can handle data carrying start timestamps.</p>
+          </li>
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://github.com/SigNoz/signoz/pull/13940">SigNoz aligns exception filters with service filters</a></h3>
+            <p class="subject__source">SigNoz</p>
+            <p class="subject__summary">With semantic convention resolution enabled, the merged fix checks related resource keys in order of preference. Previously the same environment filter could return different results across views.</p>
+          </li>
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://github.com/grafana/grafana-plugin-sdk-go/pull/1960">Grafana’s plugin development server pairs traces with CPU profiles</a></h3>
+            <p class="subject__source">Grafana</p>
+            <p class="subject__summary">The merged SDK change records a trace and CPU profile for each plugin request. Developers can inspect both alongside the response.</p>
+          </li>
+        </ul>
+      </article>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <h2 class="visually-hidden">Contact</h2>
+      <ul role="list">
+        <li><a href="../../">Home</a></li>
+        <li><a href="mailto:juacker@komlog.org">juacker@komlog.org</a></li>
+        <li><a href="https://github.com/juacker">GitHub</a></li>
+        <li><a href="https://linkedin.com/in/juacker">LinkedIn</a></li>
+      </ul>
+    </div>
+  </footer>
+</body>
+</html>

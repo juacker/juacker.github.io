@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T11:15:30Z",
+  "generated_at": "2026-12-21T11:14:11Z",
   "subjects": [
     {
       "slug": "observability",
@@ -28,6 +28,118 @@
     }
   ],
   "editions": [
+    {
+      "date": "2026-12-21",
+      "published_at": "2026-12-21T11:00:00Z",
+      "window": {
+        "start": "2026-12-20T11:00:04Z",
+        "end": "2026-12-21T11:00:00Z",
+        "duration": "23:59:56"
+      },
+      "path": "briefings/2026-12-21/index.html",
+      "total_items": 14,
+      "subjects": [
+        {
+          "slug": "observability",
+          "title": "Observability",
+          "lang": "en",
+          "count": 5,
+          "path": "briefings/2026-12-21/observability.html",
+          "headlines": [
+            {
+              "title": "VictoriaMetrics 1.159.0 exposes the Linux memory mapping limit",
+              "url": "https://github.com/VictoriaMetrics/VictoriaMetrics/releases/tag/v1.159.0"
+            },
+            {
+              "title": "OpenObserve extends authorization checks to role changes",
+              "url": "https://github.com/openobserve/openobserve/pull/18337"
+            },
+            {
+              "title": "Thanos adds support for Prometheus histogram start timestamps",
+              "url": "https://github.com/thanos-io/thanos/pull/9231"
+            },
+            {
+              "title": "SigNoz aligns exception filters with service filters",
+              "url": "https://github.com/SigNoz/signoz/pull/13940"
+            },
+            {
+              "title": "Grafana’s plugin development server pairs traces with CPU profiles",
+              "url": "https://github.com/grafana/grafana-plugin-sdk-go/pull/1960"
+            }
+          ]
+        },
+        {
+          "slug": "ai",
+          "title": "AI industry & research",
+          "lang": "en",
+          "count": 3,
+          "path": "briefings/2026-12-21/ai.html",
+          "headlines": [
+            {
+              "title": "US Senate passes AI chip export controls",
+              "url": "https://siliconangle.com/2026/12/20/senate-passes-ai-chip-export-control-package-after-hearings-on-nvidia-chip-smuggling/"
+            },
+            {
+              "title": "Meta connects Muse conversations to ad personalization",
+              "url": "https://the-decoder.com/meta-turns-your-muse-ai-chats-into-personalized-instagram-and-facebook-ads/"
+            },
+            {
+              "title": "Desert Ant Labs raises €21 million for on-device models",
+              "url": "https://tech.eu/2026/12/21/backed-by-plural-and-relentless-desert-ant-labs-raises-eur21m-to-rethink-the-economics-of-ai/"
+            }
+          ]
+        },
+        {
+          "slug": "agentic-ai",
+          "title": "Agentic AI papers",
+          "lang": "en",
+          "count": 6,
+          "path": "briefings/2026-12-21/agentic-ai.html",
+          "headlines": [
+            {
+              "title": "Web2LongTraj mines step-by-step training examples from the web",
+              "url": "https://arxiv.org/abs/2612.29491"
+            },
+            {
+              "title": "Small models monitor tool calls for policy violations",
+              "url": "https://arxiv.org/abs/2612.30197"
+            },
+            {
+              "title": "NVIDIA tests a computer agent across browser, desktop and shell tasks",
+              "url": "https://arxiv.org/abs/2612.29645"
+            },
+            {
+              "title": "DUAL-AudioBench tests whether voice agents keep track of changes during calls",
+              "url": "https://arxiv.org/abs/2612.30797"
+            },
+            {
+              "title": "A planner checks whether separate data sources justify an agent’s decision",
+              "url": "https://arxiv.org/abs/2612.31172"
+            },
+            {
+              "title": "An audit finds that model labels change which tool-use cases count as novel",
+              "url": "https://arxiv.org/abs/2612.29692"
+            }
+          ]
+        },
+        {
+          "slug": "spanish-startups",
+          "title": "Spanish startups",
+          "lang": "es",
+          "count": 0,
+          "path": "briefings/2026-12-21/spanish-startups.html",
+          "headlines": []
+        },
+        {
+          "slug": "podcasts",
+          "title": "Podcasts",
+          "lang": "en",
+          "count": 0,
+          "path": "briefings/2026-12-21/podcasts.html",
+          "headlines": []
+        }
+      ]
+    },
     {
       "date": "2026-12-20",
       "published_at": "2026-12-20T11:00:04Z",
