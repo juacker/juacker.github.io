@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <title>Daily briefing · Tuesday 22 December 2026 · Juan Cañete</title>
+  <meta name="description" content="Daily briefing of Tuesday 22 December 2026: 24 items across 5 subjects.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://juacker.github.io/briefings/2026-12-22/">
+  <meta property="og:site_name" content="Juan Cañete">
+  <meta property="og:title" content="Daily briefing · Tuesday 22 December 2026">
+  <meta property="og:description" content="Daily briefing of Tuesday 22 December 2026: 24 items across 5 subjects.">
+  <meta property="og:image" content="https://juacker.github.io/assets/social-card.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Daily briefing · Tuesday 22 December 2026">
+  <meta name="twitter:description" content="Daily briefing of Tuesday 22 December 2026: 24 items across 5 subjects.">
+  <meta name="twitter:image" content="https://juacker.github.io/assets/social-card.png">
+  <link rel="icon" type="image/svg+xml" href="../../favicon.svg">
+  <link rel="stylesheet" href="../../assets/site.css?v=5">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="wrap site-header__inner">
+      <a class="site-header__brand" href="../../">Juan Cañete</a>
+      <nav class="site-nav" aria-label="Main">
+        <ul role="list">
+          <li><a href="../../briefings/">Briefings</a></li>
+          <li><a href="../../cv.html">CV</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" class="briefing briefing--edition">
+    <header class="briefing__head">
+      <p class="briefing__eyebrow"><a href="../">All briefings</a> / Daily briefing</p>
+      <h1 class="briefing__title">Tuesday 22 December 2026</h1>
+      <p class="briefing__meta">24 items · 5 subjects · Coverage window 21 Dec 2026 11:00:00 UTC to 22 Dec 2026 11:00:04 UTC (24:00:04)</p>
+      <nav class="edition-toc" aria-label="Subjects in this edition">
+        <ul role="list">
+          <li><a href="#observability">Observability <span class="edition-toc__count">6<span class="visually-hidden"> items</span></span></a></li>
+          <li><a href="#ai">AI industry &amp; research <span class="edition-toc__count">7<span class="visually-hidden"> items</span></span></a></li>
+          <li><a href="#agentic-ai">Agentic AI papers <span class="edition-toc__count">7<span class="visually-hidden"> items</span></span></a></li>
+          <li><a href="#spanish-startups">Spanish startups <span class="lang-badge" aria-hidden="true">ES</span><span class="visually-hidden"> (in Spanish)</span> <span class="edition-toc__count">2<span class="visually-hidden"> items</span></span></a></li>
+          <li><a href="#podcasts">Podcasts <span class="edition-toc__count">2<span class="visually-hidden"> items</span></span></a></li>
+        </ul>
+      </nav>
+    </header>
+    <div class="briefing__subjects">
+      <section class="subject" id="observability" aria-labelledby="observability-title">
+        <h2 class="subject__title" id="observability-title">Observability</h2>
+        <p class="subject__meta">6 items</p>
+        <ul class="subject__items" role="list">
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://github.com/grafana/loki/releases/tag/v3.6.24">Grafana publishes Loki 3.6.24 with access control fixes</a></h3>
+            <p class="subject__source">Grafana</p>
+            <p class="subject__summary">The patch brings label-based access control changes to the 3.6 branch and updates a YAML dependency to address a high-severity security issue. GitHub recorded publication on 21 December despite the earlier changelog date.</p>
+          </li>
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://github.com/open-telemetry/opentelemetry-java/pull/9149">OpenTelemetry Java adds span type to OTLP exports</a></h3>
+            <p class="subject__source">OpenTelemetry</p>
+            <p class="subject__summary">The merged Java update adopts OTLP 1.12.0, the first version with a span type field. Both the stateless and low-allocation encoders now transmit it.</p>
+          </li>
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://github.com/open-telemetry/opentelemetry-collector-contrib/pull/53244">OpenTelemetry fixes PostgreSQL query counters after statistics resets</a></h3>
+            <p class="subject__source">OpenTelemetry</p>
+            <p class="subject__summary">The merged receiver change detects resets directly in PostgreSQL. It also accounts for statistics accumulated before the collector started.</p>
+          </li>
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://github.com/grafana/alloy/pull/8029">Alloy addresses missing SQL Server schema details on large databases</a></h3>
+            <p class="subject__source">Grafana</p>
+            <p class="subject__summary">The merged fix filters on stored object names instead of repeatedly resolving identifiers. On databases with thousands of tables, the earlier query could time out and return no schema details.</p>
+          </li>
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://github.com/open-telemetry/opentelemetry-collector-contrib/pull/54591">OpenTelemetry checks for conflicting S3 routing keys</a></h3>
+            <p class="subject__source">OpenTelemetry</p>
+            <p class="subject__summary">The merged exporter change validates resource keys that differ only by case. Previously, queue metadata could silently group distinct attributes into the same partition.</p>
+          </li>
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://github.com/netdata/netdata/pull/25661">Netdata fixes false peer failures in high-availability clusters</a></h3>
+            <p class="subject__source">Netdata</p>
+            <p class="subject__summary">The merged fix identifies peers that join through an address different from the one they advertise. Previously a healthy peer could appear twice and trigger repeated retries and alerts.</p>
+          </li>
+        </ul>
+      </section>
+      <section class="subject" id="ai" aria-labelledby="ai-title">
+        <h2 class="subject__title" id="ai-title">AI industry &amp; research</h2>
+        <p class="subject__meta">7 items</p>
+        <ul class="subject__items" role="list">
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6">Anthropic releases Claude Opus 5.6 and Sonnet 5.6</a></h3>
+            <p class="subject__source">Anthropic</p>
+            <p class="subject__summary">Anthropic reports improvements in computer use and spatial reasoning. Both models are available to developers and paid Claude users, with Sonnet 5.6 the default for free accounts.</p>
+          </li>
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://www.theverge.com/policy/1060680/congress-chip-export-controls-nvidia">US House clears three AI chip export bills</a></h3>
+            <p class="subject__source">The Verge</p>
+            <p class="subject__summary">House approval sends the Senate package to the president. The measures would tighten controls on exports of advanced chips to China and other designated countries.</p>
+          </li>
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://openai.com/index/voyager">OpenAI offers access to GPT-Ada through Voyager</a></h3>
+            <p class="subject__source">OpenAI</p>
+            <p class="subject__summary">The program gives companies and researchers access to experimental models for work including silicon design. OpenAI also demonstrated video generation from a single prompt.</p>
+          </li>
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://the-decoder.com/new-york-requires-ai-developers-to-disclose-what-data-they-train-their-models-on/">New York mandates training data summaries</a></h3>
+            <p class="subject__source">The Decoder</p>
+            <p class="subject__summary">Governor Kathy Hochul signed a law requiring developers to publish summaries of model training data. A second law requires provenance metadata for AI-generated content.</p>
+          </li>
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://siliconangle.com/2026/12/21/micro1-acquires-ai-agent-startup-openhands-for-100m/">Micro1 agrees to acquire OpenHands for more than $100 million</a></h3>
+            <p class="subject__source">SiliconANGLE</p>
+            <p class="subject__summary">The deal would bring the coding agent developer into training data provider Micro1. OpenHands previously raised about $23.4 million.</p>
+          </li>
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://siliconangle.com/2026/12/21/metas-muse-agents-can-now-talk-to-other-muse-agents-and-collaborate-on-shared-goals/">Meta links personal assistants through Muse Network</a></h3>
+            <p class="subject__source">SiliconANGLE</p>
+            <p class="subject__summary">Users can connect their Muse agents with those of colleagues, friends or family. The agents can exchange messages to coordinate shared tasks.</p>
+          </li>
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://siliconangle.com/2026/12/21/agent-harness-developer-earendil-raises-25m-in-seed-funding/">Earendil raises $25 million for open-source agent tools</a></h3>
+            <p class="subject__source">SiliconANGLE</p>
+            <p class="subject__summary">USV, Accel and Balderton led the seed round. Earendil develops software for building and running AI agents.</p>
+          </li>
+        </ul>
+      </section>
+      <section class="subject" id="agentic-ai" aria-labelledby="agentic-ai-title">
+        <h2 class="subject__title" id="agentic-ai-title">Agentic AI papers</h2>
+        <p class="subject__meta">7 items</p>
+        <ul class="subject__items" role="list">
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://arxiv.org/abs/2612.33038">AgentForgetBench measures what agents lose when deleting stale memories</a></h3><small class="zotero-label">Added to Zotero</small>
+            <p class="subject__source">arXiv</p>
+            <p class="subject__summary">Deleting a whole message can erase valid facts alongside outdated ones. In synthetic tests, changing the unit of deletion affected results more than choosing among four deletion policies and could reverse their rankings.</p>
+          </li>
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://arxiv.org/abs/2612.34839">How evaluators price extra tokens changes which recovery method wins</a></h3><small class="zotero-label">Added to Zotero</small>
+            <p class="subject__source">arXiv</p>
+            <p class="subject__summary">Across 50,050 episodes on five benchmarks, four ways of weighing accuracy against token use favored different recovery methods. Scores also depended on whether the evaluator counted recovery calls.</p>
+          </li>
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://arxiv.org/abs/2612.35119">Senior SWE-bench tests coding agents on loosely specified tasks</a></h3>
+            <p class="subject__source">arXiv</p>
+            <p class="subject__summary">Across 46 configurations, the best score for behavioral correctness was 60.7%. The best overall score fell to 34.6% when graders also considered design choices.</p>
+          </li>
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://arxiv.org/abs/2612.32416">DuplexCUA-Bench tests how voice agents handle interruptions</a></h3>
+            <p class="subject__source">arXiv</p>
+            <p class="subject__summary">When users spoke to someone else, GPT-Realtime 2.1 completed one of 20 previously successful tasks. Gemini 4 Live completed ten of 19 in the same test.</p>
+          </li>
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://arxiv.org/abs/2612.34938">HALBench finds gaps in how agents compare research papers</a></h3>
+            <p class="subject__source">arXiv</p>
+            <p class="subject__summary">Five agents answered 50.4% to 60.6% of 254 questions correctly using the French HAL scholarly database. None answered any of the ten questions requiring more than 150 papers.</p>
+          </li>
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://arxiv.org/abs/2612.33988">Early disagreement can mislead decisions about repeating agent tests</a></h3>
+            <p class="subject__source">arXiv</p>
+            <p class="subject__summary">In 2,880 AgentDojo runs, disagreement would have prompted more sampling on nearly every task. At the assumed costs, repeating tasks more often increased projected variance when researchers drew tasks at random.</p>
+          </li>
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://arxiv.org/abs/2612.34655">Board game rules expose failures in generated software</a></h3>
+            <p class="subject__source">arXiv</p>
+            <p class="subject__summary">Targeted exploration covered 88.2% of rule requirements compared with 49.6% for untargeted exploration. Across five models, interface violations were the most common first failure.</p>
+          </li>
+        </ul>
+      </section>
+      <section class="subject" id="spanish-startups" aria-labelledby="spanish-startups-title">
+        <h2 class="subject__title" id="spanish-startups-title">Spanish startups</h2>
+        <p class="subject__meta">2 items · In Spanish</p>
+        <ul class="subject__items" role="list" lang="es">
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://elreferente.es/actualidad/kintai-cierra-una-linea-de-financiacion-de-hasta-250-me/">Kintai obtiene una línea de financiación de hasta 250 millones de euros</a></h3>
+            <p class="subject__source">El Referente</p>
+            <p class="subject__summary">La empresa española ha acordado con el fondo británico Pollen Street Capital una línea de deuda garantizada. Kintai podrá ampliar así la financiación de circulante que ofrece a las pymes españolas.</p>
+          </li>
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://www.expansion.com/catalunya/2026/12/21/holding-publico-avancsa-entra-capital-qilimanjaro.html">Avançsa prevé convertir en acciones un préstamo de 4,5 millones a Qilimanjaro</a></h3>
+            <p class="subject__source">Expansión</p>
+            <p class="subject__summary">La Generalitat tenía previsto autorizar el martes la entrada de Avançsa en el capital de la empresa catalana de computación cuántica. La operación convertiría en acciones un préstamo participativo ya concedido.</p>
+          </li>
+        </ul>
+      </section>
+      <section class="subject" id="podcasts" aria-labelledby="podcasts-title">
+        <h2 class="subject__title" id="podcasts-title">Podcasts</h2>
+        <p class="subject__meta">2 items</p>
+        <ul class="subject__items" role="list">
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://softwareengineeringdaily.com/podcasts/leading-engineering-teams-through-ai-adoption/">Cathy Nunez on who owns code written by agents</a></h3>
+            <p class="subject__source">Software Engineering Daily</p>
+            <p class="subject__summary">Confluent’s developer productivity director discusses how teams assign responsibility for generated code, assess token spending and manage the extra review work created by AI-generated documents.</p>
+          </li>
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://latent.space/p/yc-ai/">Jared Friedman on how Y Combinator builds software for founders</a></h3>
+            <p class="subject__source">Latent Space</p>
+            <p class="subject__summary">Friedman describes how partners resumed writing code as Y Combinator expanded its internal Bookface platform. He also discusses GPU access and how the accelerator became an early customer of its startups.</p>
+          </li>
+        </ul>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <h2 class="visually-hidden">Contact</h2>
+      <ul role="list">
+        <li><a href="../../">Home</a></li>
+        <li><a href="mailto:juacker@komlog.org">juacker@komlog.org</a></li>
+        <li><a href="https://github.com/juacker">GitHub</a></li>
+        <li><a href="https://linkedin.com/in/juacker">LinkedIn</a></li>
+      </ul>
+    </div>
+  </footer>
+</body>
+</html>

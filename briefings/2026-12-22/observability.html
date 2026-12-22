@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <title>Observability · Tuesday 22 December 2026 · Juan Cañete</title>
+  <meta name="description" content="Observability — 6 items from the daily briefing of Tuesday 22 December 2026.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://juacker.github.io/briefings/2026-12-22/observability.html">
+  <meta property="og:site_name" content="Juan Cañete">
+  <meta property="og:title" content="Observability · Tuesday 22 December 2026">
+  <meta property="og:description" content="Observability — 6 items from the daily briefing of Tuesday 22 December 2026.">
+  <meta property="og:image" content="https://juacker.github.io/assets/social-card.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Observability · Tuesday 22 December 2026">
+  <meta name="twitter:description" content="Observability — 6 items from the daily briefing of Tuesday 22 December 2026.">
+  <meta name="twitter:image" content="https://juacker.github.io/assets/social-card.png">
+  <link rel="icon" type="image/svg+xml" href="../../favicon.svg">
+  <link rel="stylesheet" href="../../assets/site.css?v=5">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="wrap site-header__inner">
+      <a class="site-header__brand" href="../../">Juan Cañete</a>
+      <nav class="site-nav" aria-label="Main">
+        <ul role="list">
+          <li><a href="../../briefings/">Briefings</a></li>
+          <li><a href="../../cv.html">CV</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" class="briefing briefing--subject">
+    <header class="briefing__head">
+      <p class="briefing__eyebrow"><a href="index.html#observability">← Full edition</a> · Daily briefing</p>
+      <h1 class="briefing__title">Observability</h1>
+      <p class="briefing__meta">6 items · English · Coverage window 21 Dec 2026 11:00:00 UTC to 22 Dec 2026 11:00:04 UTC (24:00:04)</p>
+    </header>
+    <section class="briefing__subjects" aria-label="Stories">
+      <article class="subject">
+        <h2 class="subject__title">Stories</h2>
+        <ul class="subject__items" role="list">
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://github.com/grafana/loki/releases/tag/v3.6.24">Grafana publishes Loki 3.6.24 with access control fixes</a></h3>
+            <p class="subject__source">Grafana</p>
+            <p class="subject__summary">The patch brings label-based access control changes to the 3.6 branch and updates a YAML dependency to address a high-severity security issue. GitHub recorded publication on 21 December despite the earlier changelog date.</p>
+          </li>
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://github.com/open-telemetry/opentelemetry-java/pull/9149">OpenTelemetry Java adds span type to OTLP exports</a></h3>
+            <p class="subject__source">OpenTelemetry</p>
+            <p class="subject__summary">The merged Java update adopts OTLP 1.12.0, the first version with a span type field. Both the stateless and low-allocation encoders now transmit it.</p>
+          </li>
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://github.com/open-telemetry/opentelemetry-collector-contrib/pull/53244">OpenTelemetry fixes PostgreSQL query counters after statistics resets</a></h3>
+            <p class="subject__source">OpenTelemetry</p>
+            <p class="subject__summary">The merged receiver change detects resets directly in PostgreSQL. It also accounts for statistics accumulated before the collector started.</p>
+          </li>
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://github.com/grafana/alloy/pull/8029">Alloy addresses missing SQL Server schema details on large databases</a></h3>
+            <p class="subject__source">Grafana</p>
+            <p class="subject__summary">The merged fix filters on stored object names instead of repeatedly resolving identifiers. On databases with thousands of tables, the earlier query could time out and return no schema details.</p>
+          </li>
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://github.com/open-telemetry/opentelemetry-collector-contrib/pull/54591">OpenTelemetry checks for conflicting S3 routing keys</a></h3>
+            <p class="subject__source">OpenTelemetry</p>
+            <p class="subject__summary">The merged exporter change validates resource keys that differ only by case. Previously, queue metadata could silently group distinct attributes into the same partition.</p>
+          </li>
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://github.com/netdata/netdata/pull/25661">Netdata fixes false peer failures in high-availability clusters</a></h3>
+            <p class="subject__source">Netdata</p>
+            <p class="subject__summary">The merged fix identifies peers that join through an address different from the one they advertise. Previously a healthy peer could appear twice and trigger repeated retries and alerts.</p>
+          </li>
+        </ul>
+      </article>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <h2 class="visually-hidden">Contact</h2>
+      <ul role="list">
+        <li><a href="../../">Home</a></li>
+        <li><a href="mailto:juacker@komlog.org">juacker@komlog.org</a></li>
+        <li><a href="https://github.com/juacker">GitHub</a></li>
+        <li><a href="https://linkedin.com/in/juacker">LinkedIn</a></li>
+      </ul>
+    </div>
+  </footer>
+</body>
+</html>

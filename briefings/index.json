@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T11:14:11Z",
+  "generated_at": "2026-12-22T11:12:59Z",
   "subjects": [
     {
       "slug": "observability",
@@ -28,6 +28,160 @@
     }
   ],
   "editions": [
+    {
+      "date": "2026-12-22",
+      "published_at": "2026-12-22T11:00:04Z",
+      "window": {
+        "start": "2026-12-21T11:00:00Z",
+        "end": "2026-12-22T11:00:04Z",
+        "duration": "24:00:04"
+      },
+      "path": "briefings/2026-12-22/index.html",
+      "total_items": 24,
+      "subjects": [
+        {
+          "slug": "observability",
+          "title": "Observability",
+          "lang": "en",
+          "count": 6,
+          "path": "briefings/2026-12-22/observability.html",
+          "headlines": [
+            {
+              "title": "Grafana publishes Loki 3.6.24 with access control fixes",
+              "url": "https://github.com/grafana/loki/releases/tag/v3.6.24"
+            },
+            {
+              "title": "OpenTelemetry Java adds span type to OTLP exports",
+              "url": "https://github.com/open-telemetry/opentelemetry-java/pull/9149"
+            },
+            {
+              "title": "OpenTelemetry fixes PostgreSQL query counters after statistics resets",
+              "url": "https://github.com/open-telemetry/opentelemetry-collector-contrib/pull/53244"
+            },
+            {
+              "title": "Alloy addresses missing SQL Server schema details on large databases",
+              "url": "https://github.com/grafana/alloy/pull/8029"
+            },
+            {
+              "title": "OpenTelemetry checks for conflicting S3 routing keys",
+              "url": "https://github.com/open-telemetry/opentelemetry-collector-contrib/pull/54591"
+            },
+            {
+              "title": "Netdata fixes false peer failures in high-availability clusters",
+              "url": "https://github.com/netdata/netdata/pull/25661"
+            }
+          ]
+        },
+        {
+          "slug": "ai",
+          "title": "AI industry & research",
+          "lang": "en",
+          "count": 7,
+          "path": "briefings/2026-12-22/ai.html",
+          "headlines": [
+            {
+              "title": "Anthropic releases Claude Opus 5.6 and Sonnet 5.6",
+              "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6"
+            },
+            {
+              "title": "US House clears three AI chip export bills",
+              "url": "https://www.theverge.com/policy/1060680/congress-chip-export-controls-nvidia"
+            },
+            {
+              "title": "OpenAI offers access to GPT-Ada through Voyager",
+              "url": "https://openai.com/index/voyager"
+            },
+            {
+              "title": "New York mandates training data summaries",
+              "url": "https://the-decoder.com/new-york-requires-ai-developers-to-disclose-what-data-they-train-their-models-on/"
+            },
+            {
+              "title": "Micro1 agrees to acquire OpenHands for more than $100 million",
+              "url": "https://siliconangle.com/2026/12/21/micro1-acquires-ai-agent-startup-openhands-for-100m/"
+            },
+            {
+              "title": "Meta links personal assistants through Muse Network",
+              "url": "https://siliconangle.com/2026/12/21/metas-muse-agents-can-now-talk-to-other-muse-agents-and-collaborate-on-shared-goals/"
+            },
+            {
+              "title": "Earendil raises $25 million for open-source agent tools",
+              "url": "https://siliconangle.com/2026/12/21/agent-harness-developer-earendil-raises-25m-in-seed-funding/"
+            }
+          ]
+        },
+        {
+          "slug": "agentic-ai",
+          "title": "Agentic AI papers",
+          "lang": "en",
+          "count": 7,
+          "path": "briefings/2026-12-22/agentic-ai.html",
+          "headlines": [
+            {
+              "title": "AgentForgetBench measures what agents lose when deleting stale memories",
+              "url": "https://arxiv.org/abs/2612.33038"
+            },
+            {
+              "title": "How evaluators price extra tokens changes which recovery method wins",
+              "url": "https://arxiv.org/abs/2612.34839"
+            },
+            {
+              "title": "Senior SWE-bench tests coding agents on loosely specified tasks",
+              "url": "https://arxiv.org/abs/2612.35119"
+            },
+            {
+              "title": "DuplexCUA-Bench tests how voice agents handle interruptions",
+              "url": "https://arxiv.org/abs/2612.32416"
+            },
+            {
+              "title": "HALBench finds gaps in how agents compare research papers",
+              "url": "https://arxiv.org/abs/2612.34938"
+            },
+            {
+              "title": "Early disagreement can mislead decisions about repeating agent tests",
+              "url": "https://arxiv.org/abs/2612.33988"
+            },
+            {
+              "title": "Board game rules expose failures in generated software",
+              "url": "https://arxiv.org/abs/2612.34655"
+            }
+          ]
+        },
+        {
+          "slug": "spanish-startups",
+          "title": "Spanish startups",
+          "lang": "es",
+          "count": 2,
+          "path": "briefings/2026-12-22/spanish-startups.html",
+          "headlines": [
+            {
+              "title": "Kintai obtiene una línea de financiación de hasta 250 millones de euros",
+              "url": "https://elreferente.es/actualidad/kintai-cierra-una-linea-de-financiacion-de-hasta-250-me/"
+            },
+            {
+              "title": "Avançsa prevé convertir en acciones un préstamo de 4,5 millones a Qilimanjaro",
+              "url": "https://www.expansion.com/catalunya/2026/12/21/holding-publico-avancsa-entra-capital-qilimanjaro.html"
+            }
+          ]
+        },
+        {
+          "slug": "podcasts",
+          "title": "Podcasts",
+          "lang": "en",
+          "count": 2,
+          "path": "briefings/2026-12-22/podcasts.html",
+          "headlines": [
+            {
+              "title": "Cathy Nunez on who owns code written by agents",
+              "url": "https://softwareengineeringdaily.com/podcasts/leading-engineering-teams-through-ai-adoption/"
+            },
+            {
+              "title": "Jared Friedman on how Y Combinator builds software for founders",
+              "url": "https://latent.space/p/yc-ai/"
+            }
+          ]
+        }
+      ]
+    },
     {
       "date": "2026-12-21",
       "published_at": "2026-12-21T11:00:00Z",
