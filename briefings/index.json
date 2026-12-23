@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T11:12:59Z",
+  "generated_at": "2026-12-23T11:09:40Z",
   "subjects": [
     {
       "slug": "observability",
@@ -28,6 +28,143 @@
     }
   ],
   "editions": [
+    {
+      "date": "2026-12-23",
+      "published_at": "2026-12-23T11:00:00Z",
+      "window": {
+        "start": "2026-12-22T11:00:04Z",
+        "end": "2026-12-23T11:00:00Z",
+        "duration": "23:59:56"
+      },
+      "path": "briefings/2026-12-23/index.html",
+      "total_items": 20,
+      "subjects": [
+        {
+          "slug": "observability",
+          "title": "Observability",
+          "lang": "en",
+          "count": 6,
+          "path": "briefings/2026-12-23/observability.html",
+          "headlines": [
+            {
+              "title": "Grafana 13.4.1 fixes seven security vulnerabilities",
+              "url": "https://github.com/grafana/grafana/releases/tag/v13.4.1"
+            },
+            {
+              "title": "SigNoz starts writing logs in two formats during JSON migration",
+              "url": "https://github.com/SigNoz/signoz/releases/tag/v0.157.0"
+            },
+            {
+              "title": "OpenObserve 1.3 adds structured profiles for distributed queries",
+              "url": "https://github.com/openobserve/openobserve/releases/tag/v1.3.0"
+            },
+            {
+              "title": "OpenTelemetry fixes a shutdown crash in the Prometheus remote write exporter",
+              "url": "https://github.com/open-telemetry/opentelemetry-collector-contrib/pull/54680"
+            },
+            {
+              "title": "Mimir propagates shard errors in cardinality queries",
+              "url": "https://github.com/grafana/mimir/pull/17810"
+            },
+            {
+              "title": "Netdata adds SQL Server blocking and deadlock alerts",
+              "url": "https://github.com/netdata/netdata/pull/25713"
+            }
+          ]
+        },
+        {
+          "slug": "ai",
+          "title": "AI industry & research",
+          "lang": "en",
+          "count": 7,
+          "path": "briefings/2026-12-23/ai.html",
+          "headlines": [
+            {
+              "title": "OpenAI requires approved safety cases for research jobs involving inference",
+              "url": "https://openai.com/index/openai-safety-cases-update"
+            },
+            {
+              "title": "Moonshot releases Kimi K3.2 Flash",
+              "url": "https://siliconangle.com/2026/12/22/moonshot-launches-kimi-k3-2-flash-the-companys-first-small-model-for-everyday-work/"
+            },
+            {
+              "title": "Superhuman settles lawsuit over Grammarly’s Expert Review feature",
+              "url": "https://www.theverge.com/ai-artificial-intelligence/1061790/grammarly-expert-review-ai-lawsuit-settlement"
+            },
+            {
+              "title": "OpenAI adds GPT-6.3 Astra to ChatGPT for Financial Services",
+              "url": "https://openai.com/index/chatgpt-financial-services-updates"
+            },
+            {
+              "title": "Cognition releases Devin for iPhone and iPad",
+              "url": "https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/"
+            },
+            {
+              "title": "Indian nonprofit challenges access rules for AI assistants on WhatsApp",
+              "url": "https://techcrunch.com/2026/12/22/indian-nonprofit-asks-competition-regulator-to-block-muse-on-whatsapp-unless-rival-ai-assistants-are-allowed/"
+            },
+            {
+              "title": "Instinct brings Amazon shopping recommendations to messaging apps",
+              "url": "https://the-decoder.com/amazon-opens-its-product-catalog-to-ai-assistant-instinct/"
+            }
+          ]
+        },
+        {
+          "slug": "agentic-ai",
+          "title": "Agentic AI papers",
+          "lang": "en",
+          "count": 6,
+          "path": "briefings/2026-12-23/agentic-ai.html",
+          "headlines": [
+            {
+              "title": "Tool-calling agents struggle when users change constraints",
+              "url": "https://arxiv.org/abs/2612.36176"
+            },
+            {
+              "title": "ETHOGRAM turns recurring tool calls into regression test candidates",
+              "url": "https://arxiv.org/abs/2612.35583"
+            },
+            {
+              "title": "How benchmark design affects claims about unfamiliar environments",
+              "url": "https://arxiv.org/abs/2612.36344"
+            },
+            {
+              "title": "Tools Inside-Out tests when agents should decline a function call",
+              "url": "https://arxiv.org/abs/2612.35696"
+            },
+            {
+              "title": "MobiCLI tests mobile agents across graphical and command-line interfaces",
+              "url": "https://arxiv.org/abs/2612.37049"
+            },
+            {
+              "title": "LegitOnEdge measures how device choice affects agent reliability",
+              "url": "https://arxiv.org/abs/2612.35587"
+            }
+          ]
+        },
+        {
+          "slug": "spanish-startups",
+          "title": "Spanish startups",
+          "lang": "es",
+          "count": 0,
+          "path": "briefings/2026-12-23/spanish-startups.html",
+          "headlines": []
+        },
+        {
+          "slug": "podcasts",
+          "title": "Podcasts",
+          "lang": "en",
+          "count": 1,
+          "path": "briefings/2026-12-23/podcasts.html",
+          "headlines": [
+            {
+              "title": "Sergey Levine on what robots can learn in simulation",
+              "url": "https://www.dwarkesh.com/p/sergey-levine-2"
+            }
+          ]
+        }
+      ]
+    },
     {
       "date": "2026-12-22",
       "published_at": "2026-12-22T11:00:04Z",

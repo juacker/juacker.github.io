@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <title>Daily briefing · Wednesday 23 December 2026 · Juan Cañete</title>
+  <meta name="description" content="Daily briefing of Wednesday 23 December 2026: 20 items across 5 subjects.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://juacker.github.io/briefings/2026-12-23/">
+  <meta property="og:site_name" content="Juan Cañete">
+  <meta property="og:title" content="Daily briefing · Wednesday 23 December 2026">
+  <meta property="og:description" content="Daily briefing of Wednesday 23 December 2026: 20 items across 5 subjects.">
+  <meta property="og:image" content="https://juacker.github.io/assets/social-card.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Daily briefing · Wednesday 23 December 2026">
+  <meta name="twitter:description" content="Daily briefing of Wednesday 23 December 2026: 20 items across 5 subjects.">
+  <meta name="twitter:image" content="https://juacker.github.io/assets/social-card.png">
+  <link rel="icon" type="image/svg+xml" href="../../favicon.svg">
+  <link rel="stylesheet" href="../../assets/site.css?v=5">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="wrap site-header__inner">
+      <a class="site-header__brand" href="../../">Juan Cañete</a>
+      <nav class="site-nav" aria-label="Main">
+        <ul role="list">
+          <li><a href="../../briefings/">Briefings</a></li>
+          <li><a href="../../cv.html">CV</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" class="briefing briefing--edition">
+    <header class="briefing__head">
+      <p class="briefing__eyebrow"><a href="../">All briefings</a> / Daily briefing</p>
+      <h1 class="briefing__title">Wednesday 23 December 2026</h1>
+      <p class="briefing__meta">20 items · 5 subjects · Coverage window 22 Dec 2026 11:00:04 UTC to 23 Dec 2026 11:00:00 UTC (23:59:56)</p>
+      <nav class="edition-toc" aria-label="Subjects in this edition">
+        <ul role="list">
+          <li><a href="#observability">Observability <span class="edition-toc__count">6<span class="visually-hidden"> items</span></span></a></li>
+          <li><a href="#ai">AI industry &amp; research <span class="edition-toc__count">7<span class="visually-hidden"> items</span></span></a></li>
+          <li><a href="#agentic-ai">Agentic AI papers <span class="edition-toc__count">6<span class="visually-hidden"> items</span></span></a></li>
+          <li><a href="#spanish-startups">Spanish startups <span class="lang-badge" aria-hidden="true">ES</span><span class="visually-hidden"> (in Spanish)</span> <span class="edition-toc__count">0<span class="visually-hidden"> items</span></span></a></li>
+          <li><a href="#podcasts">Podcasts <span class="edition-toc__count">1<span class="visually-hidden"> item</span></span></a></li>
+        </ul>
+      </nav>
+    </header>
+    <div class="briefing__subjects">
+      <section class="subject" id="observability" aria-labelledby="observability-title">
+        <h2 class="subject__title" id="observability-title">Observability</h2>
+        <p class="subject__meta">6 items</p>
+        <ul class="subject__items" role="list">
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://github.com/grafana/grafana/releases/tag/v13.4.1">Grafana 13.4.1 fixes seven security vulnerabilities</a></h3>
+            <p class="subject__source">Grafana</p>
+            <p class="subject__summary">The patch addresses seven CVEs. It also changes Git Sync to preserve user annotations in files and report which annotations it ignores.</p>
+          </li>
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://github.com/SigNoz/signoz/releases/tag/v0.157.0">SigNoz starts writing logs in two formats during JSON migration</a></h3>
+            <p class="subject__source">SigNoz</p>
+            <p class="subject__summary">Version 0.157.0 begins migrating log bodies to native JSON storage. During the transition, collectors need more CPU and memory, while ClickHouse needs more CPU and disk space for logs.</p>
+          </li>
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://github.com/openobserve/openobserve/releases/tag/v1.3.0">OpenObserve 1.3 adds structured profiles for distributed queries</a></h3>
+            <p class="subject__source">OpenObserve</p>
+            <p class="subject__summary">Users can opt into structured profiling for distributed EXPLAIN ANALYZE queries. The release also adds an organization-level overview endpoint and a redesigned home page.</p>
+          </li>
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://github.com/open-telemetry/opentelemetry-collector-contrib/pull/54680">OpenTelemetry fixes a shutdown crash in the Prometheus remote write exporter</a></h3>
+            <p class="subject__source">OpenTelemetry</p>
+            <p class="subject__summary">The merged fix waits for pending metric writes before closing the write-ahead log. If the log fails to reopen, the exporter returns an error instead of crashing.</p>
+          </li>
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://github.com/grafana/mimir/pull/17810">Mimir propagates shard errors in cardinality queries</a></h3>
+            <p class="subject__source">Grafana Mimir</p>
+            <p class="subject__summary">The merged change returns the failing shard’s status for requests split across multiple shards. It covers both active series and active native histogram metrics.</p>
+          </li>
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://github.com/netdata/netdata/pull/25713">Netdata adds SQL Server blocking and deadlock alerts</a></h3>
+            <p class="subject__source">Netdata</p>
+            <p class="subject__summary">The merged collector change tracks the longest current wait and the age of the oldest open user transaction. The earlier chart showed only how many processes were blocked.</p>
+          </li>
+        </ul>
+      </section>
+      <section class="subject" id="ai" aria-labelledby="ai-title">
+        <h2 class="subject__title" id="ai-title">AI industry &amp; research</h2>
+        <p class="subject__meta">7 items</p>
+        <ul class="subject__items" role="list">
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://openai.com/index/openai-safety-cases-update">OpenAI requires approved safety cases for research jobs involving inference</a></h3>
+            <p class="subject__source">OpenAI</p>
+            <p class="subject__summary">OpenAI says its Control Room system automatically checks that each job has approval before it runs. The assessments cover alignment, monitoring and security safeguards.</p>
+          </li>
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://siliconangle.com/2026/12/22/moonshot-launches-kimi-k3-2-flash-the-companys-first-small-model-for-everyday-work/">Moonshot releases Kimi K3.2 Flash</a></h3>
+            <p class="subject__source">SiliconANGLE</p>
+            <p class="subject__summary">Moonshot introduced its first smaller model for routine tasks. The company designed it to reduce response times and inference costs.</p>
+          </li>
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://www.theverge.com/ai-artificial-intelligence/1061790/grammarly-expert-review-ai-lawsuit-settlement">Superhuman settles lawsuit over Grammarly’s Expert Review feature</a></h3>
+            <p class="subject__source">The Verge</p>
+            <p class="subject__summary">The settlement concerns AI-generated feedback attributed to named journalists and other experts. The authors challenged the use of their identities without permission.</p>
+          </li>
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://openai.com/index/chatgpt-financial-services-updates">OpenAI adds GPT-6.3 Astra to ChatGPT for Financial Services</a></h3>
+            <p class="subject__source">OpenAI</p>
+            <p class="subject__summary">The update adds company screening tools and expands the financial data available for searches. Analysts can use the tools to narrow a list of companies before comparing them.</p>
+          </li>
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/">Cognition releases Devin for iPhone and iPad</a></h3>
+            <p class="subject__source">TechCrunch</p>
+            <p class="subject__summary">Developers can assign coding tasks to the agent, review pull requests and merge changes from the mobile app.</p>
+          </li>
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://techcrunch.com/2026/12/22/indian-nonprofit-asks-competition-regulator-to-block-muse-on-whatsapp-unless-rival-ai-assistants-are-allowed/">Indian nonprofit challenges access rules for AI assistants on WhatsApp</a></h3>
+            <p class="subject__source">TechCrunch</p>
+            <p class="subject__summary">The group asked India’s competition regulator to block Meta’s Muse on WhatsApp unless rival assistants receive access. The request follows the launch of Muse in India.</p>
+          </li>
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://the-decoder.com/amazon-opens-its-product-catalog-to-ai-assistant-instinct/">Instinct brings Amazon shopping recommendations to messaging apps</a></h3>
+            <p class="subject__source">The Decoder</p>
+            <p class="subject__summary">The assistant uses Amazon’s Alexa for Shopping service to recommend products in iMessage and RCS conversations. It draws on earlier preferences and budgets, while checkout remains outside the chat.</p>
+          </li>
+        </ul>
+      </section>
+      <section class="subject" id="agentic-ai" aria-labelledby="agentic-ai-title">
+        <h2 class="subject__title" id="agentic-ai-title">Agentic AI papers</h2>
+        <p class="subject__meta">6 items</p>
+        <ul class="subject__items" role="list">
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://arxiv.org/abs/2612.36176">Tool-calling agents struggle when users change constraints</a></h3><small class="zotero-label">Added to Zotero</small>
+            <p class="subject__source">arXiv</p>
+            <p class="subject__summary">Researchers tested dialogues in which users withheld approval, revised requirements or asked for verification. Training on these interactions improved single-attempt success by 6.49 to 8.80 percentage points.</p>
+          </li>
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://arxiv.org/abs/2612.35583">ETHOGRAM turns recurring tool calls into regression test candidates</a></h3>
+            <p class="subject__source">arXiv</p>
+            <p class="subject__summary">The system groups production traces by the sequence of tools an agent used. The authors reduced recurring traffic to a few hundred candidate scenarios for regression testing.</p>
+          </li>
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://arxiv.org/abs/2612.36344">How benchmark design affects claims about unfamiliar environments</a></h3>
+            <p class="subject__source">arXiv</p>
+            <p class="subject__summary">The authors account for the use of benchmark results to select systems. In an exploratory analysis, distributing 72 tasks across more scenes raised the share of gains they could statistically certify from zero to about 70%.</p>
+          </li>
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://arxiv.org/abs/2612.35696">Tools Inside-Out tests when agents should decline a function call</a></h3>
+            <p class="subject__source">arXiv</p>
+            <p class="subject__summary">The study examines tools that appear relevant but cannot fulfill a request. Two-stage training raised single-turn accuracy on BFCL from 62.6% to 75% for Llama 3.2 3B Instruct.</p>
+          </li>
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://arxiv.org/abs/2612.37049">MobiCLI tests mobile agents across graphical and command-line interfaces</a></h3>
+            <p class="subject__source">arXiv</p>
+            <p class="subject__summary">The authors paired task verification with learning from previous attempts in a system called MobiMux. They report gains of up to 16.4 percentage points in task success with general-purpose models.</p>
+          </li>
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://arxiv.org/abs/2612.35587">LegitOnEdge measures how device choice affects agent reliability</a></h3>
+            <p class="subject__source">arXiv</p>
+            <p class="subject__summary">At matched model capability, a configuration could complete multistep tasks on one device and almost none on another. The benchmark ranks configurations using reliability measurements and deployment priorities.</p>
+          </li>
+        </ul>
+      </section>
+      <section class="subject" id="spanish-startups" aria-labelledby="spanish-startups-title">
+        <h2 class="subject__title" id="spanish-startups-title">Spanish startups</h2>
+        <p class="subject__meta">0 items · In Spanish</p>
+        <p class="subject__empty" lang="es">No se verificó ninguna noticia que cumpliera los criterios en esta ventana.</p>
+      </section>
+      <section class="subject" id="podcasts" aria-labelledby="podcasts-title">
+        <h2 class="subject__title" id="podcasts-title">Podcasts</h2>
+        <p class="subject__meta">1 item</p>
+        <ul class="subject__items" role="list">
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://www.dwarkesh.com/p/sergey-levine-2">Sergey Levine on what robots can learn in simulation</a></h3>
+            <p class="subject__source">Dwarkesh Podcast</p>
+            <p class="subject__summary">Physical Intelligence co-founder Sergey Levine and Dwarkesh Patel discuss how reinforcement learning in simulated environments transfers to physical robots. They examine where training still requires real-world data.</p>
+          </li>
+        </ul>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <h2 class="visually-hidden">Contact</h2>
+      <ul role="list">
+        <li><a href="../../">Home</a></li>
+        <li><a href="mailto:juacker@komlog.org">juacker@komlog.org</a></li>
+        <li><a href="https://github.com/juacker">GitHub</a></li>
+        <li><a href="https://linkedin.com/in/juacker">LinkedIn</a></li>
+      </ul>
+    </div>
+  </footer>
+</body>
+</html>
