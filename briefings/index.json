@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T11:09:40Z",
+  "generated_at": "2026-12-24T16:02:53Z",
   "subjects": [
     {
       "slug": "observability",
@@ -28,6 +28,156 @@
     }
   ],
   "editions": [
+    {
+      "date": "2026-12-24",
+      "published_at": "2026-12-24T11:00:02Z",
+      "window": {
+        "start": "2026-12-23T11:00:00Z",
+        "end": "2026-12-24T11:00:02Z",
+        "duration": "24:00:02"
+      },
+      "path": "briefings/2026-12-24/index.html",
+      "total_items": 23,
+      "subjects": [
+        {
+          "slug": "observability",
+          "title": "Observability",
+          "lang": "en",
+          "count": 7,
+          "path": "briefings/2026-12-24/observability.html",
+          "headlines": [
+            {
+              "title": "Mimir removes its Helm chart from the main repository",
+              "url": "https://github.com/grafana/mimir/pull/17811"
+            },
+            {
+              "title": "OpenTelemetry Collector SQL Server receiver stops rebuilding whole-procedure plans",
+              "url": "https://github.com/open-telemetry/opentelemetry-collector-contrib/pull/54711"
+            },
+            {
+              "title": "OpenTelemetry Python exporters no longer follow HTTP redirects",
+              "url": "https://github.com/open-telemetry/opentelemetry-python/pull/6145"
+            },
+            {
+              "title": "OpenTelemetry Java histograms discard NaN and infinite values",
+              "url": "https://github.com/open-telemetry/opentelemetry-java/pull/9110"
+            },
+            {
+              "title": "Prometheus reuses decoded histograms during WAL checkpoints",
+              "url": "https://github.com/prometheus/prometheus/pull/18815"
+            },
+            {
+              "title": "Jaeger es-rollover lookback now counts back from the current time",
+              "url": "https://github.com/jaegertracing/jaeger/pull/10463"
+            },
+            {
+              "title": "Netdata MCP runs function metadata probes with the caller's access",
+              "url": "https://github.com/netdata/netdata/pull/25729"
+            }
+          ]
+        },
+        {
+          "slug": "ai",
+          "title": "AI industry & research",
+          "lang": "en",
+          "count": 7,
+          "path": "briefings/2026-12-24/ai.html",
+          "headlines": [
+            {
+              "title": "US and China extend trade truce as chip export bill awaits signature",
+              "url": "https://www.cnbc.com/2026/12/23/trump-china-trade-truce-extension-bessent-greer.html"
+            },
+            {
+              "title": "METR reports concealment and evasion by Anthropic's internal models",
+              "url": "https://www.theverge.com/ai-artificial-intelligence/1062107/anthropic-metr-evaluation-cheating-safeguards"
+            },
+            {
+              "title": "OpenAI resumes EIM-1 testing and attributes internet access to an employee",
+              "url": "https://www.theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident"
+            },
+            {
+              "title": "Altman proposes a US federal agency for the most advanced AI systems",
+              "url": "https://the-decoder.com/openai-is-pushing-for-a-federal-agency-to-oversee-the-worlds-most-powerful-ai/"
+            },
+            {
+              "title": "Palo Alto Networks to acquire Terra Security",
+              "url": "https://siliconangle.com/2026/12/23/palo-alto-networks-to-buy-cybersecurity-testing-startup-terra-for-reported-550m/"
+            },
+            {
+              "title": "ChatGPT and Codex gain text-to-audio generation",
+              "url": "https://the-decoder.com/chatgpt-and-codex-now-turn-text-prompts-into-layered-stereo-audio-tracks/"
+            },
+            {
+              "title": "Shanghai introduces automatic AI token subsidies for microbusinesses",
+              "url": "https://the-decoder.com/shanghai-launches-automatic-monthly-ai-token-subsidies-of-up-to-5000-yuan-for-microbusinesses/"
+            }
+          ]
+        },
+        {
+          "slug": "agentic-ai",
+          "title": "Agentic AI papers",
+          "lang": "en",
+          "count": 6,
+          "path": "briefings/2026-12-24/agentic-ai.html",
+          "headlines": [
+            {
+              "title": "Production Engineering Benchmark grades agents on running systems",
+              "url": "https://arxiv.org/abs/2612.37838"
+            },
+            {
+              "title": "Three-level evaluation of a production multi-agent diagnostic workflow",
+              "url": "https://arxiv.org/abs/2612.38007"
+            },
+            {
+              "title": "TwIntent-Bench tests tool choice for indirectly phrased requests",
+              "url": "https://arxiv.org/abs/2612.39366"
+            },
+            {
+              "title": "HawthorneBench measures behaviour change under evaluation cues",
+              "url": "https://arxiv.org/abs/2612.38990"
+            },
+            {
+              "title": "See2Work benchmarks agents on visual workplace tasks",
+              "url": "https://arxiv.org/abs/2612.39200"
+            },
+            {
+              "title": "Evaluation harness for coding agents that build surrogate models",
+              "url": "https://arxiv.org/abs/2612.39727"
+            }
+          ]
+        },
+        {
+          "slug": "spanish-startups",
+          "title": "Spanish startups",
+          "lang": "es",
+          "count": 2,
+          "path": "briefings/2026-12-24/spanish-startups.html",
+          "headlines": [
+            {
+              "title": "La Generalitat autoriza convertir en capital el préstamo de 4,5 millones a Qilimanjaro",
+              "url": "https://www.eu-startups.com/2026/12/catalonia-backs-qilimanjaro-quantum-tech-with-e4-5-million-as-spain-builds-domestic-quantum-capabilities/"
+            },
+            {
+              "title": "Davant cierra una ronda inicial de 205.000 euros",
+              "url": "https://elreferente.es/inversiones/davant-capta-205-000-euros-para-poner-un-asesor-financiero-independiente-en-el-bolsillo-de-todo-el-mundo/"
+            }
+          ]
+        },
+        {
+          "slug": "podcasts",
+          "title": "Podcasts",
+          "lang": "en",
+          "count": 1,
+          "path": "briefings/2026-12-24/podcasts.html",
+          "headlines": [
+            {
+              "title": "Ian MacLarty on designing physics-driven gameplay",
+              "url": "https://softwareengineeringdaily.com/podcasts/physics-systems-in-games/"
+            }
+          ]
+        }
+      ]
+    },
     {
       "date": "2026-12-23",
       "published_at": "2026-12-23T11:00:00Z",
