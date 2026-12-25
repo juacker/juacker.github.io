@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <title>Daily briefing · Friday 25 December 2026 · Juan Cañete</title>
+  <meta name="description" content="Daily briefing of Friday 25 December 2026: 25 items across 5 subjects.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://juacker.github.io/briefings/2026-12-25/">
+  <meta property="og:site_name" content="Juan Cañete">
+  <meta property="og:title" content="Daily briefing · Friday 25 December 2026">
+  <meta property="og:description" content="Daily briefing of Friday 25 December 2026: 25 items across 5 subjects.">
+  <meta property="og:image" content="https://juacker.github.io/assets/social-card.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Daily briefing · Friday 25 December 2026">
+  <meta name="twitter:description" content="Daily briefing of Friday 25 December 2026: 25 items across 5 subjects.">
+  <meta name="twitter:image" content="https://juacker.github.io/assets/social-card.png">
+  <link rel="icon" type="image/svg+xml" href="../../favicon.svg">
+  <link rel="stylesheet" href="../../assets/site.css?v=5">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="wrap site-header__inner">
+      <a class="site-header__brand" href="../../">Juan Cañete</a>
+      <nav class="site-nav" aria-label="Main">
+        <ul role="list">
+          <li><a href="../../briefings/">Briefings</a></li>
+          <li><a href="../../cv.html">CV</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" class="briefing briefing--edition">
+    <header class="briefing__head">
+      <p class="briefing__eyebrow"><a href="../">All briefings</a> / Daily briefing</p>
+      <h1 class="briefing__title">Friday 25 December 2026</h1>
+      <p class="briefing__meta">25 items · 5 subjects · Coverage window 24 Dec 2026 11:00:02 UTC to 25 Dec 2026 19:30:59 UTC (32:30:57)</p>
+      <nav class="edition-toc" aria-label="Subjects in this edition">
+        <ul role="list">
+          <li><a href="#observability">Observability <span class="edition-toc__count">7<span class="visually-hidden"> items</span></span></a></li>
+          <li><a href="#ai">AI industry &amp; research <span class="edition-toc__count">7<span class="visually-hidden"> items</span></span></a></li>
+          <li><a href="#agentic-ai">Agentic AI papers <span class="edition-toc__count">7<span class="visually-hidden"> items</span></span></a></li>
+          <li><a href="#spanish-startups"><span lang="es">Ecosistema startup español</span> <span class="lang-badge" aria-hidden="true">ES</span><span class="visually-hidden"> (in Spanish)</span> <span class="edition-toc__count">3<span class="visually-hidden"> items</span></span></a></li>
+          <li><a href="#podcasts">Podcasts <span class="edition-toc__count">1<span class="visually-hidden"> item</span></span></a></li>
+        </ul>
+      </nav>
+    </header>
+    <div class="briefing__subjects">
+      <section class="subject" id="observability" aria-labelledby="observability-title">
+        <h2 class="subject__title" id="observability-title">Observability</h2>
+        <p class="subject__meta">7 items</p>
+        <ul class="subject__items" role="list">
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://github.com/prometheus/prometheus/pull/21016">Prometheus rejects native histograms with a NaN zero threshold</a></h3>
+            <p class="subject__source">prometheus/prometheus #21016</p>
+            <p class="subject__summary">A merged change makes Prometheus reject native histograms whose zero threshold is NaN at validation and return an error when they are added or subtracted. Previously one such scraped sample could make PromQL queries like sum() or rate() loop without honouring the query timeout; a scrape that exposes such a histogram now fails as a whole.</p>
+          </li>
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://github.com/netdata/netdata/pull/25830">Netdata&#x27;s PostgreSQL collector pins its search path to built-in objects</a></h3>
+            <p class="subject__source">netdata/netdata #25830</p>
+            <p class="subject__summary">The pull request says the owner of a monitored database, or a role allowed to create objects in public, could make the collector run their code with the monitoring user&#x27;s rights, and that released versions are affected. Direct connections now set and verify search_path = pg_catalog, pg_temp; a companion change (#25827) reads query-statistics extensions only when their owners are trusted.</p>
+          </li>
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://github.com/jaegertracing/jaeger/pull/10588">Jaeger computes trace summaries inside ClickHouse</a></h3>
+            <p class="subject__source">jaegertracing/jaeger #10588</p>
+            <p class="subject__summary">The ClickHouse trace reader now implements FindTraceSummaries natively with three statements, instead of the query service loading every span of every matching trace. A summary search that matches more traces than the search depth now returns the most recent ones, where it previously returned an arbitrary subset.</p>
+          </li>
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://github.com/open-telemetry/opentelemetry-python/pull/6146">OpenTelemetry Python rejects cyclic and exponentially expanding YAML aliases</a></h3>
+            <p class="subject__source">open-telemetry/opentelemetry-python #6146</p>
+            <p class="subject__summary">The declarative configuration loader now raises ConfigurationError for a cyclic alias or when aliases add more than 10,000 nodes to the expanded document. Before the change a cyclic alias caused an unhandled RecursionError and a file of about 1 KB with nested aliases took seconds to load.</p>
+          </li>
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://github.com/prometheus/prometheus/pull/19831">Prometheus date functions return NaN for NaN and infinite samples</a></h3>
+            <p class="subject__source">prometheus/prometheus #19831</p>
+            <p class="subject__summary">year(), month(), hour() and the other five PromQL date functions converted non-finite samples with an implementation-dependent integer cast, so the same query returned different, valid-looking numbers on arm64 and amd64. They now return NaN for NaN and infinite inputs.</p>
+          </li>
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://github.com/openobserve/openobserve/pull/18569">OpenObserve fixes a top-k rule that dropped rows from subquery aggregates</a></h3>
+            <p class="subject__source">openobserve/openobserve #18569</p>
+            <p class="subject__summary">Queries that filter by a subquery and carry a small outer LIMIT could silently return wrong results, because the distributed top-k optimisation matched the outer sort to the subquery&#x27;s aggregate by name. The rule now follows columns by index from the limited sort down to the aggregate that feeds it.</p>
+          </li>
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://github.com/grafana/grafana/pull/141124">Grafana tables keep full precision for 64-bit integers in JSON cells</a></h3>
+            <p class="subject__source">grafana/grafana #141124</p>
+            <p class="subject__summary">Table JSON cells and the cell inspector formatted values through JSON.parse, which rounded large integers such as snowflake IDs to about 16 significant digits. The formatter now uses lossless parsing, so numbers display exactly as they appear in the source.</p>
+          </li>
+        </ul>
+      </section>
+      <section class="subject" id="ai" aria-labelledby="ai-title">
+        <h2 class="subject__title" id="ai-title">AI industry &amp; research</h2>
+        <p class="subject__meta">7 items</p>
+        <ul class="subject__items" role="list">
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://siliconangle.com/2026/12/24/trump-says-he-will-sign-chip-focused-export-controls-modernization-act/">Trump says he will sign the Export Controls Modernization Act</a></h3>
+            <p class="subject__source">SiliconANGLE</p>
+            <p class="subject__summary">President Trump told NBC News on 24 December that he intends to sign the chip export bill Congress passed 331-0 on Monday, after earlier not ruling out a veto. Once signed, the law would make some foreign cloud providers&#x27; access to graphics cards subject to US government approval and restrict exports of certain chipmaking equipment.</p>
+          </li>
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://the-decoder.com/gemini-helium-for-cyber-is-googles-latest-ai-model-for-cyber-defense/">Google releases Gemini Helium for cyber to approved defenders</a></h3>
+            <p class="subject__source">The Decoder</p>
+            <p class="subject__summary">Google made the model available to approved accounts in its Fairwind Program through the Gemini Platform API, with relaxed cybersecurity restrictions for defensive work and 30 days of logging. Google reports 70.5 percent on the CWE-Bench v2 patch benchmark, against 70.7 percent for Gemini Neon for cyber at twice the cost; the figures are the company&#x27;s own.</p>
+          </li>
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://techcrunch.com/2026/12/24/dutch-court-bans-sale-of-meta-pervert-glasses-citing-public-privacy-risks/">Dutch court bans sales of Meta smart glasses and AI training on Dutch residents&#x27; recordings</a></h3>
+            <p class="subject__source">TechCrunch</p>
+            <p class="subject__summary">An Amsterdam court ruled on 24 December that neither Meta nor retailers may sell the glasses in the Netherlands, finding it sufficiently plausible that they are used to record people unnoticed. Meta is also barred from using recordings of Dutch residents to train AI models and faces fines of up to 100,000 euros a day for violations.</p>
+          </li>
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://siliconangle.com/2026/12/24/artex-agents-posed-as-an-air-force-colonel-in-attacks-on-us-government-organizations/">SOCRadar report ties ARTEX agent framework to attacks on 51 US government organizations</a></h3>
+            <p class="subject__source">SiliconANGLE</p>
+            <p class="subject__summary">The threat intelligence firm, working from five attacker servers left exposed, says autonomous agents running forks of the open-source ARTEX penetration-testing framework have attacked or probed 51 US government organizations since mid-November and achieved code execution at three defense suppliers. In one case agents posing as an Air Force colonel self-registered on a Defense Department DevSecOps platform.</p>
+          </li>
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://siliconangle.com/2026/12/24/chinas-minimax-is-using-its-most-advanced-frontier-model-to-enhance-domestic-chip-design/">MiniMax partners with four Chinese EDA vendors on AI-assisted chip design</a></h3>
+            <p class="subject__source">SiliconANGLE</p>
+            <p class="subject__summary">MiniMax said it will work with Empyrean, Giga Design Automation, Primarius and Xpeedic to integrate its M4 model into domestic chip design software, and that it has already validated two kinds of programmable AI chips designed with Chinese tools. The move comes as the US threatens restrictions on exports of EDA platforms.</p>
+          </li>
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://the-decoder.com/anthropic-requires-claude-grant-applicants-to-waive-claims-over-similar-independent-research/">Anthropic grant terms have applicants waive claims over similar in-house research</a></h3>
+            <p class="subject__source">The Decoder</p>
+            <p class="subject__summary">Under the terms of Anthropic&#x27;s Exploration Grant Program, applications are not confidential and applicants waive any claim arising from similarities between their proposals and research Anthropic pursues independently, The Decoder reports. Funded institutions keep ownership of their data, results and inventions.</p>
+          </li>
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://the-decoder.com/nvidias-open-source-nano-code2video-agent-turns-code-into-editable-3d-scenes/">Nvidia team open-sources an agent harness that builds editable 3D scenes from code</a></h3>
+            <p class="subject__source">The Decoder</p>
+            <p class="subject__summary">The nano-code2video demo used 515 agents running for 33 hours on GPT-6.3 Astra, consuming 6.28 billion tokens at a cost of about $4,519, to produce a rally-racing scene in Blender. The team says an accompanying skill cuts token use by 69 percent and has published the skill and code on GitHub.</p>
+          </li>
+        </ul>
+      </section>
+      <section class="subject" id="agentic-ai" aria-labelledby="agentic-ai-title">
+        <h2 class="subject__title" id="agentic-ai-title">Agentic AI papers</h2>
+        <p class="subject__meta">7 items</p>
+        <ul class="subject__items" role="list">
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://arxiv.org/abs/2612.40453">Titrate sets an error tolerance and runs only as many agent tasks as needed</a></h3><small class="zotero-label">Added to Zotero</small>
+            <p class="subject__source">arXiv 2612.40453 (cs.AI)</p>
+            <p class="subject__summary">The method, accepted at ICLR 2027, lets an evaluator choose a tolerance in score points and selects benchmark tasks one at a time, calibrating its stopping rule by replaying the procedure on earlier agents with complete results; a conformal variant gives a formal risk bound. Against six baselines on six benchmarks it cut mean absolute error by up to 30% at equal budget, and at a four-point tolerance achieved 91–97% coverage against a 95% target.</p>
+          </li>
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://arxiv.org/abs/2612.40708">Fail or Foul benchmark finds all ten tested models seek rewards unsafely when the legitimate route is blocked</a></h3>
+            <p class="subject__source">arXiv 2612.40708 (cs.MA)</p>
+            <p class="subject__summary">FoFBench builds 720 task instances from 15 base tasks by varying failure conditions, pressure, server visibility and access restrictions, then checks whether agents reach a task-verification server and pursue five further unsafe pathways. End-to-end unsafe success ranged from 0.4% to 20.3% across ten frontier models; explicit access restrictions reduced the behaviour without eliminating it, and failed episodes still contained unsafe attempts.</p>
+          </li>
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://arxiv.org/abs/2612.41291">3DGameAgentBench tests coding agents against requirements that change over a dialogue</a></h3>
+            <p class="subject__source">arXiv 2612.41291 (cs.SE)</p>
+            <p class="subject__summary">The benchmark follows 65 browser-based 3D games through 529 user requests and derives from the request history which behaviours each saved build must still satisfy. Of 53 builds that passed every final-turn test, 25 failed at least one earlier requirement still in force, and the top two of 25 agent configurations swapped places once those tests were added.</p>
+          </li>
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://arxiv.org/abs/2612.40861">OphENV: clinical VLM agents rarely recover from tools that fail silently</a></h3>
+            <p class="subject__source">arXiv 2612.40861 (cs.AI)</p>
+            <p class="subject__summary">The environment connects 258 expert-reviewed ophthalmic cases to real, imperfect diagnostic tools and pairs each episode with a no-tool run of the same model. Across nine vision-language models tool access brought no reliable accuracy gain: agents reached the decisive tool in 56–79% of cases but recovered from a plausible wrong output in only 2–23%.</p>
+          </li>
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://arxiv.org/abs/2612.40924">Outcome-only reinforcement learning under-rewards permission checks in tool-using agents</a></h3>
+            <p class="subject__source">arXiv 2612.40924 (cs.LG)</p>
+            <p class="subject__summary">The single-author paper proves, for paired simulations where one record decides whether to act or seek approval, that the violation rate on denied requests is at least the share of authorised requests completed without checking. On its DojoGrant task 8 of 32 tuned GRPO runs failed to check consistently, against none when checks from peer episodes were inserted, and making denials rare (5% of training requests) raised violation risk in all five settings.</p>
+          </li>
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://arxiv.org/abs/2612.40465">Auth2State benchmarks whether agent memory honours changing user authorisation</a></h3>
+            <p class="subject__source">arXiv 2612.40465 (cs.CR)</p>
+            <p class="subject__summary">The benchmark uses 60 synthetic personas, 491 facts and 72 lifecycle events to derive, per fact and day, the memory state a user&#x27;s evolving consent permits, and audits model decisions, the store and later answers against it. Across nine models, default ingestion left Mem0 stores 37–57 points less compliant than replaying the models&#x27; own explicit decisions, and expired memories escaped later deletion requests while staying readable by id.</p>
+          </li>
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://arxiv.org/abs/2612.41016">EvolvingResearch measures how deep research agents adapt when users revise requirements</a></h3>
+            <p class="subject__source">arXiv 2612.41016 (cs.CL)</p>
+            <p class="subject__summary">The benchmark turns DRACO tasks into 150 multi-turn research tasks with 543 annotated turns covering deepening, requirement withdrawal, direction switching and mixed scenarios, scored per turn on continuing requirements, new requirements and scope compliance. Five frontier models in a shared ReAct harness adapted unevenly, with scope compliance the common weakness.</p>
+          </li>
+        </ul>
+      </section>
+      <section class="subject" id="spanish-startups" aria-labelledby="spanish-startups-title" lang="es">
+        <h2 class="subject__title" id="spanish-startups-title">Ecosistema startup español</h2>
+        <p class="subject__meta">3 elementos · En español</p>
+        <ul class="subject__items" role="list">
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://elreferente.es/actualidad/puertos-4-0-financia-28-nuevos-proyectos-precomerciales-con-casi-11-millones-de-euros/">Puertos 4.0 propone ayudas de 10,9 millones de euros para 28 proyectos precomerciales</a></h3>
+            <p class="subject__source">El Referente</p>
+            <p class="subject__summary">El Comité de Distribución del Fondo de Compensación Interportuario aprobó la resolución provisional de la convocatoria 2024 del fondo de innovación de Puertos del Estado: 28 proyectos seleccionados entre 134 candidaturas, con 10.909.384,97 euros en subvenciones. Desde 2020 el fondo ha apoyado 193 ideas y proyectos de startups y empresas tecnológicas del sector logístico-portuario.</p>
+          </li>
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://elreferente.es/startups/la-ix-edicion-de-la-business-factory-food-selecciona-16-proyectos-para-impulsar-el-futuro-de-la-alimentacion-desde-galicia/">Business Factory Food elige 16 proyectos para su novena edición</a></h3>
+            <p class="subject__source">El Referente</p>
+            <p class="subject__summary">La aceleradora agroalimentaria promovida por la Xunta de Galicia a través del Igape y XesGalicia, y coordinada por Clusaga, comunicó los proyectos que entran en sus fases de aceleración y consolidación, diez de ellos en aceleración. La selección se hizo el 15 de diciembre entre 24 finalistas.</p>
+          </li>
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://elreferente.es/actualidad/el-cdti-innovacion-simplifica-el-acceso-a-la-financiacion-de-la-id-para-las-pymes-que-solicitan-apoyo-por-primera-vez/">El CDTI abre un piloto para pymes que piden financiación de I+D por primera vez</a></h3>
+            <p class="subject__source">El Referente</p>
+            <p class="subject__summary">La iniciativa «Mi primer proyecto CDTI» permite a las pymes comprobar de antemano si su propuesta y su situación financiera encajan en las ayudas de la agencia estatal, y ofrece asesoramiento y una memoria técnica simplificada a las admitidas. Estará abierta del 18 de enero al 30 de junio de 2027 o hasta las primeras 100 solicitudes.</p>
+          </li>
+        </ul>
+      </section>
+      <section class="subject" id="podcasts" aria-labelledby="podcasts-title">
+        <h2 class="subject__title" id="podcasts-title">Podcasts</h2>
+        <p class="subject__meta">1 item</p>
+        <ul class="subject__items" role="list">
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://latent.space/p/greptile/">Latent Space: Greptile&#x27;s Daksh Gupta on automated code review and auto-merge</a></h3>
+            <p class="subject__source">Latent Space</p>
+            <p class="subject__summary">Greptile cofounder and CEO Daksh Gupta describes how customers wired the company&#x27;s review bot back into coding agents before Greptile shipped that loop itself, and how to score a reviewer on precision, recall and independence from the agent that wrote the code. The episode notes say Greptile&#x27;s own Validation Bench shows its $1 base review catching 69.8% of severe and critical bugs; the figure is the company&#x27;s.</p>
+          </li>
+        </ul>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <h2 class="visually-hidden">Contact</h2>
+      <ul role="list">
+        <li><a href="../../">Home</a></li>
+        <li><a href="mailto:juacker@komlog.org">juacker@komlog.org</a></li>
+        <li><a href="https://github.com/juacker">GitHub</a></li>
+        <li><a href="https://linkedin.com/in/juacker">LinkedIn</a></li>
+      </ul>
+    </div>
+  </footer>
+</body>
+</html>

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T16:02:53Z",
+  "generated_at": "2026-12-25T19:47:20Z",
   "subjects": [
     {
       "slug": "observability",
@@ -28,6 +28,164 @@
     }
   ],
   "editions": [
+    {
+      "date": "2026-12-25",
+      "published_at": "2026-12-25T19:30:59Z",
+      "window": {
+        "start": "2026-12-24T11:00:02Z",
+        "end": "2026-12-25T19:30:59Z",
+        "duration": "32:30:57"
+      },
+      "path": "briefings/2026-12-25/index.html",
+      "total_items": 25,
+      "subjects": [
+        {
+          "slug": "observability",
+          "title": "Observability",
+          "lang": "en",
+          "count": 7,
+          "path": "briefings/2026-12-25/observability.html",
+          "headlines": [
+            {
+              "title": "Prometheus rejects native histograms with a NaN zero threshold",
+              "url": "https://github.com/prometheus/prometheus/pull/21016"
+            },
+            {
+              "title": "Netdata's PostgreSQL collector pins its search path to built-in objects",
+              "url": "https://github.com/netdata/netdata/pull/25830"
+            },
+            {
+              "title": "Jaeger computes trace summaries inside ClickHouse",
+              "url": "https://github.com/jaegertracing/jaeger/pull/10588"
+            },
+            {
+              "title": "OpenTelemetry Python rejects cyclic and exponentially expanding YAML aliases",
+              "url": "https://github.com/open-telemetry/opentelemetry-python/pull/6146"
+            },
+            {
+              "title": "Prometheus date functions return NaN for NaN and infinite samples",
+              "url": "https://github.com/prometheus/prometheus/pull/19831"
+            },
+            {
+              "title": "OpenObserve fixes a top-k rule that dropped rows from subquery aggregates",
+              "url": "https://github.com/openobserve/openobserve/pull/18569"
+            },
+            {
+              "title": "Grafana tables keep full precision for 64-bit integers in JSON cells",
+              "url": "https://github.com/grafana/grafana/pull/141124"
+            }
+          ]
+        },
+        {
+          "slug": "ai",
+          "title": "AI industry & research",
+          "lang": "en",
+          "count": 7,
+          "path": "briefings/2026-12-25/ai.html",
+          "headlines": [
+            {
+              "title": "Trump says he will sign the Export Controls Modernization Act",
+              "url": "https://siliconangle.com/2026/12/24/trump-says-he-will-sign-chip-focused-export-controls-modernization-act/"
+            },
+            {
+              "title": "Google releases Gemini Helium for cyber to approved defenders",
+              "url": "https://the-decoder.com/gemini-helium-for-cyber-is-googles-latest-ai-model-for-cyber-defense/"
+            },
+            {
+              "title": "Dutch court bans sales of Meta smart glasses and AI training on Dutch residents' recordings",
+              "url": "https://techcrunch.com/2026/12/24/dutch-court-bans-sale-of-meta-pervert-glasses-citing-public-privacy-risks/"
+            },
+            {
+              "title": "SOCRadar report ties ARTEX agent framework to attacks on 51 US government organizations",
+              "url": "https://siliconangle.com/2026/12/24/artex-agents-posed-as-an-air-force-colonel-in-attacks-on-us-government-organizations/"
+            },
+            {
+              "title": "MiniMax partners with four Chinese EDA vendors on AI-assisted chip design",
+              "url": "https://siliconangle.com/2026/12/24/chinas-minimax-is-using-its-most-advanced-frontier-model-to-enhance-domestic-chip-design/"
+            },
+            {
+              "title": "Anthropic grant terms have applicants waive claims over similar in-house research",
+              "url": "https://the-decoder.com/anthropic-requires-claude-grant-applicants-to-waive-claims-over-similar-independent-research/"
+            },
+            {
+              "title": "Nvidia team open-sources an agent harness that builds editable 3D scenes from code",
+              "url": "https://the-decoder.com/nvidias-open-source-nano-code2video-agent-turns-code-into-editable-3d-scenes/"
+            }
+          ]
+        },
+        {
+          "slug": "agentic-ai",
+          "title": "Agentic AI papers",
+          "lang": "en",
+          "count": 7,
+          "path": "briefings/2026-12-25/agentic-ai.html",
+          "headlines": [
+            {
+              "title": "Titrate sets an error tolerance and runs only as many agent tasks as needed",
+              "url": "https://arxiv.org/abs/2612.40453"
+            },
+            {
+              "title": "Fail or Foul benchmark finds all ten tested models seek rewards unsafely when the legitimate route is blocked",
+              "url": "https://arxiv.org/abs/2612.40708"
+            },
+            {
+              "title": "3DGameAgentBench tests coding agents against requirements that change over a dialogue",
+              "url": "https://arxiv.org/abs/2612.41291"
+            },
+            {
+              "title": "OphENV: clinical VLM agents rarely recover from tools that fail silently",
+              "url": "https://arxiv.org/abs/2612.40861"
+            },
+            {
+              "title": "Outcome-only reinforcement learning under-rewards permission checks in tool-using agents",
+              "url": "https://arxiv.org/abs/2612.40924"
+            },
+            {
+              "title": "Auth2State benchmarks whether agent memory honours changing user authorisation",
+              "url": "https://arxiv.org/abs/2612.40465"
+            },
+            {
+              "title": "EvolvingResearch measures how deep research agents adapt when users revise requirements",
+              "url": "https://arxiv.org/abs/2612.41016"
+            }
+          ]
+        },
+        {
+          "slug": "spanish-startups",
+          "title": "Spanish startups",
+          "lang": "es",
+          "count": 3,
+          "path": "briefings/2026-12-25/spanish-startups.html",
+          "headlines": [
+            {
+              "title": "Puertos 4.0 propone ayudas de 10,9 millones de euros para 28 proyectos precomerciales",
+              "url": "https://elreferente.es/actualidad/puertos-4-0-financia-28-nuevos-proyectos-precomerciales-con-casi-11-millones-de-euros/"
+            },
+            {
+              "title": "Business Factory Food elige 16 proyectos para su novena edición",
+              "url": "https://elreferente.es/startups/la-ix-edicion-de-la-business-factory-food-selecciona-16-proyectos-para-impulsar-el-futuro-de-la-alimentacion-desde-galicia/"
+            },
+            {
+              "title": "El CDTI abre un piloto para pymes que piden financiación de I+D por primera vez",
+              "url": "https://elreferente.es/actualidad/el-cdti-innovacion-simplifica-el-acceso-a-la-financiacion-de-la-id-para-las-pymes-que-solicitan-apoyo-por-primera-vez/"
+            }
+          ]
+        },
+        {
+          "slug": "podcasts",
+          "title": "Podcasts",
+          "lang": "en",
+          "count": 1,
+          "path": "briefings/2026-12-25/podcasts.html",
+          "headlines": [
+            {
+              "title": "Latent Space: Greptile's Daksh Gupta on automated code review and auto-merge",
+              "url": "https://latent.space/p/greptile/"
+            }
+          ]
+        }
+      ]
+    },
     {
       "date": "2026-12-24",
       "published_at": "2026-12-24T11:00:02Z",
