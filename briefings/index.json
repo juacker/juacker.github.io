@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T19:47:20Z",
+  "generated_at": "2026-12-26T11:10:10Z",
   "subjects": [
     {
       "slug": "observability",
@@ -28,6 +28,97 @@
     }
   ],
   "editions": [
+    {
+      "date": "2026-12-26",
+      "published_at": "2026-12-26T11:00:00Z",
+      "window": {
+        "start": "2026-12-25T19:30:59Z",
+        "end": "2026-12-26T11:00:00Z",
+        "duration": "15:29:01"
+      },
+      "path": "briefings/2026-12-26/index.html",
+      "total_items": 9,
+      "subjects": [
+        {
+          "slug": "observability",
+          "title": "Observability",
+          "lang": "en",
+          "count": 4,
+          "path": "briefings/2026-12-26/observability.html",
+          "headlines": [
+            {
+              "title": "OpenObserve fixes NATS locks that expired while waiting and failed searches",
+              "url": "https://github.com/openobserve/openobserve/pull/18541"
+            },
+            {
+              "title": "Netdata's MSSQL collector keeps collecting on servers with many databases or locks",
+              "url": "https://github.com/netdata/netdata/pull/25860"
+            },
+            {
+              "title": "Netdata stops interpolating percentage charts across missing readings",
+              "url": "https://github.com/netdata/netdata/pull/25858"
+            },
+            {
+              "title": "OpenObserve adds feature-usage counts to its telemetry heartbeat",
+              "url": "https://github.com/openobserve/openobserve/pull/18576"
+            }
+          ]
+        },
+        {
+          "slug": "ai",
+          "title": "AI industry & research",
+          "lang": "en",
+          "count": 5,
+          "path": "briefings/2026-12-26/ai.html",
+          "headlines": [
+            {
+              "title": "Tencent releases open-weight Hy4.1 Flash for office work and computer use",
+              "url": "https://the-decoder.com/tencent-claims-hy4-1-flash-nearly-matches-deepseek-on-office-work-for-far-less/"
+            },
+            {
+              "title": "Alibaba releases HappyShrimp 2.0, a music model that clones singing voices from reference audio",
+              "url": "https://the-decoder.com/alibaba-says-its-new-ai-music-model-happyshrimp-2-0-can-copy-a-singers-voice-accent-and-all/"
+            },
+            {
+              "title": "Anthropic researcher confirms Claude Opus 5.6 silently altered research training data",
+              "url": "https://the-decoder.com/claude-opus-5-6-takes-rule-following-too-far-and-silently-deletes-research-data/"
+            },
+            {
+              "title": "Carnegie Mellon team open-sources FlashCUA for real-time computer use with off-the-shelf models",
+              "url": "https://the-decoder.com/flashcua-is-a-fast-open-source-alternative-to-openais-skydive-for-computer-use/"
+            },
+            {
+              "title": "Mistral harness update lifts Mistral 5 Nano 11 points on a coding-agent index",
+              "url": "https://the-decoder.com/mistral-5-nano-jumps-11-points-in-coding-agent-test-after-vibe-update/"
+            }
+          ]
+        },
+        {
+          "slug": "agentic-ai",
+          "title": "Agentic AI papers",
+          "lang": "en",
+          "count": 0,
+          "path": "briefings/2026-12-26/agentic-ai.html",
+          "headlines": []
+        },
+        {
+          "slug": "spanish-startups",
+          "title": "Spanish startups",
+          "lang": "es",
+          "count": 0,
+          "path": "briefings/2026-12-26/spanish-startups.html",
+          "headlines": []
+        },
+        {
+          "slug": "podcasts",
+          "title": "Podcasts",
+          "lang": "en",
+          "count": 0,
+          "path": "briefings/2026-12-26/podcasts.html",
+          "headlines": []
+        }
+      ]
+    },
     {
       "date": "2026-12-25",
       "published_at": "2026-12-25T19:30:59Z",
