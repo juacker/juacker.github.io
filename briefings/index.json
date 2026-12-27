@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T11:10:10Z",
+  "generated_at": "2026-12-27T13:43:38Z",
   "subjects": [
     {
       "slug": "observability",
@@ -28,6 +28,106 @@
     }
   ],
   "editions": [
+    {
+      "date": "2026-12-27",
+      "published_at": "2026-12-27T13:31:53Z",
+      "window": {
+        "start": "2026-12-26T11:00:00Z",
+        "end": "2026-12-27T13:31:53Z",
+        "duration": "26:31:53"
+      },
+      "path": "briefings/2026-12-27/index.html",
+      "total_items": 11,
+      "subjects": [
+        {
+          "slug": "observability",
+          "title": "Observability",
+          "lang": "en",
+          "count": 6,
+          "path": "briefings/2026-12-27/observability.html",
+          "headlines": [
+            {
+              "title": "Thanos 0.43 release candidate adds Remote Write 2.0 support",
+              "url": "https://github.com/thanos-io/thanos/releases/tag/v0.43.0-rc.0"
+            },
+            {
+              "title": "Jaeger renames its trace span limit",
+              "url": "https://github.com/jaegertracing/jaeger/pull/10685"
+            },
+            {
+              "title": "OpenObserve waits for remote pipeline batches during shutdown",
+              "url": "https://github.com/openobserve/openobserve/pull/18598"
+            },
+            {
+              "title": "Netdata preserves the last saved configuration after a failed write",
+              "url": "https://github.com/netdata/netdata/pull/25877"
+            },
+            {
+              "title": "Netdata checks process IDs in its container network helper",
+              "url": "https://github.com/netdata/netdata/pull/25884"
+            },
+            {
+              "title": "OpenObserve distinguishes queue timeouts from invalid searches",
+              "url": "https://github.com/openobserve/openobserve/pull/18599"
+            }
+          ]
+        },
+        {
+          "slug": "ai",
+          "title": "AI industry & research",
+          "lang": "en",
+          "count": 4,
+          "path": "briefings/2026-12-27/ai.html",
+          "headlines": [
+            {
+              "title": "Chatbots retreat from safe medical advice under patient pressure",
+              "url": "https://the-decoder.com/dont-push-chatgpt-and-other-chatbots-too-hard-on-medical-advice-study-warns/"
+            },
+            {
+              "title": "Researchers estimate over 100,000 fabricated citations in 2025",
+              "url": "https://the-decoder.com/ai-generated-more-than-100000-fake-citations-in-scientific-papers-last-year-and-peer-review-missed-nearly-half/"
+            },
+            {
+              "title": "Tencent’s Hy World 3 makes individual 3D objects editable",
+              "url": "https://the-decoder.com/tencents-hy-world-3-turns-text-or-images-into-editable-3d-worlds/"
+            },
+            {
+              "title": "Pangram detection results vary with text import method",
+              "url": "https://the-decoder.com/pangrams-ai-detector-isnt-nearly-as-trustworthy-as-some-people-think-new-testing-shows/"
+            }
+          ]
+        },
+        {
+          "slug": "agentic-ai",
+          "title": "Agentic AI papers",
+          "lang": "en",
+          "count": 0,
+          "path": "briefings/2026-12-27/agentic-ai.html",
+          "headlines": []
+        },
+        {
+          "slug": "spanish-startups",
+          "title": "Spanish startups",
+          "lang": "es",
+          "count": 0,
+          "path": "briefings/2026-12-27/spanish-startups.html",
+          "headlines": []
+        },
+        {
+          "slug": "podcasts",
+          "title": "Podcasts",
+          "lang": "en",
+          "count": 1,
+          "path": "briefings/2026-12-27/podcasts.html",
+          "headlines": [
+            {
+              "title": "Do AI Models Know When They’re Cheating? — Daniel Balsam, Goodfire CTO",
+              "url": "https://latent.space/p/goodfire-2/"
+            }
+          ]
+        }
+      ]
+    },
     {
       "date": "2026-12-26",
       "published_at": "2026-12-26T11:00:00Z",

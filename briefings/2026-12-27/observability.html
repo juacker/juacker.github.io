@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <title>Observability · Sunday 27 December 2026 · Juan Cañete</title>
+  <meta name="description" content="Observability — 6 items from the daily briefing of Sunday 27 December 2026.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://juacker.github.io/briefings/2026-12-27/observability.html">
+  <meta property="og:site_name" content="Juan Cañete">
+  <meta property="og:title" content="Observability · Sunday 27 December 2026">
+  <meta property="og:description" content="Observability — 6 items from the daily briefing of Sunday 27 December 2026.">
+  <meta property="og:image" content="https://juacker.github.io/assets/social-card.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Observability · Sunday 27 December 2026">
+  <meta name="twitter:description" content="Observability — 6 items from the daily briefing of Sunday 27 December 2026.">
+  <meta name="twitter:image" content="https://juacker.github.io/assets/social-card.png">
+  <link rel="icon" type="image/svg+xml" href="../../favicon.svg">
+  <link rel="stylesheet" href="../../assets/site.css?v=5">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="wrap site-header__inner">
+      <a class="site-header__brand" href="../../">Juan Cañete</a>
+      <nav class="site-nav" aria-label="Main">
+        <ul role="list">
+          <li><a href="../../briefings/">Briefings</a></li>
+          <li><a href="../../cv.html">CV</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" class="briefing briefing--subject">
+    <header class="briefing__head">
+      <p class="briefing__eyebrow"><a href="index.html#observability">← Full edition</a> · Daily briefing</p>
+      <h1 class="briefing__title">Observability</h1>
+      <p class="briefing__meta">6 items · English · Coverage window 26 Dec 2026 11:00:00 UTC to 27 Dec 2026 13:31:53 UTC (26:31:53)</p>
+    </header>
+    <section class="briefing__subjects" aria-label="Stories">
+      <article class="subject">
+        <h2 class="subject__title">Stories</h2>
+        <ul class="subject__items" role="list">
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://github.com/thanos-io/thanos/releases/tag/v0.43.0-rc.0">Thanos 0.43 release candidate adds Remote Write 2.0 support</a></h3>
+            <p class="subject__source">Thanos</p>
+            <p class="subject__summary">Thanos published v0.43.0-rc.0 with support for Prometheus Remote Write 2.0 in Receive and the stateless Ruler. Ruler can now send rule metadata along with samples.</p>
+          </li>
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://github.com/jaegertracing/jaeger/pull/10685">Jaeger renames its trace span limit</a></h3>
+            <p class="subject__source">jaegertracing/jaeger on GitHub</p>
+            <p class="subject__summary">Jaeger merged a change replacing max_trace_size with max_spans_per_trace. Configurations using the old key fail startup validation unless operators disable the jaeger.query.rejectLegacyMaxTraceSize feature gate.</p>
+          </li>
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://github.com/openobserve/openobserve/pull/18598">OpenObserve waits for remote pipeline batches during shutdown</a></h3>
+            <p class="subject__source">openobserve/openobserve on GitHub</p>
+            <p class="subject__summary">OpenObserve changed how an ingester drains so that pending batches can reach remote destinations. Previously, stopping the process could discard rows still buffered in memory.</p>
+          </li>
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://github.com/netdata/netdata/pull/25877">Netdata preserves the last saved configuration after a failed write</a></h3>
+            <p class="subject__source">netdata/netdata on GitHub</p>
+            <p class="subject__summary">Netdata changed how it saves dynamic configuration files. A full disk or I/O error could previously leave a truncated file in place of the working configuration.</p>
+          </li>
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://github.com/netdata/netdata/pull/25884">Netdata checks process IDs in its container network helper</a></h3>
+            <p class="subject__source">netdata/netdata on GitHub</p>
+            <p class="subject__summary">Netdata added checks for symbolic links and invalid process IDs when reading cgroup.procs. The helper uses those IDs to identify host network interfaces for containers and virtual machines.</p>
+          </li>
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://github.com/openobserve/openobserve/pull/18599">OpenObserve distinguishes queue timeouts from invalid searches</a></h3>
+            <p class="subject__source">openobserve/openobserve on GitHub</p>
+            <p class="subject__summary">OpenObserve merged a change returning HTTP 408 when a search times out in the queue. Clients previously received HTTP 400, making it difficult to distinguish a retryable timeout from a malformed query.</p>
+          </li>
+        </ul>
+      </article>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <h2 class="visually-hidden">Contact</h2>
+      <ul role="list">
+        <li><a href="../../">Home</a></li>
+        <li><a href="mailto:juacker@komlog.org">juacker@komlog.org</a></li>
+        <li><a href="https://github.com/juacker">GitHub</a></li>
+        <li><a href="https://linkedin.com/in/juacker">LinkedIn</a></li>
+      </ul>
+    </div>
+  </footer>
+</body>
+</html>
