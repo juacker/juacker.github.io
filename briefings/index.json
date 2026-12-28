@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T13:43:38Z",
+  "generated_at": "2026-12-28T11:15:57Z",
   "subjects": [
     {
       "slug": "observability",
@@ -28,6 +28,106 @@
     }
   ],
   "editions": [
+    {
+      "date": "2026-12-28",
+      "published_at": "2026-12-28T11:00:00Z",
+      "window": {
+        "start": "2026-12-27T13:31:53Z",
+        "end": "2026-12-28T11:00:00Z",
+        "duration": "21:28:07"
+      },
+      "path": "briefings/2026-12-28/index.html",
+      "total_items": 11,
+      "subjects": [
+        {
+          "slug": "observability",
+          "title": "Observability",
+          "lang": "en",
+          "count": 6,
+          "path": "briefings/2026-12-28/observability.html",
+          "headlines": [
+            {
+              "title": "Alloy restores eBPF profiling in nested PID namespaces",
+              "url": "https://github.com/grafana/alloy/pull/8091"
+            },
+            {
+              "title": "Prometheus rejects empty Alertmanager entries without crashing",
+              "url": "https://github.com/prometheus/prometheus/pull/21003"
+            },
+            {
+              "title": "Grafana corrects rolling averages across missing samples",
+              "url": "https://github.com/grafana/grafana/pull/140368"
+            },
+            {
+              "title": "OpenTelemetry Python fixes queue capacity reporting",
+              "url": "https://github.com/open-telemetry/opentelemetry-python/pull/5896"
+            },
+            {
+              "title": "OpenObserve keeps searching accessible streams for matching traces",
+              "url": "https://github.com/openobserve/openobserve/pull/18616"
+            },
+            {
+              "title": "Grafana changes how it deletes expired annotations",
+              "url": "https://github.com/grafana/grafana/pull/141109"
+            }
+          ]
+        },
+        {
+          "slug": "ai",
+          "title": "AI industry & research",
+          "lang": "en",
+          "count": 4,
+          "path": "briefings/2026-12-28/ai.html",
+          "headlines": [
+            {
+              "title": "SK hynix begins mass production of eight-layer HBM4E memory",
+              "url": "https://siliconangle.com/2026/12/27/sk-hynixs-next-gen-eight-layer-hbm4e-memory-chip-enters-mass-production/"
+            },
+            {
+              "title": "Trump says he will let the chip export bill become law without his signature",
+              "url": "https://siliconangle.com/2026/12/27/trump-flip-flops-on-chip-export-bill-says-he-wont-sign-it-after-all-but-will-allow-it-to-become-law/"
+            },
+            {
+              "title": "Google begins rolling out cryptography safeguards for Gemini",
+              "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/"
+            },
+            {
+              "title": "Study finds that unchanged training answers can mask model backdoors",
+              "url": "https://the-decoder.com/poisonless-poisoning-lets-researchers-plant-backdoors-in-ai-models-with-tiny-tweaks-to-training-prompts/"
+            }
+          ]
+        },
+        {
+          "slug": "agentic-ai",
+          "title": "Agentic AI papers",
+          "lang": "en",
+          "count": 0,
+          "path": "briefings/2026-12-28/agentic-ai.html",
+          "headlines": []
+        },
+        {
+          "slug": "spanish-startups",
+          "title": "Spanish startups",
+          "lang": "es",
+          "count": 1,
+          "path": "briefings/2026-12-28/spanish-startups.html",
+          "headlines": [
+            {
+              "title": "IndraMind acuerda comprar los activos tecnológicos de Graphext",
+              "url": "https://www.expansion.com/empresas/2026/12/28/indra-compra-tecnologia-analisis-visualizacion-datos-espanola-graphext.html"
+            }
+          ]
+        },
+        {
+          "slug": "podcasts",
+          "title": "Podcasts",
+          "lang": "en",
+          "count": 0,
+          "path": "briefings/2026-12-28/podcasts.html",
+          "headlines": []
+        }
+      ]
+    },
     {
       "date": "2026-12-27",
       "published_at": "2026-12-27T13:31:53Z",
