@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <title>Observability · Tuesday 29 December 2026 · Juan Cañete</title>
+  <meta name="description" content="Observability — 8 items from the daily briefing of Tuesday 29 December 2026.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://juacker.github.io/briefings/2026-12-29/observability.html">
+  <meta property="og:site_name" content="Juan Cañete">
+  <meta property="og:title" content="Observability · Tuesday 29 December 2026">
+  <meta property="og:description" content="Observability — 8 items from the daily briefing of Tuesday 29 December 2026.">
+  <meta property="og:image" content="https://juacker.github.io/assets/social-card.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Observability · Tuesday 29 December 2026">
+  <meta name="twitter:description" content="Observability — 8 items from the daily briefing of Tuesday 29 December 2026.">
+  <meta name="twitter:image" content="https://juacker.github.io/assets/social-card.png">
+  <link rel="icon" type="image/svg+xml" href="../../favicon.svg">
+  <link rel="stylesheet" href="../../assets/site.css?v=5">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="wrap site-header__inner">
+      <a class="site-header__brand" href="../../">Juan Cañete</a>
+      <nav class="site-nav" aria-label="Main">
+        <ul role="list">
+          <li><a href="../../briefings/">Briefings</a></li>
+          <li><a href="../../cv.html">CV</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" class="briefing briefing--subject">
+    <header class="briefing__head">
+      <p class="briefing__eyebrow"><a href="index.html#observability">← Full edition</a> · Daily briefing</p>
+      <h1 class="briefing__title">Observability</h1>
+      <p class="briefing__meta">8 items · English · Coverage window 28 Dec 2026 11:00:00 UTC to 29 Dec 2026 13:30:39 UTC (26:30:39)</p>
+    </header>
+    <section class="briefing__subjects" aria-label="Stories">
+      <article class="subject">
+        <h2 class="subject__title">Stories</h2>
+        <ul class="subject__items" role="list">
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://github.com/SigNoz/signoz/releases/tag/v0.158.0">SigNoz starts writing log bodies to two storage formats</a></h3>
+            <p class="subject__source">SigNoz</p>
+            <p class="subject__summary">SigNoz 0.158.0 begins the migration to native JSON storage by ingesting logs twice. During the transition, collectors need more CPU and memory, and ClickHouse needs more CPU and disk space.</p>
+          </li>
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://github.com/grafana/mimir/releases/tag/mimir-3.1.12">Mimir adds native histogram checks and patches Go vulnerabilities</a></h3>
+            <p class="subject__source">Grafana Mimir</p>
+            <p class="subject__summary">Mimir 3.1.12 and 3.2.8 validate the structure of native histograms before ingestion and update Go and its networking library to address five vulnerabilities. Version 3.1.12 also fixes a validation error that could leave tenants relying on a fallback configuration without Alertmanager.</p>
+          </li>
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://github.com/jaegertracing/jaeger/pull/10618">Jaeger disables FindTraces by default in the v3 query API</a></h3>
+            <p class="subject__source">Jaeger</p>
+            <p class="subject__summary">Jaeger merged a change that makes full-trace searches return HTTP 501 or the gRPC equivalent by default. Clients can search for trace summaries and fetch individual traces by ID. The Jaeger UI already avoids the affected call.</p>
+          </li>
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://github.com/netdata/netdata/releases/tag/v2.13.2">Netdata 2.13.2 fixes relay crashes and alert API stalls</a></h3>
+            <p class="subject__source">Netdata</p>
+            <p class="subject__summary">Netdata fixed crashes on parent nodes that relay data to another parent and stopped slow metadata queries from blocking alert requests. The patch also corrects mixed labels when multiple Prometheus remote write instances run together.</p>
+          </li>
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://github.com/jaegertracing/jaeger/pull/10705">Jaeger sets a 60-second default timeout for query requests</a></h3>
+            <p class="subject__source">Jaeger</p>
+            <p class="subject__summary">A separate change merged in Jaeger limits how long the query API waits for storage. Requests over the limit return HTTP 504 or gRPC DEADLINE_EXCEEDED. Operators can adjust request_timeout for longer searches.</p>
+          </li>
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://github.com/open-telemetry/opentelemetry-collector-contrib/pull/54245">OpenTelemetry corrects tail sampling limits across shards</a></h3>
+            <p class="subject__source">OpenTelemetry Collector</p>
+            <p class="subject__summary">The Collector now divides span and byte limits across shards for negated policies nested inside “and” or “drop” rules. Previously, a 400-span-per-second limit on four shards could apply in full to each shard.</p>
+          </li>
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://github.com/prometheus/prometheus/pull/20383">Prometheus fixes false stale markers after rule reloads</a></h3>
+            <p class="subject__source">Prometheus</p>
+            <p class="subject__summary">When operators removed one of two identical rules, Prometheus could mark the surviving series stale at the same timestamp as its new samples. The merged fix marks only the removed entries stale.</p>
+          </li>
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://github.com/open-telemetry/opentelemetry-collector-contrib/pull/52992">OpenTelemetry resolves conflicting Prometheus target metadata</a></h3>
+            <p class="subject__source">OpenTelemetry Collector</p>
+            <p class="subject__summary">The Prometheus exporter now selects target_info attributes from the most recent live data point when several resources share a job and instance. If timestamps match, the last resource received wins.</p>
+          </li>
+        </ul>
+      </article>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <h2 class="visually-hidden">Contact</h2>
+      <ul role="list">
+        <li><a href="../../">Home</a></li>
+        <li><a href="mailto:juacker@komlog.org">juacker@komlog.org</a></li>
+        <li><a href="https://github.com/juacker">GitHub</a></li>
+        <li><a href="https://linkedin.com/in/juacker">LinkedIn</a></li>
+      </ul>
+    </div>
+  </footer>
+</body>
+</html>

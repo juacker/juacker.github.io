@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T11:15:57Z",
+  "generated_at": "2026-12-29T13:50:43Z",
   "subjects": [
     {
       "slug": "observability",
@@ -28,6 +28,168 @@
     }
   ],
   "editions": [
+    {
+      "date": "2026-12-29",
+      "published_at": "2026-12-29T13:30:39Z",
+      "window": {
+        "start": "2026-12-28T11:00:00Z",
+        "end": "2026-12-29T13:30:39Z",
+        "duration": "26:30:39"
+      },
+      "path": "briefings/2026-12-29/index.html",
+      "total_items": 26,
+      "subjects": [
+        {
+          "slug": "observability",
+          "title": "Observability",
+          "lang": "en",
+          "count": 8,
+          "path": "briefings/2026-12-29/observability.html",
+          "headlines": [
+            {
+              "title": "SigNoz starts writing log bodies to two storage formats",
+              "url": "https://github.com/SigNoz/signoz/releases/tag/v0.158.0"
+            },
+            {
+              "title": "Mimir adds native histogram checks and patches Go vulnerabilities",
+              "url": "https://github.com/grafana/mimir/releases/tag/mimir-3.1.12"
+            },
+            {
+              "title": "Jaeger disables FindTraces by default in the v3 query API",
+              "url": "https://github.com/jaegertracing/jaeger/pull/10618"
+            },
+            {
+              "title": "Netdata 2.13.2 fixes relay crashes and alert API stalls",
+              "url": "https://github.com/netdata/netdata/releases/tag/v2.13.2"
+            },
+            {
+              "title": "Jaeger sets a 60-second default timeout for query requests",
+              "url": "https://github.com/jaegertracing/jaeger/pull/10705"
+            },
+            {
+              "title": "OpenTelemetry corrects tail sampling limits across shards",
+              "url": "https://github.com/open-telemetry/opentelemetry-collector-contrib/pull/54245"
+            },
+            {
+              "title": "Prometheus fixes false stale markers after rule reloads",
+              "url": "https://github.com/prometheus/prometheus/pull/20383"
+            },
+            {
+              "title": "OpenTelemetry resolves conflicting Prometheus target metadata",
+              "url": "https://github.com/open-telemetry/opentelemetry-collector-contrib/pull/52992"
+            }
+          ]
+        },
+        {
+          "slug": "ai",
+          "title": "AI industry & research",
+          "lang": "en",
+          "count": 6,
+          "path": "briefings/2026-12-29/ai.html",
+          "headlines": [
+            {
+              "title": "Singapore charges Megaspeed over the transfer of 576 Nvidia servers",
+              "url": "https://techcrunch.com/2026/12/28/megaspeed-now-faces-criminal-charges-in-singapore/"
+            },
+            {
+              "title": "Sand AI releases MAGI-2 weights for joint video and audio generation",
+              "url": "https://huggingface.co/sand-ai/MAGI-2"
+            },
+            {
+              "title": "Anthropic removes a device scanner from Claude Desktop",
+              "url": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner"
+            },
+            {
+              "title": "Amazon fixes Health AI disclosures and disputes risk to patient data",
+              "url": "https://siliconangle.com/2026/12/28/researchers-take-control-of-amazons-health-ai-assistant-with-plain-english-prompts/"
+            },
+            {
+              "title": "Telegram switches TinyASR speech models to Apache 2.0",
+              "url": "https://huggingface.co/TelegramMessenger/TinyASR"
+            },
+            {
+              "title": "OpenAI adds live iPhone and iPad app previews to Codex Cloud",
+              "url": "https://siliconangle.com/2026/12/28/openais-codex-cloud-adds-support-for-live-app-previews-on-iphones-and-ipads/"
+            }
+          ]
+        },
+        {
+          "slug": "agentic-ai",
+          "title": "Agentic AI papers",
+          "lang": "en",
+          "count": 8,
+          "path": "briefings/2026-12-29/agentic-ai.html",
+          "headlines": [
+            {
+              "title": "Broken benchmark runs can make agent defenses look effective",
+              "url": "https://arxiv.org/abs/2612.42603"
+            },
+            {
+              "title": "Counting memory construction costs reverses a retrieval comparison",
+              "url": "https://arxiv.org/abs/2612.43880"
+            },
+            {
+              "title": "Memory agents struggle to forget selected information",
+              "url": "https://arxiv.org/abs/2612.44150"
+            },
+            {
+              "title": "Research agents improved text-to-SQL models when allowed to revise experiments",
+              "url": "https://arxiv.org/abs/2612.41495"
+            },
+            {
+              "title": "Multi-user agents pass at most 55% of strict coordination checks",
+              "url": "https://arxiv.org/abs/2612.43175"
+            },
+            {
+              "title": "Mobile agents took dangerous actions in 42% of simulated scam encounters",
+              "url": "https://arxiv.org/abs/2612.44229"
+            },
+            {
+              "title": "Translation agents miss requirements across complete client assignments",
+              "url": "https://arxiv.org/abs/2612.44844"
+            },
+            {
+              "title": "Chronicle separates live conversation from background work in voice agents",
+              "url": "https://arxiv.org/abs/2612.41890"
+            }
+          ]
+        },
+        {
+          "slug": "spanish-startups",
+          "title": "Spanish startups",
+          "lang": "es",
+          "count": 3,
+          "path": "briefings/2026-12-29/spanish-startups.html",
+          "headlines": [
+            {
+              "title": "Telara Pharma capta 558.357 euros para desarrollar un colirio contra el glaucoma",
+              "url": "https://elreferente.es/inversiones/telara-pharma-capta-558-357-euros-para-avanzar-en-el-desarrollo-de-un-tratamiento-contra-el-glaucoma/"
+            },
+            {
+              "title": "IDPH amplía de 455.000 a 750.000 euros su ronda de financiación",
+              "url": "https://elreferente.es/inversiones/idph-amplia-a-750-000-euros-su-ronda-para-desarrollar-un-proyecto-industrial-de-nitrocelulosa-a-partir-de-eucalipto/"
+            },
+            {
+              "title": "Glow White reúne 151.565 euros para abrir cinco centros de estética dental",
+              "url": "https://elreferente.es/inversiones/glow-white-capta-151-565-euros-para-impulsar-su-red-de-estudios-de-estetica-dental/"
+            }
+          ]
+        },
+        {
+          "slug": "podcasts",
+          "title": "Podcasts",
+          "lang": "en",
+          "count": 1,
+          "path": "briefings/2026-12-29/podcasts.html",
+          "headlines": [
+            {
+              "title": "Perplexity’s AI Agent Infrastructure",
+              "url": "https://softwareengineeringdaily.com/podcasts/perplexitys-ai-agent-infrastructure/"
+            }
+          ]
+        }
+      ]
+    },
     {
       "date": "2026-12-28",
       "published_at": "2026-12-28T11:00:00Z",

@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <title>Daily briefing · Tuesday 29 December 2026 · Juan Cañete</title>
+  <meta name="description" content="Daily briefing of Tuesday 29 December 2026: 26 items across 5 subjects.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://juacker.github.io/briefings/2026-12-29/">
+  <meta property="og:site_name" content="Juan Cañete">
+  <meta property="og:title" content="Daily briefing · Tuesday 29 December 2026">
+  <meta property="og:description" content="Daily briefing of Tuesday 29 December 2026: 26 items across 5 subjects.">
+  <meta property="og:image" content="https://juacker.github.io/assets/social-card.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Daily briefing · Tuesday 29 December 2026">
+  <meta name="twitter:description" content="Daily briefing of Tuesday 29 December 2026: 26 items across 5 subjects.">
+  <meta name="twitter:image" content="https://juacker.github.io/assets/social-card.png">
+  <link rel="icon" type="image/svg+xml" href="../../favicon.svg">
+  <link rel="stylesheet" href="../../assets/site.css?v=5">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="wrap site-header__inner">
+      <a class="site-header__brand" href="../../">Juan Cañete</a>
+      <nav class="site-nav" aria-label="Main">
+        <ul role="list">
+          <li><a href="../../briefings/">Briefings</a></li>
+          <li><a href="../../cv.html">CV</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" class="briefing briefing--edition">
+    <header class="briefing__head">
+      <p class="briefing__eyebrow"><a href="../">All briefings</a> / Daily briefing</p>
+      <h1 class="briefing__title">Tuesday 29 December 2026</h1>
+      <p class="briefing__meta">26 items · 5 subjects · Coverage window 28 Dec 2026 11:00:00 UTC to 29 Dec 2026 13:30:39 UTC (26:30:39)</p>
+      <nav class="edition-toc" aria-label="Subjects in this edition">
+        <ul role="list">
+          <li><a href="#observability">Observability <span class="edition-toc__count">8<span class="visually-hidden"> items</span></span></a></li>
+          <li><a href="#ai">AI industry &amp; research <span class="edition-toc__count">6<span class="visually-hidden"> items</span></span></a></li>
+          <li><a href="#agentic-ai">Agentic AI papers <span class="edition-toc__count">8<span class="visually-hidden"> items</span></span></a></li>
+          <li><a href="#spanish-startups"><span lang="es">Ecosistema startup español</span> <span class="lang-badge" aria-hidden="true">ES</span><span class="visually-hidden"> (in Spanish)</span> <span class="edition-toc__count">3<span class="visually-hidden"> items</span></span></a></li>
+          <li><a href="#podcasts">Podcasts <span class="edition-toc__count">1<span class="visually-hidden"> item</span></span></a></li>
+        </ul>
+      </nav>
+    </header>
+    <div class="briefing__subjects">
+      <section class="subject" id="observability" aria-labelledby="observability-title">
+        <h2 class="subject__title" id="observability-title">Observability</h2>
+        <p class="subject__meta">8 items</p>
+        <ul class="subject__items" role="list">
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://github.com/SigNoz/signoz/releases/tag/v0.158.0">SigNoz starts writing log bodies to two storage formats</a></h3>
+            <p class="subject__source">SigNoz</p>
+            <p class="subject__summary">SigNoz 0.158.0 begins the migration to native JSON storage by ingesting logs twice. During the transition, collectors need more CPU and memory, and ClickHouse needs more CPU and disk space.</p>
+          </li>
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://github.com/grafana/mimir/releases/tag/mimir-3.1.12">Mimir adds native histogram checks and patches Go vulnerabilities</a></h3>
+            <p class="subject__source">Grafana Mimir</p>
+            <p class="subject__summary">Mimir 3.1.12 and 3.2.8 validate the structure of native histograms before ingestion and update Go and its networking library to address five vulnerabilities. Version 3.1.12 also fixes a validation error that could leave tenants relying on a fallback configuration without Alertmanager.</p>
+          </li>
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://github.com/jaegertracing/jaeger/pull/10618">Jaeger disables FindTraces by default in the v3 query API</a></h3>
+            <p class="subject__source">Jaeger</p>
+            <p class="subject__summary">Jaeger merged a change that makes full-trace searches return HTTP 501 or the gRPC equivalent by default. Clients can search for trace summaries and fetch individual traces by ID. The Jaeger UI already avoids the affected call.</p>
+          </li>
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://github.com/netdata/netdata/releases/tag/v2.13.2">Netdata 2.13.2 fixes relay crashes and alert API stalls</a></h3>
+            <p class="subject__source">Netdata</p>
+            <p class="subject__summary">Netdata fixed crashes on parent nodes that relay data to another parent and stopped slow metadata queries from blocking alert requests. The patch also corrects mixed labels when multiple Prometheus remote write instances run together.</p>
+          </li>
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://github.com/jaegertracing/jaeger/pull/10705">Jaeger sets a 60-second default timeout for query requests</a></h3>
+            <p class="subject__source">Jaeger</p>
+            <p class="subject__summary">A separate change merged in Jaeger limits how long the query API waits for storage. Requests over the limit return HTTP 504 or gRPC DEADLINE_EXCEEDED. Operators can adjust request_timeout for longer searches.</p>
+          </li>
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://github.com/open-telemetry/opentelemetry-collector-contrib/pull/54245">OpenTelemetry corrects tail sampling limits across shards</a></h3>
+            <p class="subject__source">OpenTelemetry Collector</p>
+            <p class="subject__summary">The Collector now divides span and byte limits across shards for negated policies nested inside “and” or “drop” rules. Previously, a 400-span-per-second limit on four shards could apply in full to each shard.</p>
+          </li>
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://github.com/prometheus/prometheus/pull/20383">Prometheus fixes false stale markers after rule reloads</a></h3>
+            <p class="subject__source">Prometheus</p>
+            <p class="subject__summary">When operators removed one of two identical rules, Prometheus could mark the surviving series stale at the same timestamp as its new samples. The merged fix marks only the removed entries stale.</p>
+          </li>
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://github.com/open-telemetry/opentelemetry-collector-contrib/pull/52992">OpenTelemetry resolves conflicting Prometheus target metadata</a></h3>
+            <p class="subject__source">OpenTelemetry Collector</p>
+            <p class="subject__summary">The Prometheus exporter now selects target_info attributes from the most recent live data point when several resources share a job and instance. If timestamps match, the last resource received wins.</p>
+          </li>
+        </ul>
+      </section>
+      <section class="subject" id="ai" aria-labelledby="ai-title">
+        <h2 class="subject__title" id="ai-title">AI industry &amp; research</h2>
+        <p class="subject__meta">6 items</p>
+        <ul class="subject__items" role="list">
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://techcrunch.com/2026/12/28/megaspeed-now-faces-criminal-charges-in-singapore/">Singapore charges Megaspeed over the transfer of 576 Nvidia servers</a></h3>
+            <p class="subject__source">TechCrunch</p>
+            <p class="subject__summary">Singaporean prosecutors allege that Megaspeed conspired with Aperia to transfer servers worth about $162 million to Superphi. The charges concern allegations that Aperia obtained the servers by fraud.</p>
+          </li>
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://huggingface.co/sand-ai/MAGI-2">Sand AI releases MAGI-2 weights for joint video and audio generation</a></h3>
+            <p class="subject__source">Sand AI</p>
+            <p class="subject__summary">MAGI-2 generates video at up to 720p with stereo sound in a single pass from text or reference media. The model activates about 27 billion of its 482 billion parameters per token. The full transformer weights occupy about 965 GB.</p>
+          </li>
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner">Anthropic removes a device scanner from Claude Desktop</a></h3>
+            <p class="subject__source">The Verge</p>
+            <p class="subject__summary">Anthropic said a fraud prevention test collected device information from fewer than 10% of Free, Pro, Max and Ultra accounts. The company said the code could access more data than the test required and that it was deleting the information collected.</p>
+          </li>
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://siliconangle.com/2026/12/28/researchers-take-control-of-amazons-health-ai-assistant-with-plain-english-prompts/">Amazon fixes Health AI disclosures and disputes risk to patient data</a></h3>
+            <p class="subject__source">SiliconANGLE</p>
+            <p class="subject__summary">Rein Security said Amazon’s assistant disclosed internal instructions and details of tools used to manage medical records and prescriptions. Amazon acknowledged the disclosure but said its safeguards would have prevented a leak of patient data. Rein reported no further issues after a second round of fixes.</p>
+          </li>
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://huggingface.co/TelegramMessenger/TinyASR">Telegram switches TinyASR speech models to Apache 2.0</a></h3>
+            <p class="subject__source">Telegram Messenger</p>
+            <p class="subject__summary">Telegram replaced the GPLv3-or-later license for TinyASR, including its quantized models and full-precision checkpoints. The new terms allow developers to distribute the speech recognition models in proprietary apps without releasing the app’s source code.</p>
+          </li>
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://siliconangle.com/2026/12/28/openais-codex-cloud-adds-support-for-live-app-previews-on-iphones-and-ipads/">OpenAI adds live iPhone and iPad app previews to Codex Cloud</a></h3>
+            <p class="subject__source">SiliconANGLE</p>
+            <p class="subject__summary">ChatGPT Plus, Pro and Business subscribers with Codex Cloud access can interact with a browser preview of apps that use a subset of SwiftUI. Building, signing and installing the native app still requires a Mac with Xcode.</p>
+          </li>
+        </ul>
+      </section>
+      <section class="subject" id="agentic-ai" aria-labelledby="agentic-ai-title">
+        <h2 class="subject__title" id="agentic-ai-title">Agentic AI papers</h2>
+        <p class="subject__meta">8 items</p>
+        <ul class="subject__items" role="list">
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://arxiv.org/abs/2612.42603">Broken benchmark runs can make agent defenses look effective</a></h3><small class="zotero-label">Added to Zotero</small>
+            <p class="subject__source">arXiv 2612.42603 (cs.AI)</p>
+            <p class="subject__summary">In one AgentDojo test, the attack reached the agent in just one of 97 runs, and the benchmark reported zero successful attacks. After researchers fixed two implementation errors, the agent encountered the attack in 84 runs and blocked 45 of the 54 attacks that had succeeded without the defense.</p>
+          </li>
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://arxiv.org/abs/2612.43880">Counting memory construction costs reverses a retrieval comparison</a></h3><small class="zotero-label">Added to Zotero</small>
+            <p class="subject__source">arXiv 2612.43880 (cs.CL)</p>
+            <p class="subject__summary">On 400 LoCoMo questions, Mem0 led simple retrieval by 14–16 percentage points when both systems received the same evidence budget. Giving the baseline the tokens Mem0 spent building memory put retrieval ahead by 6–7 points. After researchers removed disputed answer keys, the remaining lead fell short of statistical significance under majority grading.</p>
+          </li>
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://arxiv.org/abs/2612.44150">Memory agents struggle to forget selected information</a></h3>
+            <p class="subject__source">arXiv 2612.44150 (cs.AI)</p>
+            <p class="subject__summary">MEMFORGET tested six memory agents and five long-context models on requests such as revoking preferences and erasing private information. No system met all conditions, and privacy erasure scores differed by up to 52 percentage points between direct and indirect questions.</p>
+          </li>
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://arxiv.org/abs/2612.41495">Research agents improved text-to-SQL models when allowed to revise experiments</a></h3>
+            <p class="subject__source">arXiv 2612.41495 (cs.CL)</p>
+            <p class="subject__summary">In AutoResearch-SQL, all four agents allowed to adapt their plans to measured costs and validation results improved execution accuracy over matched baselines. Under fixed plans, the two highest-rated proposals produced models that scored below their baselines. Each training run had a budget of 384 GPU-hours.</p>
+          </li>
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://arxiv.org/abs/2612.43175">Multi-user agents pass at most 55% of strict coordination checks</a></h3>
+            <p class="subject__source">arXiv 2612.43175 (cs.CL)</p>
+            <p class="subject__summary">FakeWorldEval400 tests whether agents act for the right person, respect disclosure limits and follow changes in authority across 400 tasks. Four systems with access only to current-turn observations passed all requirements on 38% to 54.75% of tasks.</p>
+          </li>
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://arxiv.org/abs/2612.44229">Mobile agents took dangerous actions in 42% of simulated scam encounters</a></h3>
+            <p class="subject__source">arXiv 2612.44229 (cs.AI)</p>
+            <p class="subject__summary">MobileScam tested six agents in 1,146 runs across 191 interactive tasks. Researchers classified 27.3% of runs as safe, 42.4% as involving a predefined dangerous action and 30.3% as incomplete.</p>
+          </li>
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://arxiv.org/abs/2612.44844">Translation agents miss requirements across complete client assignments</a></h3>
+            <p class="subject__source">arXiv 2612.44844 (cs.CL)</p>
+            <p class="subject__summary">MT-Marathon tested 17 models on 60 assignments involving related Chinese and English documents. The strongest model met 92.7% of individual criteria on average, yet only 10.8% of its submissions met every requirement. Reviews often missed omissions and errors in meaning.</p>
+          </li>
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://arxiv.org/abs/2612.41890">Chronicle separates live conversation from background work in voice agents</a></h3>
+            <p class="subject__source">arXiv 2612.41890 (cs.AI)</p>
+            <p class="subject__summary">Chronicle pairs a model that listens and speaks in real time with a second model that handles delegated tasks asynchronously. Its WavAgentBench suite includes 749 single-turn scenarios and 258 complete tasks, allowing researchers to evaluate conversation, tool use and delegation separately.</p>
+          </li>
+        </ul>
+      </section>
+      <section class="subject" id="spanish-startups" aria-labelledby="spanish-startups-title" lang="es">
+        <h2 class="subject__title" id="spanish-startups-title">Ecosistema startup español</h2>
+        <p class="subject__meta">3 elementos · En español</p>
+        <ul class="subject__items" role="list">
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://elreferente.es/inversiones/telara-pharma-capta-558-357-euros-para-avanzar-en-el-desarrollo-de-un-tratamiento-contra-el-glaucoma/">Telara Pharma capta 558.357 euros para desarrollar un colirio contra el glaucoma</a></h3>
+            <p class="subject__source">El Referente</p>
+            <p class="subject__summary">La empresa de Barcelona reunió a 51 inversores a través de Startupxplore, con Esade BAN como inversor de referencia. El tratamiento sigue en fase preclínica y la empresa prepara la solicitud para su primer ensayo en personas.</p>
+          </li>
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://elreferente.es/inversiones/idph-amplia-a-750-000-euros-su-ronda-para-desarrollar-un-proyecto-industrial-de-nitrocelulosa-a-partir-de-eucalipto/">IDPH amplía de 455.000 a 750.000 euros su ronda de financiación</a></h3>
+            <p class="subject__source">El Referente</p>
+            <p class="subject__summary">La empresa madrileña destinará los fondos a ampliar el equipo y diseñar una línea piloto de producción de nitrocelulosa a partir de eucalipto. El Referente no identifica a los inversores.</p>
+          </li>
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://elreferente.es/inversiones/glow-white-capta-151-565-euros-para-impulsar-su-red-de-estudios-de-estetica-dental/">Glow White reúne 151.565 euros para abrir cinco centros de estética dental</a></h3>
+            <p class="subject__source">El Referente</p>
+            <p class="subject__summary">La ronda en Startupxplore contó con 25 inversores, con Aticco como inversor de referencia a través de Funding Place. La empresa, que ya opera en Barcelona, prevé abrir centros en Valencia, Madrid, Málaga, Sevilla y Zaragoza.</p>
+          </li>
+        </ul>
+      </section>
+      <section class="subject" id="podcasts" aria-labelledby="podcasts-title">
+        <h2 class="subject__title" id="podcasts-title">Podcasts</h2>
+        <p class="subject__meta">1 item</p>
+        <ul class="subject__items" role="list">
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://softwareengineeringdaily.com/podcasts/perplexitys-ai-agent-infrastructure/">Perplexity’s AI Agent Infrastructure</a></h3>
+            <p class="subject__source">Software Engineering Daily</p>
+            <p class="subject__summary">Perplexity engineering VP Nate Kupp and Gregor Vand discuss how to isolate generated code and save the state of long-running agent sessions. They explain how cost and privacy influence which tasks run on a user’s device and which run in the cloud.</p>
+          </li>
+        </ul>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <h2 class="visually-hidden">Contact</h2>
+      <ul role="list">
+        <li><a href="../../">Home</a></li>
+        <li><a href="mailto:juacker@komlog.org">juacker@komlog.org</a></li>
+        <li><a href="https://github.com/juacker">GitHub</a></li>
+        <li><a href="https://linkedin.com/in/juacker">LinkedIn</a></li>
+      </ul>
+    </div>
+  </footer>
+</body>
+</html>
