@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <title>Observability · Wednesday 30 December 2026 · Juan Cañete</title>
+  <meta name="description" content="Observability — 8 items from the daily briefing of Wednesday 30 December 2026.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://juacker.github.io/briefings/2026-12-30/observability.html">
+  <meta property="og:site_name" content="Juan Cañete">
+  <meta property="og:title" content="Observability · Wednesday 30 December 2026">
+  <meta property="og:description" content="Observability — 8 items from the daily briefing of Wednesday 30 December 2026.">
+  <meta property="og:image" content="https://juacker.github.io/assets/social-card.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Observability · Wednesday 30 December 2026">
+  <meta name="twitter:description" content="Observability — 8 items from the daily briefing of Wednesday 30 December 2026.">
+  <meta name="twitter:image" content="https://juacker.github.io/assets/social-card.png">
+  <link rel="icon" type="image/svg+xml" href="../../favicon.svg">
+  <link rel="stylesheet" href="../../assets/site.css?v=5">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="wrap site-header__inner">
+      <a class="site-header__brand" href="../../">Juan Cañete</a>
+      <nav class="site-nav" aria-label="Main">
+        <ul role="list">
+          <li><a href="../../briefings/">Briefings</a></li>
+          <li><a href="../../cv.html">CV</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" class="briefing briefing--subject">
+    <header class="briefing__head">
+      <p class="briefing__eyebrow"><a href="index.html#observability">← Full edition</a> · Daily briefing</p>
+      <h1 class="briefing__title">Observability</h1>
+      <p class="briefing__meta">8 items · English · Coverage window 29 Dec 2026 13:30:39 UTC to 30 Dec 2026 11:00:00 UTC (21:29:21)</p>
+    </header>
+    <section class="briefing__subjects" aria-label="Stories">
+      <article class="subject">
+        <h2 class="subject__title">Stories</h2>
+        <ul class="subject__items" role="list">
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://github.com/openobserve/openobserve/pull/18691">OpenObserve surfaces missing data in cross-cluster PromQL queries</a></h3>
+            <p class="subject__source">OpenObserve</p>
+            <p class="subject__summary">A failed peer could leave a PromQL query with partial results and an HTTP 200 response. OpenObserve merged a change that passes the error to the cluster leader so it can distinguish a failed stream from a complete result.</p>
+          </li>
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://github.com/open-telemetry/opentelemetry-python/pull/6002">OpenTelemetry Python fixes a histogram error that could stop metric exports</a></h3>
+            <p class="subject__source">OpenTelemetry Python</p>
+            <p class="subject__summary">The SDK could stop its periodic export thread when a cumulative exponential histogram received its first negative value after a positive-only interval. The merged fix initializes previously empty buckets when new measurements arrive.</p>
+          </li>
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://github.com/grafana/mimir/pull/17735">Mimir corrects a query optimization that could change quantiles</a></h3>
+            <p class="subject__source">Grafana Mimir</p>
+            <p class="subject__summary">An experimental optimization could apply a label filter before a function removed or replaced that label, dropping histogram buckets or entire series. Mimir merged a fix that prevents these filters from moving across affected functions and count_values.</p>
+          </li>
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://github.com/netdata/netdata/pull/25941">Netdata fixes a retention scan that could erase metric history</a></h3>
+            <p class="subject__source">Netdata</p>
+            <p class="subject__summary">Under extreme cardinality protection, the agent could repeatedly try to clear an empty metric until it aborted, or discard long-term history prematurely. The merged change counts only metrics that still have stored data when deciding whether to clean up an archived instance.</p>
+          </li>
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://github.com/grafana/grafana/pull/140006">Grafana adds Kubernetes export for individual alert and recording rules</a></h3>
+            <p class="subject__source">Grafana</p>
+            <p class="subject__summary">Grafana merged an export action for individual Grafana-managed rules. It retrieves the rule through the v1beta1 API and removes server-managed metadata and status fields from the downloadable YAML or JSON manifest.</p>
+          </li>
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://github.com/open-telemetry/opentelemetry-collector-contrib/pull/54019">OpenTelemetry Collector skips named pipes during log discovery</a></h3>
+            <p class="subject__source">OpenTelemetry Collector</p>
+            <p class="subject__summary">A file pattern matching a named pipe with no writer could stall log collection and prevent a clean shutdown. The merged fix checks file types before opening them and skips pipes, sockets and other nonregular files.</p>
+          </li>
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://github.com/vectordotdev/vector/pull/26693">Vector adds optional batch reads for Redis lists</a></h3>
+            <p class="subject__source">Vector</p>
+            <p class="subject__summary">Vector merged support for reading multiple entries in two Redis commands while preserving list order. Batching uses Redis 6.2 or later. The default remains one entry per round trip.</p>
+          </li>
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://github.com/netdata/netdata/pull/25927">Netdata changes replication scheduling to keep healthy nodes connected</a></h3>
+            <p class="subject__source">Netdata</p>
+            <p class="subject__summary">Requests for older data could repeatedly delay newer requests until the receiving parent disconnected a node after ten minutes without progress. The merged scheduler groups requests by arrival in 30-second intervals and serves the oldest group first.</p>
+          </li>
+        </ul>
+      </article>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <h2 class="visually-hidden">Contact</h2>
+      <ul role="list">
+        <li><a href="../../">Home</a></li>
+        <li><a href="mailto:juacker@komlog.org">juacker@komlog.org</a></li>
+        <li><a href="https://github.com/juacker">GitHub</a></li>
+        <li><a href="https://linkedin.com/in/juacker">LinkedIn</a></li>
+      </ul>
+    </div>
+  </footer>
+</body>
+</html>

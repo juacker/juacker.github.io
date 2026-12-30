@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T13:50:43Z",
+  "generated_at": "2026-12-30T12:06:04Z",
   "subjects": [
     {
       "slug": "observability",
@@ -28,6 +28,151 @@
     }
   ],
   "editions": [
+    {
+      "date": "2026-12-30",
+      "published_at": "2026-12-30T11:00:00Z",
+      "window": {
+        "start": "2026-12-29T13:30:39Z",
+        "end": "2026-12-30T11:00:00Z",
+        "duration": "21:29:21"
+      },
+      "path": "briefings/2026-12-30/index.html",
+      "total_items": 22,
+      "subjects": [
+        {
+          "slug": "observability",
+          "title": "Observability",
+          "lang": "en",
+          "count": 8,
+          "path": "briefings/2026-12-30/observability.html",
+          "headlines": [
+            {
+              "title": "OpenObserve surfaces missing data in cross-cluster PromQL queries",
+              "url": "https://github.com/openobserve/openobserve/pull/18691"
+            },
+            {
+              "title": "OpenTelemetry Python fixes a histogram error that could stop metric exports",
+              "url": "https://github.com/open-telemetry/opentelemetry-python/pull/6002"
+            },
+            {
+              "title": "Mimir corrects a query optimization that could change quantiles",
+              "url": "https://github.com/grafana/mimir/pull/17735"
+            },
+            {
+              "title": "Netdata fixes a retention scan that could erase metric history",
+              "url": "https://github.com/netdata/netdata/pull/25941"
+            },
+            {
+              "title": "Grafana adds Kubernetes export for individual alert and recording rules",
+              "url": "https://github.com/grafana/grafana/pull/140006"
+            },
+            {
+              "title": "OpenTelemetry Collector skips named pipes during log discovery",
+              "url": "https://github.com/open-telemetry/opentelemetry-collector-contrib/pull/54019"
+            },
+            {
+              "title": "Vector adds optional batch reads for Redis lists",
+              "url": "https://github.com/vectordotdev/vector/pull/26693"
+            },
+            {
+              "title": "Netdata changes replication scheduling to keep healthy nodes connected",
+              "url": "https://github.com/netdata/netdata/pull/25927"
+            }
+          ]
+        },
+        {
+          "slug": "ai",
+          "title": "AI industry & research",
+          "lang": "en",
+          "count": 5,
+          "path": "briefings/2026-12-30/ai.html",
+          "headlines": [
+            {
+              "title": "Google discloses theft of code from two Gemini 4 models",
+              "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/"
+            },
+            {
+              "title": "Oracle reportedly secures up to $15.7 billion from Broadcom for OpenAI chips",
+              "url": "https://www.cnbc.com/2026/12/30/oracle-broadcom-financing-openai-chips.html"
+            },
+            {
+              "title": "OpenBMB releases 4-bit weights for MiniCPM-o 5.5",
+              "url": "https://huggingface.co/openbmb/MiniCPM-o-5_5-int4"
+            },
+            {
+              "title": "Speridlabs releases Mundus Dev for generating 3D scenes on a single GPU",
+              "url": "https://huggingface.co/speridlabs/mundus-dev"
+            },
+            {
+              "title": "YiMu v1 adds synchronized speech and motion controls to MiniMax H3",
+              "url": "https://huggingface.co/YiMu-VidGen/YiMu-v1"
+            }
+          ]
+        },
+        {
+          "slug": "agentic-ai",
+          "title": "Agentic AI papers",
+          "lang": "en",
+          "count": 8,
+          "path": "briefings/2026-12-30/agentic-ai.html",
+          "headlines": [
+            {
+              "title": "Recording interrupted tool calls cuts repeat actions by coding agents",
+              "url": "https://arxiv.org/abs/2612.46686"
+            },
+            {
+              "title": "ExecSafe finds unauthorized actions even when agents finish without harm",
+              "url": "https://arxiv.org/abs/2612.46545"
+            },
+            {
+              "title": "RealCodeBench tracks whether coding agents preserve earlier requirements",
+              "url": "https://arxiv.org/abs/2612.46964"
+            },
+            {
+              "title": "RelShield derives tool restrictions from relationships in application data",
+              "url": "https://arxiv.org/abs/2612.45692"
+            },
+            {
+              "title": "Testing agents on fixed histories can favor the wrong model",
+              "url": "https://arxiv.org/abs/2612.45616"
+            },
+            {
+              "title": "Urgent wording changes which tools agents use for the same task",
+              "url": "https://arxiv.org/abs/2612.45866"
+            },
+            {
+              "title": "TeamworkBench finds that agent coordination strategies trade places across tasks",
+              "url": "https://arxiv.org/abs/2612.45869"
+            },
+            {
+              "title": "PATH trains audio agents to decide when to search the web",
+              "url": "https://arxiv.org/abs/2612.46021"
+            }
+          ]
+        },
+        {
+          "slug": "spanish-startups",
+          "title": "Spanish startups",
+          "lang": "es",
+          "count": 0,
+          "path": "briefings/2026-12-30/spanish-startups.html",
+          "headlines": []
+        },
+        {
+          "slug": "podcasts",
+          "title": "Podcasts",
+          "lang": "en",
+          "count": 1,
+          "path": "briefings/2026-12-30/podcasts.html",
+          "headlines": [
+            {
+              "title": "The Future of Computing Is a Conversation — Kwindla Hultman Kramer, Deepgram",
+              "url": "https://latent.space/p/dailygram/"
+            }
+          ]
+        }
+      ]
+    },
     {
       "date": "2026-12-29",
       "published_at": "2026-12-29T13:30:39Z",
