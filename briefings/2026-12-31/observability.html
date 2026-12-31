@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <title>Observability · Thursday 31 December 2026 · Juan Cañete</title>
+  <meta name="description" content="Observability — 8 items from the daily briefing of Thursday 31 December 2026.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://juacker.github.io/briefings/2026-12-31/observability.html">
+  <meta property="og:site_name" content="Juan Cañete">
+  <meta property="og:title" content="Observability · Thursday 31 December 2026">
+  <meta property="og:description" content="Observability — 8 items from the daily briefing of Thursday 31 December 2026.">
+  <meta property="og:image" content="https://juacker.github.io/assets/social-card.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Observability · Thursday 31 December 2026">
+  <meta name="twitter:description" content="Observability — 8 items from the daily briefing of Thursday 31 December 2026.">
+  <meta name="twitter:image" content="https://juacker.github.io/assets/social-card.png">
+  <link rel="icon" type="image/svg+xml" href="../../favicon.svg">
+  <link rel="stylesheet" href="../../assets/site.css?v=5">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="wrap site-header__inner">
+      <a class="site-header__brand" href="../../">Juan Cañete</a>
+      <nav class="site-nav" aria-label="Main">
+        <ul role="list">
+          <li><a href="../../briefings/">Briefings</a></li>
+          <li><a href="../../cv.html">CV</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" class="briefing briefing--subject">
+    <header class="briefing__head">
+      <p class="briefing__eyebrow"><a href="index.html#observability">← Full edition</a> · Daily briefing</p>
+      <h1 class="briefing__title">Observability</h1>
+      <p class="briefing__meta">8 items · English · Coverage window 30 Dec 2026 11:00:00 UTC to 31 Dec 2026 11:00:00 UTC (24:00:00)</p>
+    </header>
+    <section class="briefing__subjects" aria-label="Stories">
+      <article class="subject">
+        <h2 class="subject__title">Stories</h2>
+        <ul class="subject__items" role="list">
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://github.com/vectordotdev/vector/pull/27669">Vector fixes false delivery acknowledgments in its Kafka sink</a></h3>
+            <p class="subject__source">Vector</p>
+            <p class="subject__summary">When a field needed to construct a Kafka topic was missing, Vector could drop an event while reporting successful delivery to the source. The merged fix marks the event as rejected so end-to-end acknowledgments reflect the failure.</p>
+          </li>
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://github.com/openobserve/openobserve/pull/18733">OpenObserve keeps numeric metric labels from collapsing distinct series</a></h3>
+            <p class="subject__source">OpenObserve</p>
+            <p class="subject__summary">A pipeline that converted status codes to numbers could give 200 and 500 the same series identifier. OpenObserve merged a change that converts output labels to strings before hashing. Series already combined in storage remain merged.</p>
+          </li>
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://github.com/open-telemetry/opentelemetry-collector/pull/16764">OpenTelemetry Collector stops retry loops for oversized requests</a></h3>
+            <p class="subject__source">OpenTelemetry Collector</p>
+            <p class="subject__summary">The Collector now classifies a request larger than the entire in-memory export queue as a permanent error. Receivers configured to skip permanent failures can move past a request that could never fit.</p>
+          </li>
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://github.com/grafana/mimir/pull/17117">Mimir adds experimental query sharding by a subset of labels</a></h3>
+            <p class="subject__source">Grafana Mimir</p>
+            <p class="subject__summary">Mimir merged a query planner that can divide work using selected series labels. Operators can enable the new partitioning strategy per tenant.</p>
+          </li>
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://github.com/vectordotdev/vector/pull/24646">Vector defaults to the Kubernetes API server cache</a></h3>
+            <p class="subject__source">Vector</p>
+            <p class="subject__summary">Vector merged a new default for listing Kubernetes resources after a deployment on more than 1,000 nodes triggered simultaneous reads against etcd. Using the API server’s watch cache reduces the load on the control plane during startup.</p>
+          </li>
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://github.com/open-telemetry/opentelemetry-collector-contrib/pull/54978">OpenTelemetry’s Azure Monitor receiver requires an authentication extension</a></h3>
+            <p class="subject__source">OpenTelemetry Collector Contrib</p>
+            <p class="subject__summary">The project merged a change removing the receiver’s deprecated authentication settings. Users of those fields will need to reference an extension through auth.authenticator when they adopt the change.</p>
+          </li>
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://github.com/open-telemetry/opentelemetry-collector-contrib/pull/53900">PostgreSQL receiver adds session and checksum metrics</a></h3>
+            <p class="subject__source">OpenTelemetry Collector Contrib</p>
+            <p class="subject__summary">Six opt-in metrics from pg_stat_database track session counts, termination reasons, time spent active or idle in a transaction, and data page checksum failures. The new measurements are disabled by default.</p>
+          </li>
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://github.com/SigNoz/signoz/pull/14184">SigNoz adds a duration heatmap to trace searches</a></h3>
+            <p class="subject__source">SigNoz</p>
+            <p class="subject__summary">An optional heatmap uses the trace list’s query to show span durations in logarithmic buckets over time. Users can drag across a concentration of slow spans to narrow the search interval.</p>
+          </li>
+        </ul>
+      </article>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <h2 class="visually-hidden">Contact</h2>
+      <ul role="list">
+        <li><a href="../../">Home</a></li>
+        <li><a href="mailto:juacker@komlog.org">juacker@komlog.org</a></li>
+        <li><a href="https://github.com/juacker">GitHub</a></li>
+        <li><a href="https://linkedin.com/in/juacker">LinkedIn</a></li>
+      </ul>
+    </div>
+  </footer>
+</body>
+</html>
