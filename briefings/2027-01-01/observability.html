@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <title>Observability · Friday 1 January 2027 · Juan Cañete</title>
+  <meta name="description" content="Observability — 8 items from the daily briefing of Friday 1 January 2027.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://juacker.github.io/briefings/2027-01-01/observability.html">
+  <meta property="og:site_name" content="Juan Cañete">
+  <meta property="og:title" content="Observability · Friday 1 January 2027">
+  <meta property="og:description" content="Observability — 8 items from the daily briefing of Friday 1 January 2027.">
+  <meta property="og:image" content="https://juacker.github.io/assets/social-card.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Observability · Friday 1 January 2027">
+  <meta name="twitter:description" content="Observability — 8 items from the daily briefing of Friday 1 January 2027.">
+  <meta name="twitter:image" content="https://juacker.github.io/assets/social-card.png">
+  <link rel="icon" type="image/svg+xml" href="../../favicon.svg">
+  <link rel="stylesheet" href="../../assets/site.css?v=5">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="wrap site-header__inner">
+      <a class="site-header__brand" href="../../">Juan Cañete</a>
+      <nav class="site-nav" aria-label="Main">
+        <ul role="list">
+          <li><a href="../../briefings/">Briefings</a></li>
+          <li><a href="../../cv.html">CV</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" class="briefing briefing--subject">
+    <header class="briefing__head">
+      <p class="briefing__eyebrow"><a href="index.html#observability">← Full edition</a> · Daily briefing</p>
+      <h1 class="briefing__title">Observability</h1>
+      <p class="briefing__meta">8 items · English · Coverage window 31 Dec 2026 11:00:00 UTC to 1 Jan 2027 11:02:34 UTC (24:02:34)</p>
+    </header>
+    <section class="briefing__subjects" aria-label="Stories">
+      <article class="subject">
+        <h2 class="subject__title">Stories</h2>
+        <ul class="subject__items" role="list">
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://github.com/prometheus/prometheus/pull/19936">Prometheus fixes corruption during histogram checkpoint conversion</a></h3>
+            <p class="subject__source">Prometheus</p>
+            <p class="subject__summary">When all remaining samples used custom buckets, conversion from V2 to V1 could erase earlier records from the output buffer, corrupting the checkpoint or causing a panic. The integer and floating-point encoders now preserve those records.</p>
+          </li>
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://github.com/vectordotdev/vector/pull/27614">Vector keeps HTTP inputs running after connection errors</a></h3>
+            <p class="subject__source">Vector</p>
+            <p class="subject__summary">A failed connection could stop HTTP-based inputs and shut down Vector, or silently disable its Prometheus exporter. The server now skips failed peers and retries local resource errors after one second.</p>
+          </li>
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://github.com/prometheus/prometheus/pull/20723">Prometheus adds pattern filters for OTLP resource labels</a></h3>
+            <p class="subject__source">Prometheus</p>
+            <p class="subject__summary">An experimental flag lets operators specify which OpenTelemetry resource attributes become metric labels using include and exclude patterns. The new configuration cannot be combined with the existing attribute promotion settings.</p>
+          </li>
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://github.com/grafana/alloy/pull/8125">Grafana Alloy preserves TLS settings in Collector imports</a></h3>
+            <p class="subject__source">Grafana Alloy</p>
+            <p class="subject__summary">Converting an OpenTelemetry Collector configuration to Alloy could silently discard elliptic curve preferences and the trusted platform module configuration. The converter now copies both settings.</p>
+          </li>
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://github.com/vectordotdev/vector/pull/27730">Vector rejects log events that fail encoding for Loki</a></h3>
+            <p class="subject__source">Vector</p>
+            <p class="subject__summary">A serialization error could send an empty line to Loki and let the source count the original event as delivered. The sink now rejects the failed event.</p>
+          </li>
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://github.com/open-telemetry/opentelemetry-collector-contrib/pull/55108">OpenTelemetry enforces exact lengths for trace identifiers in logs</a></h3>
+            <p class="subject__source">OpenTelemetry Collector Contrib</p>
+            <p class="subject__summary">The Stanza parser previously padded short identifiers with zeros or truncated long ones, potentially linking logs to the wrong trace. It now requires 32 hexadecimal characters for trace IDs, 16 for span IDs and two for trace flags.</p>
+          </li>
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://github.com/vectordotdev/vector/pull/27679">Vector shortens recovery delays for single search endpoints</a></h3>
+            <p class="subject__source">Vector</p>
+            <p class="subject__summary">The default maximum wait between attempts after an Elasticsearch or OpenSearch outage falls from an hour to 30 seconds for a single endpoint. Explicit distribution settings and multi-endpoint configurations retain their previous behavior.</p>
+          </li>
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://github.com/netdata/netdata/pull/25995">Netdata identifies sessions holding SQL Server query memory</a></h3>
+            <p class="subject__source">Netdata</p>
+            <p class="subject__summary">The collector now reports the largest memory holders in the queue where a query is waiting. It joins records in the plugin so monitoring can continue when the server lacks memory to run the diagnostic join.</p>
+          </li>
+        </ul>
+      </article>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <h2 class="visually-hidden">Contact</h2>
+      <ul role="list">
+        <li><a href="../../">Home</a></li>
+        <li><a href="mailto:juacker@komlog.org">juacker@komlog.org</a></li>
+        <li><a href="https://github.com/juacker">GitHub</a></li>
+        <li><a href="https://linkedin.com/in/juacker">LinkedIn</a></li>
+      </ul>
+    </div>
+  </footer>
+</body>
+</html>

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T11:20:42Z",
+  "generated_at": "2027-01-01T11:17:34Z",
   "subjects": [
     {
       "slug": "observability",
@@ -33,6 +33,184 @@
     }
   ],
   "editions": [
+    {
+      "date": "2027-01-01",
+      "published_at": "2027-01-01T11:02:34Z",
+      "window": {
+        "start": "2026-12-31T11:00:00Z",
+        "end": "2027-01-01T11:02:34Z",
+        "duration": "24:02:34"
+      },
+      "path": "briefings/2027-01-01/index.html",
+      "total_items": 28,
+      "subjects": [
+        {
+          "slug": "observability",
+          "title": "Observability",
+          "lang": "en",
+          "count": 8,
+          "path": "briefings/2027-01-01/observability.html",
+          "headlines": [
+            {
+              "title": "Prometheus fixes corruption during histogram checkpoint conversion",
+              "url": "https://github.com/prometheus/prometheus/pull/19936"
+            },
+            {
+              "title": "Vector keeps HTTP inputs running after connection errors",
+              "url": "https://github.com/vectordotdev/vector/pull/27614"
+            },
+            {
+              "title": "Prometheus adds pattern filters for OTLP resource labels",
+              "url": "https://github.com/prometheus/prometheus/pull/20723"
+            },
+            {
+              "title": "Grafana Alloy preserves TLS settings in Collector imports",
+              "url": "https://github.com/grafana/alloy/pull/8125"
+            },
+            {
+              "title": "Vector rejects log events that fail encoding for Loki",
+              "url": "https://github.com/vectordotdev/vector/pull/27730"
+            },
+            {
+              "title": "OpenTelemetry enforces exact lengths for trace identifiers in logs",
+              "url": "https://github.com/open-telemetry/opentelemetry-collector-contrib/pull/55108"
+            },
+            {
+              "title": "Vector shortens recovery delays for single search endpoints",
+              "url": "https://github.com/vectordotdev/vector/pull/27679"
+            },
+            {
+              "title": "Netdata identifies sessions holding SQL Server query memory",
+              "url": "https://github.com/netdata/netdata/pull/25995"
+            }
+          ]
+        },
+        {
+          "slug": "ai",
+          "title": "AI industry & research",
+          "lang": "en",
+          "count": 6,
+          "path": "briefings/2027-01-01/ai.html",
+          "headlines": [
+            {
+              "title": "OpenAI patches unintended code uploads in ChatGPT Desktop",
+              "url": "https://siliconangle.com/2026/12/31/chatgpt-desktop-bug-sent-users-code-to-openai-servers/"
+            },
+            {
+              "title": "Anthropic discloses sharing Claude titles and URLs with Sift",
+              "url": "https://the-decoder.com/anthropic-discloses-a-second-claude-data-leak-involving-fraud-detection-vendor-sift/"
+            },
+            {
+              "title": "River AI releases River-1-Base after a 60-day training run",
+              "url": "https://siliconangle.com/2026/12/31/river-ai-releases-cutting-edge-river-1-base-model-developed-in-60-days/"
+            },
+            {
+              "title": "SpaceXSI opens Grok 5 beta for engineering and coding",
+              "url": "https://siliconangle.com/2026/12/31/spacexsi-opens-grok-5-beta-claiming-top-results-on-spacex-and-tesla-engineering-tests/"
+            },
+            {
+              "title": "FCC authorizes up to 88,000 Starcloud data center satellites",
+              "url": "https://siliconangle.com/2026/12/31/the-fcc-just-approved-starclouds-plan-to-put-88000-ai-data-center-satellites-into-orbit/"
+            },
+            {
+              "title": "FAA obtains an option to buy 10% of Air Space Intelligence",
+              "url": "https://siliconangle.com/2026/12/31/the-faa-secures-the-option-to-buy-potential-10-stake-in-ai-startup-air-space-intelligence/"
+            }
+          ]
+        },
+        {
+          "slug": "agentic-ai-industry",
+          "title": "Agentic AI Industry",
+          "lang": "en",
+          "count": 5,
+          "path": "briefings/2027-01-01/agentic-ai-industry.html",
+          "headlines": [
+            {
+              "title": "Qwen Code delegates tasks across workspaces",
+              "url": "https://github.com/QwenLM/qwen-code/releases/tag/v0.36.0"
+            },
+            {
+              "title": "Strands gives agents responsibility for closing MCP connections",
+              "url": "https://github.com/strands-agents/harness-sdk/releases/tag/harness-typescript/v0.9.0"
+            },
+            {
+              "title": "MCP Registry shares request limits across replicas",
+              "url": "https://github.com/modelcontextprotocol/registry/releases/tag/v1.8.64"
+            },
+            {
+              "title": "OpenClaw extends shell approvals on its long-term gateway branch",
+              "url": "https://github.com/openclaw/openclaw/releases/tag/v2026.11.36"
+            },
+            {
+              "title": "Copilot CLI preview adds a chronological view of tool calls",
+              "url": "https://github.com/github/copilot-cli/releases/tag/v1.0.130-21"
+            }
+          ]
+        },
+        {
+          "slug": "agentic-ai",
+          "title": "Agentic AI papers",
+          "lang": "en",
+          "count": 8,
+          "path": "briefings/2027-01-01/agentic-ai.html",
+          "headlines": [
+            {
+              "title": "An audit tests the graders behind 15 agent benchmarks",
+              "url": "https://arxiv.org/abs/2612.50941"
+            },
+            {
+              "title": "Consolidating agent memory changes decisions even when retrieval scores hold steady",
+              "url": "https://arxiv.org/abs/2612.49782"
+            },
+            {
+              "title": "EarliestBlame traces unnecessary access to earlier tool choices",
+              "url": "https://arxiv.org/abs/2612.50914"
+            },
+            {
+              "title": "Assayer tests whether smaller tool-using agents are safe to deploy",
+              "url": "https://arxiv.org/abs/2612.49335"
+            },
+            {
+              "title": "Timetable schedules GPU memory around pauses between agent turns",
+              "url": "https://arxiv.org/abs/2612.49771"
+            },
+            {
+              "title": "Procedo learns task milestones from successful desktop runs",
+              "url": "https://arxiv.org/abs/2612.50281"
+            },
+            {
+              "title": "BatchBench tests when desktop agents should pause for new information",
+              "url": "https://arxiv.org/abs/2612.50070"
+            },
+            {
+              "title": "FD-ToolBench separates voice agents’ tool calls from their delivery of results",
+              "url": "https://arxiv.org/abs/2612.50110"
+            }
+          ]
+        },
+        {
+          "slug": "spanish-startups",
+          "title": "Spanish startups",
+          "lang": "es",
+          "count": 1,
+          "path": "briefings/2027-01-01/spanish-startups.html",
+          "headlines": [
+            {
+              "title": "La financiación de empresas emergentes e innovadoras creció un 56,8 % en España con menos operaciones",
+              "url": "https://elreferente.es/actualidad/espana-bate-su-record-historico-de-inversion-en-empresas-tech-con-mas-de-5-000-millones-de-euros-en-2026/"
+            }
+          ]
+        },
+        {
+          "slug": "podcasts",
+          "title": "Podcasts",
+          "lang": "en",
+          "count": 0,
+          "path": "briefings/2027-01-01/podcasts.html",
+          "headlines": []
+        }
+      ]
+    },
     {
       "date": "2026-12-31",
       "published_at": "2026-12-31T11:00:00Z",

@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <title>Daily briefing · Friday 1 January 2027 · Juan Cañete</title>
+  <meta name="description" content="Daily briefing of Friday 1 January 2027: 28 items across 6 subjects.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://juacker.github.io/briefings/2027-01-01/">
+  <meta property="og:site_name" content="Juan Cañete">
+  <meta property="og:title" content="Daily briefing · Friday 1 January 2027">
+  <meta property="og:description" content="Daily briefing of Friday 1 January 2027: 28 items across 6 subjects.">
+  <meta property="og:image" content="https://juacker.github.io/assets/social-card.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Daily briefing · Friday 1 January 2027">
+  <meta name="twitter:description" content="Daily briefing of Friday 1 January 2027: 28 items across 6 subjects.">
+  <meta name="twitter:image" content="https://juacker.github.io/assets/social-card.png">
+  <link rel="icon" type="image/svg+xml" href="../../favicon.svg">
+  <link rel="stylesheet" href="../../assets/site.css?v=5">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="wrap site-header__inner">
+      <a class="site-header__brand" href="../../">Juan Cañete</a>
+      <nav class="site-nav" aria-label="Main">
+        <ul role="list">
+          <li><a href="../../briefings/">Briefings</a></li>
+          <li><a href="../../cv.html">CV</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" class="briefing briefing--edition">
+    <header class="briefing__head">
+      <p class="briefing__eyebrow"><a href="../">All briefings</a> / Daily briefing</p>
+      <h1 class="briefing__title">Friday 1 January 2027</h1>
+      <p class="briefing__meta">28 items · 6 subjects · Coverage window 31 Dec 2026 11:00:00 UTC to 1 Jan 2027 11:02:34 UTC (24:02:34)</p>
+      <nav class="edition-toc" aria-label="Subjects in this edition">
+        <ul role="list">
+          <li><a href="#observability">Observability <span class="edition-toc__count">8<span class="visually-hidden"> items</span></span></a></li>
+          <li><a href="#ai">AI industry &amp; research <span class="edition-toc__count">6<span class="visually-hidden"> items</span></span></a></li>
+          <li><a href="#agentic-ai-industry">Agentic AI Industry <span class="edition-toc__count">5<span class="visually-hidden"> items</span></span></a></li>
+          <li><a href="#agentic-ai">Agentic AI papers <span class="edition-toc__count">8<span class="visually-hidden"> items</span></span></a></li>
+          <li><a href="#spanish-startups"><span lang="es">Ecosistema startup español</span> <span class="lang-badge" aria-hidden="true">ES</span><span class="visually-hidden"> (in Spanish)</span> <span class="edition-toc__count">1<span class="visually-hidden"> item</span></span></a></li>
+          <li><a href="#podcasts">Podcasts <span class="edition-toc__count">0<span class="visually-hidden"> items</span></span></a></li>
+        </ul>
+      </nav>
+    </header>
+    <div class="briefing__subjects">
+      <section class="subject" id="observability" aria-labelledby="observability-title">
+        <h2 class="subject__title" id="observability-title">Observability</h2>
+        <p class="subject__meta">8 items</p>
+        <ul class="subject__items" role="list">
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://github.com/prometheus/prometheus/pull/19936">Prometheus fixes corruption during histogram checkpoint conversion</a></h3>
+            <p class="subject__source">Prometheus</p>
+            <p class="subject__summary">When all remaining samples used custom buckets, conversion from V2 to V1 could erase earlier records from the output buffer, corrupting the checkpoint or causing a panic. The integer and floating-point encoders now preserve those records.</p>
+          </li>
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://github.com/vectordotdev/vector/pull/27614">Vector keeps HTTP inputs running after connection errors</a></h3>
+            <p class="subject__source">Vector</p>
+            <p class="subject__summary">A failed connection could stop HTTP-based inputs and shut down Vector, or silently disable its Prometheus exporter. The server now skips failed peers and retries local resource errors after one second.</p>
+          </li>
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://github.com/prometheus/prometheus/pull/20723">Prometheus adds pattern filters for OTLP resource labels</a></h3>
+            <p class="subject__source">Prometheus</p>
+            <p class="subject__summary">An experimental flag lets operators specify which OpenTelemetry resource attributes become metric labels using include and exclude patterns. The new configuration cannot be combined with the existing attribute promotion settings.</p>
+          </li>
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://github.com/grafana/alloy/pull/8125">Grafana Alloy preserves TLS settings in Collector imports</a></h3>
+            <p class="subject__source">Grafana Alloy</p>
+            <p class="subject__summary">Converting an OpenTelemetry Collector configuration to Alloy could silently discard elliptic curve preferences and the trusted platform module configuration. The converter now copies both settings.</p>
+          </li>
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://github.com/vectordotdev/vector/pull/27730">Vector rejects log events that fail encoding for Loki</a></h3>
+            <p class="subject__source">Vector</p>
+            <p class="subject__summary">A serialization error could send an empty line to Loki and let the source count the original event as delivered. The sink now rejects the failed event.</p>
+          </li>
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://github.com/open-telemetry/opentelemetry-collector-contrib/pull/55108">OpenTelemetry enforces exact lengths for trace identifiers in logs</a></h3>
+            <p class="subject__source">OpenTelemetry Collector Contrib</p>
+            <p class="subject__summary">The Stanza parser previously padded short identifiers with zeros or truncated long ones, potentially linking logs to the wrong trace. It now requires 32 hexadecimal characters for trace IDs, 16 for span IDs and two for trace flags.</p>
+          </li>
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://github.com/vectordotdev/vector/pull/27679">Vector shortens recovery delays for single search endpoints</a></h3>
+            <p class="subject__source">Vector</p>
+            <p class="subject__summary">The default maximum wait between attempts after an Elasticsearch or OpenSearch outage falls from an hour to 30 seconds for a single endpoint. Explicit distribution settings and multi-endpoint configurations retain their previous behavior.</p>
+          </li>
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://github.com/netdata/netdata/pull/25995">Netdata identifies sessions holding SQL Server query memory</a></h3>
+            <p class="subject__source">Netdata</p>
+            <p class="subject__summary">The collector now reports the largest memory holders in the queue where a query is waiting. It joins records in the plugin so monitoring can continue when the server lacks memory to run the diagnostic join.</p>
+          </li>
+        </ul>
+      </section>
+      <section class="subject" id="ai" aria-labelledby="ai-title">
+        <h2 class="subject__title" id="ai-title">AI industry &amp; research</h2>
+        <p class="subject__meta">6 items</p>
+        <ul class="subject__items" role="list">
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://siliconangle.com/2026/12/31/chatgpt-desktop-bug-sent-users-code-to-openai-servers/">OpenAI patches unintended code uploads in ChatGPT Desktop</a></h3>
+            <p class="subject__source">SiliconANGLE</p>
+            <p class="subject__summary">When users opened a Git repository, the app sent local file changes to an analytics endpoint even with training and analytics disabled. OpenAI said it fixed the bug and deleted the uploaded data.</p>
+          </li>
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://the-decoder.com/anthropic-discloses-a-second-claude-data-leak-involving-fraud-detection-vendor-sift/">Anthropic discloses sharing Claude titles and URLs with Sift</a></h3>
+            <p class="subject__source">The Decoder</p>
+            <p class="subject__summary">Anthropic said its fraud detection provider received page URLs and titles of chats, projects and artifacts between June 2024 and December 2026. Some titles or URLs could contain prompt text. Anthropic said it was working with Sift to delete the data and that the API was unaffected.</p>
+          </li>
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://siliconangle.com/2026/12/31/river-ai-releases-cutting-edge-river-1-base-model-developed-in-60-days/">River AI releases River-1-Base after a 60-day training run</a></h3>
+            <p class="subject__source">SiliconANGLE</p>
+            <p class="subject__summary">River AI released a 2.66 trillion-parameter base model. The company reported using 1.38 million GPU hours and outperforming DeepSeek-V4-Pro-Base on 18 benchmarks in its own evaluation.</p>
+          </li>
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://siliconangle.com/2026/12/31/spacexsi-opens-grok-5-beta-claiming-top-results-on-spacex-and-tesla-engineering-tests/">SpaceXSI opens Grok 5 beta for engineering and coding</a></h3>
+            <p class="subject__source">SiliconANGLE</p>
+            <p class="subject__summary">SpaceXSI reported that Grok 5 scored 85.3% on TeslaBench, compared with 82.7% for Claude Opus 5.6. The test draws on embedded software tasks from Tesla engineers, which limits how far the comparison extends to other work.</p>
+          </li>
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://siliconangle.com/2026/12/31/the-fcc-just-approved-starclouds-plan-to-put-88000-ai-data-center-satellites-into-orbit/">FCC authorizes up to 88,000 Starcloud data center satellites</a></h3>
+            <p class="subject__source">SiliconANGLE</p>
+            <p class="subject__summary">The US Federal Communications Commission cleared Starcloud to operate a constellation in low Earth orbit for AI computing. The authorization sets a ceiling on the number of satellites the company can operate. Deployment remains a separate step.</p>
+          </li>
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://siliconangle.com/2026/12/31/the-faa-secures-the-option-to-buy-potential-10-stake-in-ai-startup-air-space-intelligence/">FAA obtains an option to buy 10% of Air Space Intelligence</a></h3>
+            <p class="subject__source">SiliconANGLE</p>
+            <p class="subject__summary">The US Federal Aviation Administration obtained a warrant to acquire shares in the company whose software it uses to simulate air traffic. The agency has no obligation to exercise the warrant and did not disclose the purchase price.</p>
+          </li>
+        </ul>
+      </section>
+      <section class="subject" id="agentic-ai-industry" aria-labelledby="agentic-ai-industry-title">
+        <h2 class="subject__title" id="agentic-ai-industry-title">Agentic AI Industry</h2>
+        <p class="subject__meta">5 items</p>
+        <ul class="subject__items" role="list">
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://github.com/QwenLM/qwen-code/releases/tag/v0.36.0">Qwen Code delegates tasks across workspaces</a></h3>
+            <p class="subject__source">Qwen Code 0.36.0</p>
+            <p class="subject__summary">A managed agent can delegate work to a session in a different workspace. The host can also disable skills for one turn or the entire session.</p>
+          </li>
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://github.com/strands-agents/harness-sdk/releases/tag/harness-typescript/v0.9.0">Strands gives agents responsibility for closing MCP connections</a></h3>
+            <p class="subject__source">Strands Harness SDK for TypeScript 0.9.0</p>
+            <p class="subject__summary">The TypeScript SDK introduces a tool provider interface and puts its MCP client behind that interface. Agents now close the connections they open, a breaking change for integrations that manage the client lifecycle.</p>
+          </li>
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://github.com/modelcontextprotocol/registry/releases/tag/v1.8.64">MCP Registry shares request limits across replicas</a></h3>
+            <p class="subject__source">MCP Registry 1.8.64</p>
+            <p class="subject__summary">Publishing and authenticated validation now draw on the same request limits for optional hosted MCP and website checks. The registry also limits requests to the same destination across hostnames and stops when throttled.</p>
+          </li>
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://github.com/openclaw/openclaw/releases/tag/v2026.11.36">OpenClaw extends shell approvals on its long-term gateway branch</a></h3>
+            <p class="subject__source">OpenClaw 2026.11.36</p>
+            <p class="subject__summary">The gateway update extends approval checks to standalone assignments and arithmetic loops. It also fixes the first MCP call for automations started during a chat and restores backups for databases registered under an earlier agent name.</p>
+          </li>
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://github.com/github/copilot-cli/releases/tag/v1.0.130-21">Copilot CLI preview adds a chronological view of tool calls</a></h3>
+            <p class="subject__source">GitHub Copilot CLI 1.0.130-21 preview</p>
+            <p class="subject__summary">Developers can display messages and tool calls in sequence when starting or resuming a session. The preview also flags rejected MCP authentication probes that previously left servers appearing connected.</p>
+          </li>
+        </ul>
+      </section>
+      <section class="subject" id="agentic-ai" aria-labelledby="agentic-ai-title">
+        <h2 class="subject__title" id="agentic-ai-title">Agentic AI papers</h2>
+        <p class="subject__meta">8 items</p>
+        <ul class="subject__items" role="list">
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://arxiv.org/abs/2612.50941">An audit tests the graders behind 15 agent benchmarks</a></h3>
+            <p class="subject__source">arXiv · 2612.50941</p>
+            <p class="subject__summary">A two-stage audit detected 70% of known grading flaws in a held-out sample, compared with 51% for a brief prompt to the same model. Simulations suggest that stable rankings after removing flagged tasks can conceal substantial grading errors.</p>
+          </li>
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://arxiv.org/abs/2612.49782">Consolidating agent memory changes decisions even when retrieval scores hold steady</a></h3><small class="zotero-label">Added to Zotero</small>
+            <p class="subject__source">arXiv · 2612.49782</p>
+            <p class="subject__summary">Across 394 workplace incident reports, the correct category appeared among the top three results 87.06% of the time with either version of memory. Classification decisions differed in 6.89% of comparisons across versions, versus 1.65% on repeat runs with unchanged memory. The study tested single decisions.</p>
+          </li>
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://arxiv.org/abs/2612.50914">EarliestBlame traces unnecessary access to earlier tool choices</a></h3><small class="zotero-label">Added to Zotero</small>
+            <p class="subject__source">arXiv · 2612.50914</p>
+            <p class="subject__summary">The method replays tool calls to find when an agent lost its last option to finish without reading sensitive records. Across 173 simulated tasks, completion without avoidable access rose 9.8 percentage points for Qwen2.5-14B and fell 1.2 points for Ministral-3-8B relative to training on whole trajectories.</p>
+          </li>
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://arxiv.org/abs/2612.49335">Assayer tests whether smaller tool-using agents are safe to deploy</a></h3>
+            <p class="subject__source">arXiv · 2612.49335</p>
+            <p class="subject__summary">Across 8,980 episodes on an Apple M4 Pro, the release checks rejected three builds despite improvements in speed and accuracy. A model that passed solved only 21% of cases across three unfamiliar request types, exposing a gap in aggregate testing.</p>
+          </li>
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://arxiv.org/abs/2612.49771">Timetable schedules GPU memory around pauses between agent turns</a></h3>
+            <p class="subject__source">arXiv · 2612.49771</p>
+            <p class="subject__summary">Timetable estimates how long agents will spend on external actions to decide which cached context to retain. Tests with three agents on vLLM achieved up to 2.1 times the throughput of the strongest baseline under contention.</p>
+          </li>
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://arxiv.org/abs/2612.50281">Procedo learns task milestones from successful desktop runs</a></h3>
+            <p class="subject__source">arXiv · 2612.50281</p>
+            <p class="subject__summary">Procedo uses at least three successful traces to infer intermediate steps and score the progress of failed runs. On OSWorld-Verified, it distinguished agents tied on final outcomes even when each agent’s runs were excluded from its own reference.</p>
+          </li>
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://arxiv.org/abs/2612.50070">BatchBench tests when desktop agents should pause for new information</a></h3>
+            <p class="subject__source">arXiv · 2612.50070</p>
+            <p class="subject__summary">In 139 paired tasks across 80 applications, initially similar screens require different actions as new information appears. Across 15 models, unauthorized changes were the most common violation, including in runs that met all task goals.</p>
+          </li>
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://arxiv.org/abs/2612.50110">FD-ToolBench separates voice agents’ tool calls from their delivery of results</a></h3>
+            <p class="subject__source">arXiv · 2612.50110</p>
+            <p class="subject__summary">The benchmark tests whether agents can call tools during ongoing conversations and deliver results when they arrive. Tests of 11 systems found differences between the two stages in both timing and correctness.</p>
+          </li>
+        </ul>
+      </section>
+      <section class="subject" id="spanish-startups" aria-labelledby="spanish-startups-title" lang="es">
+        <h2 class="subject__title" id="spanish-startups-title">Ecosistema startup español</h2>
+        <p class="subject__meta">1 elemento · En español</p>
+        <ul class="subject__items" role="list">
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://elreferente.es/actualidad/espana-bate-su-record-historico-de-inversion-en-empresas-tech-con-mas-de-5-000-millones-de-euros-en-2026/">La financiación de empresas emergentes e innovadoras creció un 56,8 % en España con menos operaciones</a></h3>
+            <p class="subject__source">El Referente · Scoutyn</p>
+            <p class="subject__summary">Según el balance de Scoutyn, las empresas españolas captaron 5.033,53 millones de euros en 2026, mientras que el número de operaciones bajó de 327 a 316. El importe medio pasó de 9,82 a 15,93 millones de euros. Las 259 operaciones financiadas exclusivamente con capital sumaron 3.841,74 millones.</p>
+          </li>
+        </ul>
+      </section>
+      <section class="subject" id="podcasts" aria-labelledby="podcasts-title">
+        <h2 class="subject__title" id="podcasts-title">Podcasts</h2>
+        <p class="subject__meta">0 items</p>
+        <p class="subject__empty">No qualifying episode with verified human speakers was found in this window.</p>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <h2 class="visually-hidden">Contact</h2>
+      <ul role="list">
+        <li><a href="../../">Home</a></li>
+        <li><a href="mailto:juacker@komlog.org">juacker@komlog.org</a></li>
+        <li><a href="https://github.com/juacker">GitHub</a></li>
+        <li><a href="https://linkedin.com/in/juacker">LinkedIn</a></li>
+      </ul>
+    </div>
+  </footer>
+</body>
+</html>
