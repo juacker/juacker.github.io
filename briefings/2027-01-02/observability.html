@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <title>Observability · Saturday 2 January 2027 · Juan Cañete</title>
+  <meta name="description" content="Observability — 8 items from the daily briefing of Saturday 2 January 2027.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://juacker.github.io/briefings/2027-01-02/observability.html">
+  <meta property="og:site_name" content="Juan Cañete">
+  <meta property="og:title" content="Observability · Saturday 2 January 2027">
+  <meta property="og:description" content="Observability — 8 items from the daily briefing of Saturday 2 January 2027.">
+  <meta property="og:image" content="https://juacker.github.io/assets/social-card.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Observability · Saturday 2 January 2027">
+  <meta name="twitter:description" content="Observability — 8 items from the daily briefing of Saturday 2 January 2027.">
+  <meta name="twitter:image" content="https://juacker.github.io/assets/social-card.png">
+  <link rel="icon" type="image/svg+xml" href="../../favicon.svg">
+  <link rel="stylesheet" href="../../assets/site.css?v=5">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="wrap site-header__inner">
+      <a class="site-header__brand" href="../../">Juan Cañete</a>
+      <nav class="site-nav" aria-label="Main">
+        <ul role="list">
+          <li><a href="../../briefings/">Briefings</a></li>
+          <li><a href="../../cv.html">CV</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" class="briefing briefing--subject">
+    <header class="briefing__head">
+      <p class="briefing__eyebrow"><a href="index.html#observability">← Full edition</a> · Daily briefing</p>
+      <h1 class="briefing__title">Observability</h1>
+      <p class="briefing__meta">8 items · English · Coverage window 1 Jan 2027 11:02:34 UTC to 2 Jan 2027 12:44:59 UTC (25:42:25)</p>
+    </header>
+    <section class="briefing__subjects" aria-label="Stories">
+      <article class="subject">
+        <h2 class="subject__title">Stories</h2>
+        <ul class="subject__items" role="list">
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://github.com/openobserve/openobserve/pull/18770">OpenObserve waits for tenant storage settings before compaction</a></h3>
+            <p class="subject__source">OpenObserve</p>
+            <p class="subject__summary">A startup race could send file lists or merged data to node storage before the system learned that an organization used its own bucket. Three background jobs now wait for account settings in builds that support customer storage.</p>
+          </li>
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://github.com/open-telemetry/opentelemetry-python/pull/6056">OpenTelemetry Python adds an experimental bridge from log events to spans</a></h3>
+            <p class="subject__source">OpenTelemetry Python</p>
+            <p class="subject__summary">The SDK can copy a named log event and its attributes to a recording span when the trace and span identifiers match. The log still reaches downstream processors, so applications can retain both representations.</p>
+          </li>
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://github.com/netdata/netdata/pull/25731">Netdata corrects overcounting in OTLP charts</a></h3>
+            <p class="subject__source">Netdata</p>
+            <p class="subject__summary">A delayed metric could cause the agent to interpolate a false data point. In the reported example, a single counter event appeared as roughly 1.6 events. The collector now timestamps every chart interval explicitly.</p>
+          </li>
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://github.com/openobserve/openobserve/pull/18776">OpenObserve preserves Prometheus labels named value</a></h3>
+            <p class="subject__source">OpenObserve</p>
+            <p class="subject__summary">Remote Write and OTLP ingestion now store the label as exported_value to avoid a collision with the numeric sample column. PromQL accepts the original name in label matchers, while results, alerts and templates use exported_value.</p>
+          </li>
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://github.com/netdata/netdata/pull/26010">Netdata fixes the comparison period for incident correlations</a></h3>
+            <p class="subject__source">Netdata</p>
+            <p class="subject__summary">The correlation tool compared an incident with itself and could return no metrics. It now honors the requested baseline or defaults to the preceding period spanning four times the incident duration.</p>
+          </li>
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://github.com/grafana/mimir/pull/17828">Grafana Mimir batches index updates during tenant cleanup</a></h3>
+            <p class="subject__source">Grafana Mimir</p>
+            <p class="subject__summary">Workers previously competed for a lock and scanned the entire index for each deleted block. The compactor now collects the deleted blocks and removes them from the in-memory index in one pass.</p>
+          </li>
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://github.com/openobserve/openobserve/pull/18716">OpenObserve keeps records with missing fields in exclusion searches</a></h3>
+            <p class="subject__source">OpenObserve</p>
+            <p class="subject__summary">Excluding HTTP 500 responses could also hide logs and spans without a status field. The revised filter retains those records, including when a search covers streams with different schemas.</p>
+          </li>
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://github.com/netdata/netdata/pull/25945">Netdata isolates syslog destinations for each alert recipient</a></h3>
+            <p class="subject__source">Netdata</p>
+            <p class="subject__summary">When alerts went to several recipients, a later recipient could inherit the previous server or port, diverting even local messages. Netdata now builds the routing options separately for each recipient.</p>
+          </li>
+        </ul>
+      </article>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <h2 class="visually-hidden">Contact</h2>
+      <ul role="list">
+        <li><a href="../../">Home</a></li>
+        <li><a href="mailto:juacker@komlog.org">juacker@komlog.org</a></li>
+        <li><a href="https://github.com/juacker">GitHub</a></li>
+        <li><a href="https://linkedin.com/in/juacker">LinkedIn</a></li>
+      </ul>
+    </div>
+  </footer>
+</body>
+</html>

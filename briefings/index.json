@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T11:17:34Z",
+  "generated_at": "2027-01-02T12:57:57Z",
   "subjects": [
     {
       "slug": "observability",
@@ -33,6 +33,126 @@
     }
   ],
   "editions": [
+    {
+      "date": "2027-01-02",
+      "published_at": "2027-01-02T12:44:59Z",
+      "window": {
+        "start": "2027-01-01T11:02:34Z",
+        "end": "2027-01-02T12:44:59Z",
+        "duration": "25:42:25"
+      },
+      "path": "briefings/2027-01-02/index.html",
+      "total_items": 14,
+      "subjects": [
+        {
+          "slug": "observability",
+          "title": "Observability",
+          "lang": "en",
+          "count": 8,
+          "path": "briefings/2027-01-02/observability.html",
+          "headlines": [
+            {
+              "title": "OpenObserve waits for tenant storage settings before compaction",
+              "url": "https://github.com/openobserve/openobserve/pull/18770"
+            },
+            {
+              "title": "OpenTelemetry Python adds an experimental bridge from log events to spans",
+              "url": "https://github.com/open-telemetry/opentelemetry-python/pull/6056"
+            },
+            {
+              "title": "Netdata corrects overcounting in OTLP charts",
+              "url": "https://github.com/netdata/netdata/pull/25731"
+            },
+            {
+              "title": "OpenObserve preserves Prometheus labels named value",
+              "url": "https://github.com/openobserve/openobserve/pull/18776"
+            },
+            {
+              "title": "Netdata fixes the comparison period for incident correlations",
+              "url": "https://github.com/netdata/netdata/pull/26010"
+            },
+            {
+              "title": "Grafana Mimir batches index updates during tenant cleanup",
+              "url": "https://github.com/grafana/mimir/pull/17828"
+            },
+            {
+              "title": "OpenObserve keeps records with missing fields in exclusion searches",
+              "url": "https://github.com/openobserve/openobserve/pull/18716"
+            },
+            {
+              "title": "Netdata isolates syslog destinations for each alert recipient",
+              "url": "https://github.com/netdata/netdata/pull/25945"
+            }
+          ]
+        },
+        {
+          "slug": "ai",
+          "title": "AI industry & research",
+          "lang": "en",
+          "count": 1,
+          "path": "briefings/2027-01-02/ai.html",
+          "headlines": [
+            {
+              "title": "Plaud plans to identify affected recordings for customers after cloud breach",
+              "url": "https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder"
+            }
+          ]
+        },
+        {
+          "slug": "agentic-ai-industry",
+          "title": "Agentic AI Industry",
+          "lang": "en",
+          "count": 5,
+          "path": "briefings/2027-01-02/agentic-ai-industry.html",
+          "headlines": [
+            {
+              "title": "MCP filesystem server 3.0 rejects unknown tool arguments",
+              "url": "https://github.com/modelcontextprotocol/servers/releases/tag/v2.11.0"
+            },
+            {
+              "title": "Qwen Code lets one worker serve multiple workspaces",
+              "url": "https://github.com/QwenLM/qwen-code/releases/tag/v0.36.1"
+            },
+            {
+              "title": "OpenClaw beta enables chat hosting on paired Macs and Linux machines by default",
+              "url": "https://github.com/openclaw/openclaw/releases/tag/v2027.1.1-beta.1"
+            },
+            {
+              "title": "Copilot CLI preview allows model changes during a turn",
+              "url": "https://github.com/github/copilot-cli/releases/tag/v1.0.130-24"
+            },
+            {
+              "title": "OpenCode’s Rust client previews four-word device pairing",
+              "url": "https://github.com/anomalyco/opencode/releases/tag/cli-rs-v0.1.0-preview.12"
+            }
+          ]
+        },
+        {
+          "slug": "agentic-ai",
+          "title": "Agentic AI papers",
+          "lang": "en",
+          "count": 0,
+          "path": "briefings/2027-01-02/agentic-ai.html",
+          "headlines": []
+        },
+        {
+          "slug": "spanish-startups",
+          "title": "Spanish startups",
+          "lang": "es",
+          "count": 0,
+          "path": "briefings/2027-01-02/spanish-startups.html",
+          "headlines": []
+        },
+        {
+          "slug": "podcasts",
+          "title": "Podcasts",
+          "lang": "en",
+          "count": 0,
+          "path": "briefings/2027-01-02/podcasts.html",
+          "headlines": []
+        }
+      ]
+    },
     {
       "date": "2027-01-01",
       "published_at": "2027-01-01T11:02:34Z",

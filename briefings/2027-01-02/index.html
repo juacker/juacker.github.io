@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <title>Daily briefing · Saturday 2 January 2027 · Juan Cañete</title>
+  <meta name="description" content="Daily briefing of Saturday 2 January 2027: 14 items across 6 subjects.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://juacker.github.io/briefings/2027-01-02/">
+  <meta property="og:site_name" content="Juan Cañete">
+  <meta property="og:title" content="Daily briefing · Saturday 2 January 2027">
+  <meta property="og:description" content="Daily briefing of Saturday 2 January 2027: 14 items across 6 subjects.">
+  <meta property="og:image" content="https://juacker.github.io/assets/social-card.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Daily briefing · Saturday 2 January 2027">
+  <meta name="twitter:description" content="Daily briefing of Saturday 2 January 2027: 14 items across 6 subjects.">
+  <meta name="twitter:image" content="https://juacker.github.io/assets/social-card.png">
+  <link rel="icon" type="image/svg+xml" href="../../favicon.svg">
+  <link rel="stylesheet" href="../../assets/site.css?v=5">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="wrap site-header__inner">
+      <a class="site-header__brand" href="../../">Juan Cañete</a>
+      <nav class="site-nav" aria-label="Main">
+        <ul role="list">
+          <li><a href="../../briefings/">Briefings</a></li>
+          <li><a href="../../cv.html">CV</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" class="briefing briefing--edition">
+    <header class="briefing__head">
+      <p class="briefing__eyebrow"><a href="../">All briefings</a> / Daily briefing</p>
+      <h1 class="briefing__title">Saturday 2 January 2027</h1>
+      <p class="briefing__meta">14 items · 6 subjects · Coverage window 1 Jan 2027 11:02:34 UTC to 2 Jan 2027 12:44:59 UTC (25:42:25)</p>
+      <nav class="edition-toc" aria-label="Subjects in this edition">
+        <ul role="list">
+          <li><a href="#observability">Observability <span class="edition-toc__count">8<span class="visually-hidden"> items</span></span></a></li>
+          <li><a href="#ai">AI industry &amp; research <span class="edition-toc__count">1<span class="visually-hidden"> item</span></span></a></li>
+          <li><a href="#agentic-ai-industry">Agentic AI Industry <span class="edition-toc__count">5<span class="visually-hidden"> items</span></span></a></li>
+          <li><a href="#agentic-ai">Agentic AI papers <span class="edition-toc__count">0<span class="visually-hidden"> items</span></span></a></li>
+          <li><a href="#spanish-startups"><span lang="es">Ecosistema startup español</span> <span class="lang-badge" aria-hidden="true">ES</span><span class="visually-hidden"> (in Spanish)</span> <span class="edition-toc__count">0<span class="visually-hidden"> items</span></span></a></li>
+          <li><a href="#podcasts">Podcasts <span class="edition-toc__count">0<span class="visually-hidden"> items</span></span></a></li>
+        </ul>
+      </nav>
+    </header>
+    <div class="briefing__subjects">
+      <section class="subject" id="observability" aria-labelledby="observability-title">
+        <h2 class="subject__title" id="observability-title">Observability</h2>
+        <p class="subject__meta">8 items</p>
+        <ul class="subject__items" role="list">
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://github.com/openobserve/openobserve/pull/18770">OpenObserve waits for tenant storage settings before compaction</a></h3>
+            <p class="subject__source">OpenObserve</p>
+            <p class="subject__summary">A startup race could send file lists or merged data to node storage before the system learned that an organization used its own bucket. Three background jobs now wait for account settings in builds that support customer storage.</p>
+          </li>
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://github.com/open-telemetry/opentelemetry-python/pull/6056">OpenTelemetry Python adds an experimental bridge from log events to spans</a></h3>
+            <p class="subject__source">OpenTelemetry Python</p>
+            <p class="subject__summary">The SDK can copy a named log event and its attributes to a recording span when the trace and span identifiers match. The log still reaches downstream processors, so applications can retain both representations.</p>
+          </li>
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://github.com/netdata/netdata/pull/25731">Netdata corrects overcounting in OTLP charts</a></h3>
+            <p class="subject__source">Netdata</p>
+            <p class="subject__summary">A delayed metric could cause the agent to interpolate a false data point. In the reported example, a single counter event appeared as roughly 1.6 events. The collector now timestamps every chart interval explicitly.</p>
+          </li>
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://github.com/openobserve/openobserve/pull/18776">OpenObserve preserves Prometheus labels named value</a></h3>
+            <p class="subject__source">OpenObserve</p>
+            <p class="subject__summary">Remote Write and OTLP ingestion now store the label as exported_value to avoid a collision with the numeric sample column. PromQL accepts the original name in label matchers, while results, alerts and templates use exported_value.</p>
+          </li>
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://github.com/netdata/netdata/pull/26010">Netdata fixes the comparison period for incident correlations</a></h3>
+            <p class="subject__source">Netdata</p>
+            <p class="subject__summary">The correlation tool compared an incident with itself and could return no metrics. It now honors the requested baseline or defaults to the preceding period spanning four times the incident duration.</p>
+          </li>
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://github.com/grafana/mimir/pull/17828">Grafana Mimir batches index updates during tenant cleanup</a></h3>
+            <p class="subject__source">Grafana Mimir</p>
+            <p class="subject__summary">Workers previously competed for a lock and scanned the entire index for each deleted block. The compactor now collects the deleted blocks and removes them from the in-memory index in one pass.</p>
+          </li>
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://github.com/openobserve/openobserve/pull/18716">OpenObserve keeps records with missing fields in exclusion searches</a></h3>
+            <p class="subject__source">OpenObserve</p>
+            <p class="subject__summary">Excluding HTTP 500 responses could also hide logs and spans without a status field. The revised filter retains those records, including when a search covers streams with different schemas.</p>
+          </li>
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://github.com/netdata/netdata/pull/25945">Netdata isolates syslog destinations for each alert recipient</a></h3>
+            <p class="subject__source">Netdata</p>
+            <p class="subject__summary">When alerts went to several recipients, a later recipient could inherit the previous server or port, diverting even local messages. Netdata now builds the routing options separately for each recipient.</p>
+          </li>
+        </ul>
+      </section>
+      <section class="subject" id="ai" aria-labelledby="ai-title">
+        <h2 class="subject__title" id="ai-title">AI industry &amp; research</h2>
+        <p class="subject__meta">1 item</p>
+        <ul class="subject__items" role="list">
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder">Plaud plans to identify affected recordings for customers after cloud breach</a></h3>
+            <p class="subject__source">The Verge</p>
+            <p class="subject__summary">Plaud said it would contact affected customers and try to identify individual files through its app after unauthorized access to recordings, transcripts and AI summaries. The company said it closed the access to its cloud storage and declined to tell The Verge how many customers were affected.</p>
+          </li>
+        </ul>
+      </section>
+      <section class="subject" id="agentic-ai-industry" aria-labelledby="agentic-ai-industry-title">
+        <h2 class="subject__title" id="agentic-ai-industry-title">Agentic AI Industry</h2>
+        <p class="subject__meta">5 items</p>
+        <ul class="subject__items" role="list">
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://github.com/modelcontextprotocol/servers/releases/tag/v2.11.0">MCP filesystem server 3.0 rejects unknown tool arguments</a></h3>
+            <p class="subject__source">MCP reference servers 2.11.0</p>
+            <p class="subject__summary">A misspelled dry-run argument previously allowed a real file edit. The filesystem server now rejects undeclared arguments and refuses to start with unknown options. The same release fixes credential disclosure in Git errors and improves enforcement of site access rules in the fetch server.</p>
+          </li>
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://github.com/QwenLM/qwen-code/releases/tag/v0.36.1">Qwen Code lets one worker serve multiple workspaces</a></h3>
+            <p class="subject__source">Qwen Code 0.36.1</p>
+            <p class="subject__summary">A single external worker can now handle multiple projects while keeping their access tokens, mounts, MCP connections and terminals separate. The gateway also blocks new requests and terminals when a worker connection expires.</p>
+          </li>
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://github.com/openclaw/openclaw/releases/tag/v2027.1.1-beta.1">OpenClaw beta enables chat hosting on paired Macs and Linux machines by default</a></h3>
+            <p class="subject__source">OpenClaw 2027.1.1 beta 1</p>
+            <p class="subject__summary">The new default also applies to previously paired machines without a saved preference. Operators can set nodeHost.workerRuns.enabled to false to keep a machine limited to commands. Users can now see messages their agent sends to other chats and check delivery status.</p>
+          </li>
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://github.com/github/copilot-cli/releases/tag/v1.0.130-24">Copilot CLI preview allows model changes during a turn</a></h3>
+            <p class="subject__source">GitHub Copilot CLI 1.0.130-24 preview</p>
+            <p class="subject__summary">Most model changes now take effect on the next request, even while the current turn continues. Completed tool calls also remain visible in session history after context compaction.</p>
+          </li>
+          <li class="subject__item">
+            <h3 class="subject__headline"><a href="https://github.com/anomalyco/opencode/releases/tag/cli-rs-v0.1.0-preview.12">OpenCode’s Rust client previews four-word device pairing</a></h3>
+            <p class="subject__source">OpenCode native client 0.1.0 preview 12</p>
+            <p class="subject__summary">The experimental device command supports four-word pairing codes with a newer development server. The bundled 2.7.0 server still requires URL or QR pairing. The client also updates its configuration support for disabling inherited MCP servers.</p>
+          </li>
+        </ul>
+      </section>
+      <section class="subject" id="agentic-ai" aria-labelledby="agentic-ai-title">
+        <h2 class="subject__title" id="agentic-ai-title">Agentic AI papers</h2>
+        <p class="subject__meta">0 items</p>
+        <p class="subject__empty">No paper met the inclusion bar in this window.</p>
+      </section>
+      <section class="subject" id="spanish-startups" aria-labelledby="spanish-startups-title" lang="es">
+        <h2 class="subject__title" id="spanish-startups-title">Ecosistema startup español</h2>
+        <p class="subject__meta">0 elementos · En español</p>
+        <p class="subject__empty">No se han verificado novedades relevantes en el ecosistema español de empresas emergentes durante este periodo.</p>
+      </section>
+      <section class="subject" id="podcasts" aria-labelledby="podcasts-title">
+        <h2 class="subject__title" id="podcasts-title">Podcasts</h2>
+        <p class="subject__meta">0 items</p>
+        <p class="subject__empty">No qualifying episode with verified human speakers was found in this window.</p>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <h2 class="visually-hidden">Contact</h2>
+      <ul role="list">
+        <li><a href="../../">Home</a></li>
+        <li><a href="mailto:juacker@komlog.org">juacker@komlog.org</a></li>
+        <li><a href="https://github.com/juacker">GitHub</a></li>
+        <li><a href="https://linkedin.com/in/juacker">LinkedIn</a></li>
+      </ul>
+    </div>
+  </footer>
+</body>
+</html>
